@@ -1,0 +1,82 @@
+6|1|booking
+5|1|yellow
+6|1|laptop|12.28|bigmax113 · 单机记录|8 GB 显存，能跑千问吗？|他在雷蛇笔记本上跑起了 Qwen4|RTX 5070 Laptop，另有 32 GB 内存|laptop laptop-log
+6|1|pack|12.30 核|ISTA-DASLab · 模型卡|先把权重压小|Qwen4-35B-A3B 用 GSQ-RCO 量化|IQ3_XXS 主文件 15.54 GB，另配 n-gram 查找表|qwen-quant strata
+6|1|engine|12.28|bigmax113 · 测试日志|谁把文件跑起来？|推理引擎 Strata 另读 n-gram 表|Codex 在同一台电脑上跑了编程题|laptop-log laptop strata
+6|1|mini|12.30 核|OpenBMB · bartowski 量化版|换个模型，文件多大？|MiniCPM5-15B-A2.5B 的 IQ4_XS 版|文件 8.63 GB，运行还要留缓存|mini mini-gguf iq
+5|1|omni|12.23|面壁智能 TechDay · IT之家|我能打断它吗？|面壁介绍 MiniCPM-o 5.5|它一边回答，还能看画面、听你说|techday omni
+5|1|stream|12.29|面壁智能 · 实时 API 文档|把摄像头接进对话|开发者可接入实时对话 API|12 月 30 日，面壁开放了模型|omni-api omni omni-open
+6|1|ascend|04.24|华为 · 昇腾超节点|机房里，谁能跑？|华为宣布适配 DeepSeek V4 推理|12 月，DeepSeek 又披露了混合训练|ascend hybrid
+6|1|compute|08.03|OFweek · 50 座中心样本|这 50 座，算力在哪儿？|按 H100 等效算力估算样本内占比|个人能用多少，还得看入口|compute
+6|1|dsh|12.30 核|社区项目 · DSH Go|大肥鱼钻进手机|手机上跑的是 DSH 引擎|模型请求发给你选的服务商|dsh
+6|1|sale|09.16|天津日报 · 新机体验|让豆包帮我点咖啡|努比亚 NaviX Ultra 当天发售|记者试了，助手点不动淘宝闪购|sale
+6|1|refusal|10.15|时代财经 · 10 月 14 日名单|哪些应用不让它代点？|155 款应用拒绝屏幕自动化操作|其中有微信、淘宝、美团|refusal
+6|1|shutdown|12.14|豆包手机助手公告 · AIX 财经|代操作这层，碎了|两款手机下线系统级智能体服务|豆包 App 和语音助手还能用|shutdown
+6|1|gate
+5|1|renew
+6|1|desktop
+6|1|invite
+6|1|vase
+5|1|wait
+5|1|teach
+6|2|agents
+6|2|split
+6|2|xqc|12.11|xQc 直播 · Alex 转述|直播做游戏|xQc 在直播里教 Codex 分工|让几个助手一起写游戏|xqc
+6|2|lauren|12.14|Alex · 连麦记录|「土豆姐」怎么支招？|Lauren Tan 建议 xQc 先给参考图|先把游戏做好玩，画面可以等一等|lauren tips
+6|2|credits|12.24|xQc 自述 · Net Influencer|那得用掉多少额度？|xQc 说，OpenAI 的 Tibo 给了他|250 万 credits，他说折合 10 万美元|credits credits-report
+6|2|meme-token
+6|2|github
+6|2|outage
+6|2|legacy
+6|2|draft
+6|2|jobs
+6|2|resume
+6|2|editing
+6|3|pencil
+6|3|offline
+6|3|booklet
+6|3|course|秋季|复旦《程序设计》· 学习建议|还要练「古法」编程吗？|「作业，先自己做，不会做再咨询AI」|课程把谭浩强的书列作参考|course
+6|3|exam|2027|B 站 · BV1MbUWzHEzZ|考研数学一，闭卷断网|视频用的是考生回忆版试题|GPT-6.3 Astra 开到最高推理档|exam
+6|3|marks|同一视频|B 站 · BV1MbUWzHEzZ|这张卷子，谁来打分？|模型自己计时，报了 25 秒|视频作者复核后给出 150/150|exam
+4|3|pancake1
+4|3|pancake2
+4|3|pancake3
+6|4|lyrics|08.14|新华网 · 写词爱好者杨先生|想听自己写的词唱出来|杨先生喜欢写词，不会编曲、演唱|他把这两步交给了 AI|writer
+6|4|zibo|12.23|闪电新闻 · 创作者刘震|给淄博的村庄写首歌|刘震航拍乡村、写词，AI 编曲演唱|《淄博岁岁暖》登上当地百姓春晚|zibo
+6|4|suno|12.30 核|Suno · 免费档说明|把词填进去，试唱一遍|Suno 免费档每天刷新 50 点|这档生成的歌限个人非商业使用|suno
+6|4|flash|12.30 核|ACE Music · 项目文档|同一页词，拿回电脑做|ACE Music V1 Flash 可在本地生成|代码开源，权重另有社区许可|ace ace-license ace-gpu
+6|4|magi|12.30 核|Sand AI · 国内实时 API|给歌配四秒钟的画面|MAGI-2 生成 1080p，每秒五角|试一次两元，再来一次呢？|magi-price magi-duration
+6|4|license|12.29|MAGI-2 · 社区许可|权重和推理代码能下载|按社区许可，可有条件免费做非商业用途|材料或输出要商用，须另获书面授权|magi magi-code
+6|4|crossing
+6|4|camera
+6|4|ride|03.11|看天下 · 艺考生余念（化名）|考题是「温暖的回忆」|余念的参考图里，天色渐暗|家门口，长辈弯腰扶孩子学骑车|ride
+6|4|tint|03.11|看天下 · 余念的画室练习|天是暖了，心里呢？|她让 AI 调了四五次光和颜色|那一刻的心情，她还嫌差一点|ride
+6|4|clinic|04.10|广西日报 · 清潭村|村民来问医保|村医林陆昀以前要打给村干部|现在掏出手机，问村务 AI 助理|clinic
+6|4|correct|04.10|广西日报 · 合寨村|答错了，谁来改？|合寨村书记兰锋记下村民挑的错|屏南乡每周回看答错、漏答的问题|clinic
+6|4|speech|06.05|B 站官微 · UP 主李朋程|听见了，怎么练开口？|植入人工耳蜗后，他和伙伴做了「雀说语训」|对着手机练，读错就有反馈|speech
+6|4|student|12.11|解放日报 · UP 主土豆味小哲|谁说游戏不好操控？|高中生小哲定玩法，让 AI 写代码|他自己测试，照着评论改灵敏度|student
+6|4|releaseFace
+6|4|dispute
+6|4|reel|12.19|红星新闻 · 姜老刀受访|做饭的视频，真拍了吗？|日食记拿出原片和剪辑工程素材|姜老刀说，AI 帮找素材，没生成镜头|food
+6|4|flood
+6|4|choice
+6|5|lunch
+6|5|clock
+6|5|poll
+6|5|calendar
+3|5|bottle|10.14|微博 · 网友的生活清单|「大水」|喝白水||habits
+3|5|eggs|10.14|微博 · 同一张清单|「大蛋」|吃水煮蛋||habits
+3|5|sleep|10.14|微博 · 同一张清单|「大睡」|按时睡觉，少熬夜||habits
+6|5|later
+6|5|steps
+3|6|artwork
+3|6|idea
+3|6|street
+3|6|town
+5|6|question
+7|6|walk
+6|6|view
+6|6|whale||||||park
+6|6|leaf
+4|6|ripple
+8|6|brush

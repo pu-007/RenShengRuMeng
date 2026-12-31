@@ -1,0 +1,56 @@
+[
+  {
+    "name": "dylan",
+    "film_sample": 17399720,
+    "source_out": 5295720,
+    "source_in": 6691415,
+    "overlap": 9120,
+    "voice_dBFS": [
+      -61.4358,
+      -76.46
+    ],
+    "correlation": 0.1885,
+    "bass": 0.5504,
+    "rms": [
+      -16.926,
+      -17.405,
+      -17.346
+    ]
+  },
+  {
+    "name": "dylan",
+    "film_sample": 18064785,
+    "source_out": 7356480,
+    "source_in": 8802123,
+    "overlap": 9120,
+    "voice_dBFS": [
+      -73.2444,
+      -67.085
+    ],
+    "correlation": 0.4631,
+    "bass": 0.4959,
+    "rms": [
+      -20.096,
+      -19.616,
+      -19.794
+    ]
+  },
+  {
+    "name": "sun",
+    "film_sample": 28962292,
+    "source_out": 9475200,
+    "source_in": 2217860,
+    "overlap": 13440,
+    "voice_dBFS": [
+      -74.3921,
+      -61.6423
+    ],
+    "correlation": 0.1408,
+    "bass": 0.8391,
+    "rms": [
+      -15.754,
+      -15.395,
+      -16.139
+    ]
+  }
+]

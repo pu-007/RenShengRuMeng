@@ -1,0 +1,31 @@
+reel,start,end,read_in,read_out,frame,text,action,source
+words,0,87,22,79,50,Agent／一朵玫瑰，分头来排,分工排花瓣叶脉花茎,workshop.hpp
+words,87,174,111,166,145,MCP／把工具接进来,接通工具,workshop.hpp
+words,174,250,192,232,213,Skill／把排法写下来／下回照着用,写下排法折成纸页,workshop.hpp
+words,250,345,269,337,301,Harness／限定目录／选好工具／交工检查,轨道划定范围,workshop.hpp
+words,345,427,358,419,389,Loop／没过，再排一次／通过，停下,校样重排，396 帧过检,workshop.hpp
+words,427,504,430,465,449,Swarm／一群光标，一起排,指针从字里散开,workshop.hpp
+words,487,550,499,539,518,ADE,指针聚成玫瑰,margins.hpp
+words,550,608,562,597,579,Bot,玫瑰散成眼睛,margins.hpp
+words,603,687,618,675,645,Claude Desktop／反欺诈测试／设备检查引争议／公司称测试已停用／量子位标题称“木马”,桌面应用小范围测试，木马为媒体标题比喻,c-205 c-206 c-207
+words,687,743,699,732,715,Orca,眼睛变侧脸,research/notes/agent-workflow.md
+words,743,802,755,791,772,Mira,侧脸沿文字边缘转场,research/notes/agent-workflow.md
+words,801,884,823,863,842,Claude Code,工具名 809–874，摇摇马 810–874 仅作玩具，橙发举手,https://code.claude.com/docs/en/overview
+words,868,951,890,928,909,T3／pi／ohmypi,工具名 874–939，Gemini 猫耳伸手，同镜排字,负责人词表与附件二
+words,935,1018,957,996,976,GPT → Codex,工具名 942–1007，龙角指向字样,https://developers.openai.com/codex/cli/
+words,1002,1085,1024,1064,1043,Grok Bot／云端队友,工具名 1010–1077，蝴蝶结摊手,c-208
+words,1069,1143,1091,1123,1106,DeepSeek,DeepSeek Harness 字阵聚成鲸耳捧碗,负责人附件五
+words,1083,1134,1095,1134,1112,DeepSeek Harness,全名先读 39 帧,research/notes/agent-workflow.md
+words,1086,1196,1100,1177,1160,大肥鱼,鲸尾手批游到箱边，昵称,负责人用语和附件五六
+words,1127,1158,1148,1152,1149,鲸鱼纸箱,钻箱拍 f1149 从箱口探头，箱沿变手机外框,负责人附件六
+words,1134,1149,1134,1149,1141,字符变形,D S H 归位，两个字母翻成 Go，其余字进箱,mobile.hpp
+words,1149,1212,1151,1201,1170,DSH Go,社区开发的 DeepSeek Harness 手机客户端,c-303
+words,1150,1212,1158,1201,1183,社区开发的手机端／移动 Agent／读文件／改代码／跑测试,手机展开，鲸耳探头，任务依次打勾，原创界面示意,c-303
+words,1197,1260,1220,1259,1233,字流,聚向屏光，交人物组喷词,bridge.hpp
+questions,0,24,0,10,8,Agent,红果手机右侧的屏幕向前推，字符拥满页面,红果末帧
+questions,24,114,39,104,69,技术平权，还是赛博朋克？,排字让开中心,人文六问
+questions,114,195,129,185,156,AI 会抢走我的工作吗？,简历与岗位绕排,人文六问
+questions,195,261,210,251,231,我们该学什么？,课本与练习绕排,人文六问
+questions,261,330,276,320,295,我们为何创造？,手稿与画笔绕排,人文六问
+questions,330,423,345,413,375,效率越高，为什么越累？,刻度绕着两行字走,人文六问
+questions,423,540,438,530,503,我要怎样的幸福？,让出纸面，切人文王慧预约,人文六问

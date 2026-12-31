@@ -1,0 +1,1550 @@
+{
+  "credit": "© 2022 SAM TOKI STUDIO · STMC 3–7",
+  "license": "CC BY-NC-SA 3.0",
+  "url": "https://github.com/SamToki/Sam-Toki-Mouse-Cursors",
+  "changes": "CUR/ANI to RGBA, 30 fps. Original press and return motion.",
+  "size": 128,
+  "fps": 30,
+  "order": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    3
+  ],
+  "themes": {
+    "3": {
+      "pointer": {
+        "source": "STMC Genshin 01 Pointer.cur",
+        "sha256": "03546d6fd19e76c1817faf8437095d64ff2aebd5d1ab4e629a586b8b89216769",
+        "frames": [
+          {
+            "file": "3/pointer/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "background": {
+        "source": "STMC Genshin 03 Blinking Pointer.ani",
+        "sha256": "1f9a13c3c22d932790a03e9cb035b212690534bbba29373f01b5d3789b0783b9",
+        "frames": [
+          {
+            "file": "3/background/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/006.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/007.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/008.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/009.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/010.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/011.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/012.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/013.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/014.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/background/015.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "wait": {
+        "source": "STMC Genshin 04 Spinner.ani",
+        "sha256": "19a536f69862778b230d96f82f4e97b473d9b94bfc1eb2e5856ea9c021c7531a",
+        "frames": [
+          {
+            "file": "3/wait/000.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/001.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/002.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/003.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/004.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/005.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/006.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/007.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/008.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "3/wait/009.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          }
+        ]
+      },
+      "click": {
+        "source": "STMC Genshin 01 Pointer.cur",
+        "sha256": "03546d6fd19e76c1817faf8437095d64ff2aebd5d1ab4e629a586b8b89216769",
+        "frames": [
+          {
+            "file": "3/click/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/click/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/click/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/click/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/click/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/click/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "reset": {
+        "source": "STMC Genshin 01 Pointer.cur",
+        "sha256": "03546d6fd19e76c1817faf8437095d64ff2aebd5d1ab4e629a586b8b89216769",
+        "frames": [
+          {
+            "file": "3/reset/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/reset/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/reset/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/reset/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/reset/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "3/reset/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    "4": {
+      "pointer": {
+        "source": "STMC Genshin Nahida 01 Pointer.cur",
+        "sha256": "5bbd3b5f63650e8912bd5a61e7f54df7f80a391036203c3ce146be9fcaf8dd5c",
+        "frames": [
+          {
+            "file": "4/pointer/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "background": {
+        "source": "STMC Genshin Nahida 03 Blinking Pointer.ani",
+        "sha256": "8db05406fb3febe7066895c01397c7dfb61a312841a85f2b6e2e6e143b20e162",
+        "frames": [
+          {
+            "file": "4/background/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/006.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/007.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/008.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/009.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/010.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/011.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/012.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/background/013.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "wait": {
+        "source": "STMC Genshin Nahida 04 Spinner.ani",
+        "sha256": "b12afbffc764111a0086c966bc0c4998946db3de5d99d48d5615b331df742793",
+        "frames": [
+          {
+            "file": "4/wait/000.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/001.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/002.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/003.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/004.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/005.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/006.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/007.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/008.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/009.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/010.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/011.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/012.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/013.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "4/wait/014.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          }
+        ]
+      },
+      "click": {
+        "source": "STMC Genshin Nahida 01 Pointer.cur",
+        "sha256": "5bbd3b5f63650e8912bd5a61e7f54df7f80a391036203c3ce146be9fcaf8dd5c",
+        "frames": [
+          {
+            "file": "4/click/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/click/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/click/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/click/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/click/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/click/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "reset": {
+        "source": "STMC Genshin Nahida 01 Pointer.cur",
+        "sha256": "5bbd3b5f63650e8912bd5a61e7f54df7f80a391036203c3ce146be9fcaf8dd5c",
+        "frames": [
+          {
+            "file": "4/reset/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/reset/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/reset/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/reset/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/reset/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "4/reset/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    "5": {
+      "pointer": {
+        "source": "STMC BTR Ahoge 01 Pointer.cur",
+        "sha256": "c4ac23a69d90b43879a89af584a21c5931975b64e8c5afed4e734fc7a3a149e0",
+        "frames": [
+          {
+            "file": "5/pointer/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "background": {
+        "source": "STMC BTR Ahoge 03 Pointer with Spinner.ani",
+        "sha256": "5f3ece8617b608f7b1c91a062ba7b2213a08b655d104444927c50a9f57132d7d",
+        "frames": [
+          {
+            "file": "5/background/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/006.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/007.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/008.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/009.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/010.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/011.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/012.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/013.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/background/014.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "wait": {
+        "source": "STMC BTR Ahoge 04 Spinner (Kita).ani",
+        "sha256": "9a922aa17bd6da45a770d78be2118080319903cdd0f12f95bb5dc85e0d341b26",
+        "frames": [
+          {
+            "file": "5/wait/000.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/001.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/002.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/003.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/004.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/005.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/006.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/007.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/008.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/009.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/010.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/011.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/012.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/013.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "5/wait/014.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          }
+        ]
+      },
+      "click": {
+        "source": "STMC BTR Ahoge 01 Pointer.cur",
+        "sha256": "c4ac23a69d90b43879a89af584a21c5931975b64e8c5afed4e734fc7a3a149e0",
+        "frames": [
+          {
+            "file": "5/click/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/click/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/click/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/click/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/click/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/click/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "reset": {
+        "source": "STMC BTR Ahoge 01 Pointer.cur",
+        "sha256": "c4ac23a69d90b43879a89af584a21c5931975b64e8c5afed4e734fc7a3a149e0",
+        "frames": [
+          {
+            "file": "5/reset/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/reset/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/reset/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/reset/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/reset/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "5/reset/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    "6": {
+      "pointer": {
+        "source": "STMC Genshin Furina 01 Pointer.cur",
+        "sha256": "25204de76217ab576f1840c59df9a7ba91fcf6f1eab620bb2b0a9891bb493233",
+        "frames": [
+          {
+            "file": "6/pointer/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "background": {
+        "source": "STMC Genshin Furina 03 Pointer with Spinner.ani",
+        "sha256": "4d43a2f2a016aac52316928649f36f10afeebcb8baef93c51db5220008505fab",
+        "frames": [
+          {
+            "file": "6/background/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/006.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/007.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/008.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/009.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/010.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/011.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/012.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/013.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/background/014.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "wait": {
+        "source": "STMC Genshin Furina 04 Spinner.ani",
+        "sha256": "6d66d69d0e1848149c90e36df50c8e4ccac557c913d810886500d38b07d08a71",
+        "frames": [
+          {
+            "file": "6/wait/000.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/001.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/002.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/003.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/004.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/005.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/006.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/007.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/008.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/009.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/010.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/011.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/012.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/013.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "6/wait/014.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          }
+        ]
+      },
+      "click": {
+        "source": "STMC Genshin Furina 01 Pointer.cur",
+        "sha256": "25204de76217ab576f1840c59df9a7ba91fcf6f1eab620bb2b0a9891bb493233",
+        "frames": [
+          {
+            "file": "6/click/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/click/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/click/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/click/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/click/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/click/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "reset": {
+        "source": "STMC Genshin Furina 01 Pointer.cur",
+        "sha256": "25204de76217ab576f1840c59df9a7ba91fcf6f1eab620bb2b0a9891bb493233",
+        "frames": [
+          {
+            "file": "6/reset/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/reset/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/reset/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/reset/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/reset/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "6/reset/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      }
+    },
+    "7": {
+      "pointer": {
+        "source": "STMC Silent Witch 01 Pointer.cur",
+        "sha256": "c39119064f38e93302574b8f8d71427264540a64ee512535910cf61491bf98d7",
+        "frames": [
+          {
+            "file": "7/pointer/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "background": {
+        "source": "STMC Silent Witch 03 Pointer with Spinner.ani",
+        "sha256": "a1c89c24b4c49031a7e9f6ca56f2c2378ecd265ca9fcaaa5d4a899baf374042d",
+        "frames": [
+          {
+            "file": "7/background/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/006.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/background/007.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "wait": {
+        "source": "STMC Silent Witch 04 Spinner.ani",
+        "sha256": "2a1300b8769771b330a3b8a3a36f1b345a4b98b71c1695b611a7d9d17e8cb095",
+        "frames": [
+          {
+            "file": "7/wait/000.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/001.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/002.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/003.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/004.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/005.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/006.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          },
+          {
+            "file": "7/wait/007.png",
+            "hotspot": [
+              61,
+              61
+            ]
+          }
+        ]
+      },
+      "click": {
+        "source": "STMC Silent Witch 01 Pointer.cur",
+        "sha256": "c39119064f38e93302574b8f8d71427264540a64ee512535910cf61491bf98d7",
+        "frames": [
+          {
+            "file": "7/click/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/click/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/click/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/click/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/click/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/click/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      },
+      "reset": {
+        "source": "STMC Silent Witch 01 Pointer.cur",
+        "sha256": "c39119064f38e93302574b8f8d71427264540a64ee512535910cf61491bf98d7",
+        "frames": [
+          {
+            "file": "7/reset/000.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/reset/001.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/reset/002.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/reset/003.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/reset/004.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          },
+          {
+            "file": "7/reset/005.png",
+            "hotspot": [
+              16,
+              16
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "master": {
+    "base": "7820111010eadb690ef6173fa210a211b7a03fc16c1e756dbf6de8fed57d1aa2",
+    "file": "人生如梦-V9-1080p.mp4",
+    "sha": "dbec6b92cc2595c2a2784f174a3ee4cec5c73cdb8b8d57ce9f666b364e75615c",
+    "bytes": 1358963679,
+    "srt": "411e176f35bd06dda7f5c78175600cd27c721773bc1225c0aea8514cc86c2342",
+    "aac": "SHA256=b9ca59a518db723a0796f343dcf55f3f34be38079aa424447e74dc02fef45715",
+    "edits": [
+      [
+        9587,
+        9827,
+        "v3-paper/v3/paper/out/v9/bsd/news.mp4",
+        2169,
+        "51ebb77df8470595caeb6614b93630c53ab21437c1ec3f263ed21f1476c37074"
+      ]
+    ]
+  },
+  "review": {
+    "base": "1d3f5612a5ad69dafa3c654535c228fbf2e75decd49b5e7c25823e20e33465d0",
+    "file": "人生如梦-V9.mp4",
+    "sha": "5f65aa986b357d4d097755872ada1917569fe79d7e670c6a4c9d9bf6ee06da97",
+    "bytes": 49939601,
+    "srt": "411e176f35bd06dda7f5c78175600cd27c721773bc1225c0aea8514cc86c2342",
+    "aac": "SHA256=094bf7521853bb456542e7d2d56ddeb3cc4b37f06ef13fa174f45e539d2ebc48",
+    "edits": [
+      [
+        9587,
+        9878,
+        "v2-rough-cut/v9/work/refine/math-19bdcb7e363cbe20.mp4",
+        9587,
+        "ddcf84c344a4448eb9172158d5ca0f5e083703f74eac7494f1fa8fe9266bef3b"
+      ],
+      [
+        11271,
+        11327,
+        "v2-rough-cut/v9/work/refine/night-185b4db99347ecfa.mp4",
+        11271,
+        "5e34bdac6cbd68ddb520c719ab197972d8c16bcaa45f25d0102f67d4f74d16a5"
+      ],
+      [
+        12032,
+        12149,
+        "v2-rough-cut/v9/work/refine/question-ae00307c1488c171.mp4",
+        12032,
+        "095a1c43294a59133e2f0a62089cedf8198e69077594ee1e265e4171fd52fb22"
+      ],
+      [
+        25919,
+        26158,
+        "v2-rough-cut/v9/work/refine/river-45364c61c6de48aa.mp4",
+        25919,
+        "1bd020e6857140e50f906a0d05acfd92126e61559730649bee668475b10dc096"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+in	out_exclusive	scene	画面内文或读字重点	核验依据
+0	480	river	涟漪接人文　只听江声	dd16c52
+480	720	poem	人生如梦　一尊还酹江月	苏轼　念奴娇　赤壁怀古
+720	870	slate	前一秒纯黑　随后本片全部由我和我的 AI 团队制作	cde257a
+870	960	pointer	纯筝起　指针点水	STMC 5
+960	1470	orca	新闻和人文两组各用一份 Git worktree 同时开工　我定选题　看片　决定哪一版留下	本人三栏原图　V6 第六问决策卡
+1470	1710	wheel	DeepSeek 找热词　Gemini 排年表　元宝 查引文　Grok 看职业变化	research/reports 四稿　每份60帧
+1710	1950	lookup	找那期讲养虾的视频　飞天闪客　B站索引　YouTube 同题　站外笔记　定在二月六日	research/bilibili/late-2026-addendum.md BV1sSF6z3Eku
+1950	2220	check	这支短片花了多久　数字生命卡兹克　早期试作工期待核　成片简介自述24小时15亿token成片60秒	research/notes/verify-report.md c-036 c-038 BV1wmCQz5Etm
+2220	2460	sources	查过的出处　暂停可读	70478fd content/references.json
+2460	2700	agents	Orca 派工　DeepSeek 检索　Sol 回查　Astra 画面和声音　Claude 工程架构与序章初稿	docs/agents-and-orca.md 819e789
+2700	2940	work	四份交件在这里合流　工具史　全年新闻　词潮　落座	c6d6f44 8b53271 9f29b40 d68c9c6
+2940	3180	seat	跌进椅子的那一刻　104触椅107压底	d68c9c6
+3180	3480	redo	第一版　看得出这是什么吗　只看见一个圆盘　先看整台纺机	cb8dc7b 2c7ed88
+3480	3690	match	把飞轮的轴心对齐　Claude Opus 5.6 参与的序章初稿　叠化到片中蒸汽机	819e789 s08 与 V7 工具史 f495至566
+3690	3900	crank	飞轮转一圈　活塞走个来回	c6d6f44 power.mjs
+3900	4140	diff	让水一直流到镜头外　原关键帧180改到360	e72881e 037bb2e build.py
+4140	4350	ripple	人文最后一圈水纹怎样接上江月　该3D效果也由AI制作	dd16c52 scene.py
+4350	4590	build	just build　仓库初版配方摘录　检查　渲染　混音　合成	6c41916 justfile
+4590	4860	music	配乐三首及版本	cde257a
+4860	5100	thanks	文字与画面参考　STMC 5 署名与许可	SAM TOKI STUDIO CC BY-NC-SA 3.0
+5100	5400	author	Zion Pu（ZP）　无游标　末四秒江声	Profile hero.svg

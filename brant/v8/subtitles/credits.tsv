@@ -1,0 +1,15 @@
+shot	v6_frame	in	out_exclusive	start	stop	text	basis	v7_frame	source
+river	23241	0	480				涟漪接人文　江声	26193	-
+poem	23721	480	720				人生如梦　一尊还酹江月	26673	-
+slate	23961	720	870				一秒黑场　随后本片全部由我和我的 AI 团队制作	26913	-
+orca	24201	870	1140				我让工具组接到一月新闻　各组各用一份 Git 工作树　试片接不上就退回去改　两版放在一起我来定稿	27153	-
+wheel	24711	1140	1320				四份报告都写到了养虾　DeepSeek 热词　Gemini 年表　元宝 引文　Grok 职业变化	27663	-
+fact	24951	1320	1470				OpenClaw 微信指数　一月三十日 253 万　经济参考报	27903	-
+match	26541	1470	1650				工具史里的飞轮　Claude Opus 5.6 参与的初版　对轴叠化到蒸汽机	29673	-
+jump		1650	1830				工具史翻到一月　报头跳了一下　两帧对照		-
+change		1830	1980				把报纸两边各收进 80 像素　源码差异		-
+result		1980	2160				重画最后 150 帧　再比两帧的亮度差		-
+build	27441	2160	2310	2182	2295	初版先渲出无声片，再把声音配上	初版 render --muted、FFmpeg 音画合成	30543	justfile:37-45 · scripts/mix_audio.sh
+music	27741	2310	2505				五首配乐与版本	30783	-
+credits	28101	2505	2700				团队分工　素材致谢　STMC 3–7　SAM TOKI STUDIO　CC BY-NC-SA 3.0	31053	-
+author	28341	2700	3000				Zion Pu（ZP）　无指针　最后四秒江声	31293	-

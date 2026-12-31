@@ -1,0 +1,202 @@
+--- v7/head.mjs
++++ v7/head.mjs
+@@ -2,5 +2,5 @@
+ import { once } from 'node:events';
+ import { writeFileSync } from 'node:fs';
+-import { createCanvas, loadImage } from '@napi-rs/canvas';
++import { loadImage } from '@napi-rs/canvas';
+ import {
+   ctx,
+@@ -22,4 +22,5 @@
+ } from '../press.mjs';
+ import { swarm } from '../swarm.mjs';
++import { begin, finish } from '../ensemble.mjs';
+ import { power } from '../power.mjs';
+
+@@ -64,11 +65,14 @@
+   );
+ }
++const records = [];
+ function paint(f) {
+   // Group flight takes 24 frames. Give print and engraving the next 69 frames.
+   const t = f < 198 ? 2.01 + ((f - 105) * (6.6 - 2.01)) / 93 : f / 30;
+   print(() => {
++    begin(f);
+     if (f < 105) command(f);
+     else swarm(t);
+     if (t >= 4.43) power(t);
++    records.push({ f, leads: finish() });
+   });
+   if (f < 5) {
+@@ -78,18 +82,8 @@
+   }
+ }
+-if (process.argv[2] === 'render') {
+-  for (let f = 0; f < 250; f++) {
+-    paint(f);
+-    if (!process.stdout.write(stage.data())) await once(process.stdout, 'drain');
+-  }
+-} else {
+-  const sheet = createCanvas(1600, 1125);
+-  const brush = sheet.getContext('2d');
+-  [0, 5, 9, 21, 36, 54, 69, 90, 96, 104, 105, 110, 117, 129, 137, 153, 176, 191, 198, 249].forEach(
+-    (f, i) => {
+-      paint(f);
+-      brush.drawImage(stage, (i % 4) * 400, Math.floor(i / 4) * 225, 400, 225);
+-    },
+-  );
+-  writeFileSync('out/preview.jpg', sheet.toBuffer('image/jpeg', 94));
++const preview = process.argv[2] === 'preview';
++for (let f = preview ? 75 : 0; f < (preview ? 225 : 250); f++) {
++  paint(f);
++  if (!process.stdout.write(stage.data())) await once(process.stdout, 'drain');
+ }
++writeFileSync(preview ? 'out/preview.json' : 'out/leads.json', JSON.stringify(records));
+--- swarm.mjs
++++ swarm.mjs
+@@ -1,2 +1,3 @@
++import { flight, proofreader } from './ensemble.mjs';
+ import {
+   ctx,
+@@ -4,5 +5,4 @@
+   red,
+   blue,
+-  paper,
+   grid,
+   gutter,
+@@ -23,5 +23,4 @@
+   text,
+   pointer,
+-  pen,
+ } from './press.mjs';
+
+@@ -46,4 +45,5 @@
+ function type(s, x, y, size, color = ink, font = serif) {
+   const unit = size * (font === mono ? 0.6 : 1);
++  const heading = jobs.length === 13;
+   jobs.push({
+     x,
+@@ -52,4 +52,15 @@
+     v: y - size * 0.4,
+     draw(p) {
++      if (heading && p > 0 && p < 1) {
++        const edge = unit * s.length * p;
++        group(() => {
++          ctx.beginPath();
++          ctx.rect(x, y - size, edge, size + 10);
++          ctx.clip();
++          text(s, x, y, size, color, 'left', font);
++        });
++        line(x + edge, y - size, x + edge, y + 4, red, 3);
++        return;
++      }
+       const n = Math.floor(p * s.length);
+       text(s.slice(0, n), x, y, size, color, 'left', font);
+@@ -143,13 +154,4 @@
+         rect(-353 + w * n, -59, 10, 119, red);
+         if (t >= 1.68) path('M517 -31 V9 H459 M480 -11 L459 9 L480 29', null, blue, 10);
+-        if (t < 2.18)
+-          pointer(
+-            mix(-447, 459, ease(t, 0.6, 1.87)),
+-            mix(-25, 9, ease(t, 0.6, 1.87)) + 63 * sin(ease(t, 0.6, 1.87) * Math.PI),
+-            red,
+-            59,
+-            0,
+-            (t - 2) * 4,
+-          );
+       },
+       960,
+@@ -168,5 +170,6 @@
+     const snap = i >= startOfCompass ? 96 / 30 : 3.04 + rand(i) * 0.6;
+     const start = snap + design.snapFrames / 30;
+-    const end = start + 0.78 + rand(i + 604) * 0.73;
++    // Finish the heading by f158 so the leaf has seven frames to reach the proof line.
++    const end = i === startOfCopy - 1 ? 2.01 + (53 * 4.59) / 93 : start + 0.78 + rand(i + 604) * 0.73;
+     const amount = ease(t, start, end);
+     function at(time) {
+@@ -192,20 +195,6 @@
+       group(() => reflow(t), drift, 0, 1, 0, 1 - retreat);
+     }
+-    if (t >= launch && t < end + 0.46)
+-      pens.push(() => {
+-        const color = [blue, red, ink, blue, ink][i % 5];
+-        const pulse = (t - snap) * 3.6;
+-        group(
+-          () => {
+-            if (pulse >= 0 && pulse <= 1) rect(job.x - 6, job.y - 6, 12, 12, paper, color, 2);
+-            pen(at, t, color, 46 + (i % 4) * 3, pulse);
+-          },
+-          0,
+-          0,
+-          1,
+-          0,
+-          1 - ease(t, end + 0.15, end + 0.45),
+-        );
+-      });
++    if (t >= launch && (t < end + 0.46 || (i === 25 && t < 5.4)))
++      pens.push(() => flight(i, at, t, launch, snap, end));
+   });
+   if (t >= 4.96 && t < 7.55) {
+@@ -214,9 +203,16 @@
+         const select = ease(t, 4.96, 5.54);
+         rect(139, 402, 34 * select * 8, 39, '#148fac55');
+-        const proof = ease(t, 5.53, 6.02);
++        const turn = ease(t, 5.54, 5.77);
++        const proof = ease(t, 5.77, 6.07);
+         const point = (p) => [138 + p * 300, 440 + 6 * sin(p * 5)];
+         if (proof) line(138, 440, ...point(proof), red, 3);
+-        pointer(...(proof ? point(proof) : [139 + select * 272, 417]), red, 49);
+-        if (t > 5.9)
++        if (t < 6.6) {
++          const rewind = [
++            mix(139 + select * 272, 138, turn),
++            417 + 23 * turn + 16 * sin(Math.PI * turn),
++          ];
++          proofreader(...(proof ? point(proof) : rewind));
++        } else pointer(...point(proof), red, 49);
++        if (t > 5.96)
+           group(
+             () => {
+@@ -228,5 +224,5 @@
+             1,
+             0,
+-            ease(t, 5.9, 6.04),
++            ease(t, 5.96, 6.08),
+           );
+       },
+--- carving.mjs
++++ carving.mjs
+@@ -1,2 +1,3 @@
++import { contour } from './ensemble.mjs';
+ import { Path2D } from '@napi-rs/canvas';
+ import {
+@@ -36,5 +37,12 @@
+   if (t >= 1) return;
+   contours.forEach((d, i) =>
+-    trace(d, ease(t, 0.075 * (i % 5), 0.54 + 0.08 * (i % 5)), ink, i ? 3 : 6, [red, blue, ink][i % 3]),
++    trace(
++      d,
++      ease(t, 0.075 * (i % 5), 0.54 + 0.08 * (i % 5)),
++      ink,
++      i ? 3 : 6,
++      [red, blue, ink][i % 3],
++      (x, y, color) => contour(x, y, color, d === bow),
++    ),
+   );
+ }
+--- press.mjs
++++ press.mjs
+@@ -188,5 +188,5 @@
+   pointer(x, y, color, size, (at(t - 0.03)[0] - x) * 0.004, pulse);
+ }
+-export function trace(d, amount, color, width, cursor = false) {
++export function trace(d, amount, color, width, cursor = false, draw = pointer) {
+   if (amount <= 0) return;
+   let segment = new Path2D(d);
+@@ -195,5 +195,5 @@
+   if (cursor && amount < 1) {
+     const coords = segment.toSVGString().match(/-?[0-9.]+/g);
+-    if (coords?.length >= 2) pointer(+coords.at(-2), +coords.at(-1), cursor, 44);
++    if (coords?.length >= 2) draw(+coords.at(-2), +coords.at(-1), cursor, 44);
+   }
+ }

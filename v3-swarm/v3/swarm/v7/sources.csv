@@ -1,0 +1,8 @@
+id,scope,reference
+build,本片绘制与排版过程可由源码核实。just build 为项目入口的画面示意，V7 由分镜程序和总剪脚本构建。,justfile:42 | v3/swarm/press.mjs | v3/swarm/swarm.mjs | v3/swarm/v7/head.mjs | v3/swarm/terminal.mjs | 6c41916:v6/picture.py
+drill,美国国家公园管理局 Forces & Tools 教案，弓钻摩擦生热得到火种后还需引火。画面做了时间压缩。,https://www.nps.gov/teachers/classrooms/forces-tools.htm
+steam,兰开夏郡政府 Queen Street Mill 档案，织造车间能用一台蒸汽机带动多台织机。,https://news.lancashire.gov.uk/news/steaming-ahead-witness-burnleys-famous-peace-engine-powering-queen-street-mills-unique-weaving-shed
+loom,美国国家公园管理局织造车间，织工要处理断线、重开停机的织机和检查布面。,https://www.nps.gov/articles/000/weave-room-frequently-asked-questions.htm
+loom,美国国家公园管理局 Boott Mills 厂史报告，部分织机有断经自停装置，片中为通用示意。,https://irma.nps.gov/DataStore/FileSource/Get/2242315?filename=LOWE+195664+HSR_accessible.pdf#page=161
+calc,微软支持，电子表格可按公式重新计算相关结果，作为劳动例子，画面未展示具体产品。,https://support.microsoft.com/en-us/excel/enter-a-formula
+jan,《经济参考报》报道微信指数记录，见 c-028 与 r-015。,https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml

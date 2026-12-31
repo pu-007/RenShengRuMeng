@@ -1,0 +1,343 @@
+{
+  "aac": "1e1531a7680c974d241372a74b175689dc47ac15ee0211573551dfb5d906fd64",
+  "pcm": "766ec1441fe3ea359f00badafbfe5b1e34789ee14a3d56fa8836a71ec9af0fe6",
+  "outside_packets_identical": true,
+  "outside_pcm": [
+    {
+      "first": 0,
+      "stop": 5282816,
+      "changed": 0,
+      "rms": -240.0
+    },
+    {
+      "first": 5449728,
+      "stop": 12102656,
+      "changed": 0,
+      "rms": -240.0
+    },
+    {
+      "first": 18289664,
+      "stop": 19532800,
+      "changed": 0,
+      "rms": -240.0
+    },
+    {
+      "first": 36696064,
+      "stop": 36716544,
+      "changed": 0,
+      "rms": -240.0
+    },
+    {
+      "first": 40491008,
+      "stop": 46270400,
+      "changed": 0,
+      "rms": -240.0
+    }
+  ],
+  "water": {
+    "correlation": 0.9999985,
+    "rms_delta_db": -0.001,
+    "gain_fit": 0.9999
+  },
+  "overall": {
+    "I": -14.071,
+    "S10": -19.31,
+    "S50": -14.14,
+    "S90": -12.99,
+    "Smax": -10.99,
+    "TP": -2.42,
+    "LRA": 4.5
+  },
+  "edits": {
+    "17399720": {
+      "at": 362.4941666666667,
+      "short_before_after": [
+        -14.067,
+        -12.946
+      ],
+      "accents_ms": [
+        -1766,
+        -1441,
+        -526,
+        319,
+        664,
+        1059,
+        1584
+      ],
+      "parts": {
+        "before": {
+          "rms_dBFS": -18.4892,
+          "fold_dB": -0.1688,
+          "correlation": 0.9245,
+          "left_minus_right_dB": -0.3508,
+          "fold_35_110_dB": -1.3859,
+          "fold_110_400_dB": -0.3055,
+          "fold_400_2000_dB": -0.0199,
+          "fold_250_6000_dB": -0.126,
+          "phone_vs_mono_dB": -0.2458
+        },
+        "through": {
+          "rms_dBFS": -16.7354,
+          "fold_dB": -0.1322,
+          "correlation": 0.9432,
+          "left_minus_right_dB": -0.7114,
+          "fold_35_110_dB": -0.8235,
+          "fold_110_400_dB": -0.3794,
+          "fold_400_2000_dB": -0.0254,
+          "fold_250_6000_dB": -0.0659,
+          "phone_vs_mono_dB": -0.5129
+        },
+        "after": {
+          "rms_dBFS": -17.6079,
+          "fold_dB": -0.1373,
+          "correlation": 0.939,
+          "left_minus_right_dB": -0.4538,
+          "fold_35_110_dB": -0.4051,
+          "fold_110_400_dB": -0.1581,
+          "fold_400_2000_dB": -0.0258,
+          "fold_250_6000_dB": -0.0983,
+          "phone_vs_mono_dB": -0.2764
+        }
+      }
+    },
+    "18064785": {
+      "at": 376.3496875,
+      "short_before_after": [
+        -12.995,
+        -12.633
+      ],
+      "accents_ms": [
+        -1311,
+        -1156,
+        -806,
+        419,
+        719,
+        874,
+        1289,
+        1734
+      ],
+      "parts": {
+        "before": {
+          "rms_dBFS": -17.5368,
+          "fold_dB": -0.1448,
+          "correlation": 0.9348,
+          "left_minus_right_dB": -0.264,
+          "fold_35_110_dB": -0.8799,
+          "fold_110_400_dB": -0.282,
+          "fold_400_2000_dB": -0.0371,
+          "fold_250_6000_dB": -0.0956,
+          "phone_vs_mono_dB": -0.2956
+        },
+        "through": {
+          "rms_dBFS": -18.8314,
+          "fold_dB": -0.0367,
+          "correlation": 0.9832,
+          "left_minus_right_dB": -0.0652,
+          "fold_35_110_dB": -0.3885,
+          "fold_110_400_dB": -0.1183,
+          "fold_400_2000_dB": -0.0027,
+          "fold_250_6000_dB": -0.0101,
+          "phone_vs_mono_dB": -0.2519
+        },
+        "after": {
+          "rms_dBFS": -18.8012,
+          "fold_dB": -0.25,
+          "correlation": 0.8961,
+          "left_minus_right_dB": -1.1628,
+          "fold_35_110_dB": -0.9048,
+          "fold_110_400_dB": -0.3952,
+          "fold_400_2000_dB": -0.0217,
+          "fold_250_6000_dB": -0.1739,
+          "phone_vs_mono_dB": -0.5186
+        }
+      }
+    },
+    "28962292": {
+      "at": 603.3810833333333,
+      "short_before_after": [
+        -14.058,
+        -14.292
+      ],
+      "accents_ms": [
+        -1961,
+        -1806,
+        -1516,
+        -1361,
+        -1076,
+        -901,
+        -611,
+        -296,
+        324,
+        494,
+        789,
+        939,
+        1304,
+        1694,
+        1849
+      ],
+      "parts": {
+        "before": {
+          "rms_dBFS": -16.5297,
+          "fold_dB": -0.7655,
+          "correlation": 0.6855,
+          "left_minus_right_dB": -1.3916,
+          "fold_35_110_dB": -0.115,
+          "fold_110_400_dB": -0.8046,
+          "fold_400_2000_dB": -0.8872,
+          "fold_250_6000_dB": -0.91,
+          "phone_vs_mono_dB": -1.7204
+        },
+        "through": {
+          "rms_dBFS": -15.4009,
+          "fold_dB": -0.8263,
+          "correlation": 0.6539,
+          "left_minus_right_dB": 0.2917,
+          "fold_35_110_dB": -0.053,
+          "fold_110_400_dB": -1.1035,
+          "fold_400_2000_dB": -0.7443,
+          "fold_250_6000_dB": -0.8291,
+          "phone_vs_mono_dB": -1.5172
+        },
+        "after": {
+          "rms_dBFS": -16.4784,
+          "fold_dB": -1.1699,
+          "correlation": 0.5335,
+          "left_minus_right_dB": -1.2805,
+          "fold_35_110_dB": -0.211,
+          "fold_110_400_dB": -1.592,
+          "fold_400_2000_dB": -0.8576,
+          "fold_250_6000_dB": -1.0012,
+          "phone_vs_mono_dB": -1.4813
+        }
+      }
+    }
+  },
+  "body": {
+    "summary": {
+      "short": [
+        -16.253,
+        -14.2,
+        -13.335
+      ],
+      "fold_dB": -0.7097,
+      "correlation": 0.7137,
+      "left_minus_right_dB": 1.8098,
+      "fold_35_110_dB": -0.1486,
+      "fold_110_400_dB": -1.3324,
+      "fold_400_2000_dB": -2.3542,
+      "fold_250_6000_dB": -2.0041,
+      "phone_vs_mono_dB": -8.4654,
+      "band_delta_dB": [
+        -0.001,
+        -0.004,
+        -0.008
+      ],
+      "strong_low_peak_delta_dB": [
+        -0.024,
+        -0.001,
+        0.02
+      ]
+    },
+    "dylan": {
+      "short": [
+        -14.546,
+        -13.753,
+        -13.023
+      ],
+      "fold_dB": -0.3401,
+      "correlation": 0.8842,
+      "left_minus_right_dB": -2.478,
+      "fold_35_110_dB": -0.7343,
+      "fold_110_400_dB": -0.3426,
+      "fold_400_2000_dB": -0.1001,
+      "fold_250_6000_dB": -0.2712,
+      "phone_vs_mono_dB": -1.5285,
+      "band_delta_dB": [
+        -0.007,
+        -0.004,
+        -0.006
+      ],
+      "strong_low_peak_delta_dB": [
+        -0.069,
+        -0.008,
+        0.058
+      ]
+    },
+    "sun": {
+      "short": [
+        -15.085,
+        -13.872,
+        -12.808
+      ],
+      "fold_dB": -0.8626,
+      "correlation": 0.6401,
+      "left_minus_right_dB": -0.301,
+      "fold_35_110_dB": -0.1426,
+      "fold_110_400_dB": -0.9295,
+      "fold_400_2000_dB": -1.1639,
+      "fold_250_6000_dB": -1.1786,
+      "phone_vs_mono_dB": -2.8586,
+      "band_delta_dB": [
+        -0.001,
+        -0.002,
+        -0.003
+      ],
+      "strong_low_peak_delta_dB": [
+        -0.028,
+        -0.001,
+        0.027
+      ]
+    },
+    "hard": {
+      "short": [
+        -15.125,
+        -13.875,
+        -13.142
+      ],
+      "fold_dB": -0.4631,
+      "correlation": 0.7979,
+      "left_minus_right_dB": 0.2014,
+      "fold_35_110_dB": -0.093,
+      "fold_110_400_dB": -0.7958,
+      "fold_400_2000_dB": -1.786,
+      "fold_250_6000_dB": -1.44,
+      "phone_vs_mono_dB": -7.9873,
+      "band_delta_dB": [
+        0.0,
+        -0.002,
+        -0.007
+      ],
+      "strong_low_peak_delta_dB": [
+        -0.028,
+        -0.0,
+        0.026
+      ]
+    },
+    "zither": {
+      "short": [
+        -16.076,
+        -13.717,
+        -12.017
+      ],
+      "fold_dB": -0.5811,
+      "correlation": 0.7516,
+      "left_minus_right_dB": -0.6471,
+      "fold_35_110_dB": -0.3266,
+      "fold_110_400_dB": -0.19,
+      "fold_400_2000_dB": -1.4347,
+      "fold_250_6000_dB": -0.8894,
+      "phone_vs_mono_dB": -2.5486,
+      "band_delta_dB": [
+        -0.002,
+        -0.001,
+        -0.002
+      ],
+      "strong_low_peak_delta_dB": [
+        -0.032,
+        -0.004,
+        0.024
+      ]
+    }
+  },
+  "spread": 0.483
+}

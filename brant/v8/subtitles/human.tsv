@@ -1,0 +1,83 @@
+shot	v6_frame	in	out_exclusive	start	stop	text	basis	v7_frame	source
+booking	11721	0	180	72	175	王慧和朋友推动增设了这项预约	wang	12423	https://www.xinhuanet.com/20261203/384d568ec16c4ce3bc4c5dc75ec407f7/c.html
+yellow	11901	180	330				wang	12603	-
+laptop	12081	330	510				laptop laptop-log	12753	-
+pack	12081	510	690	560	678	有些数存个近似值，就能省空间	qwen-quant strata	12933	https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md
+engine	12261	690	870	740	858	有些权重还能放进内存或固态盘	c-343	13113	https://github.com/Niko1221/Strata
+mini	12441	870	1050				mini mini-gguf iq	13293	-
+omni	12441	1050	1200				techday omni	13473	-
+stream	12441	1200	1350				omni-api omni omni-open	13623	-
+ascend	12621	1350	1530	1400	1518	让模型学答题是训练，答题时用推理	ascend hybrid	13773	https://www.sina.cn/news/detail/5291256418927070.html https://api-docs.deepseek.com/updates/
+compute	12801	1530	1710	1580	1698	这批样本能代表整个国家吗？	compute	13953	https://ee.ofweek.com/2026-08/ART-8110-2801-30696725.html
+dsh		1710	1890	1760	1878	出门在外，也能遥控电脑上的助手	dsh	14133	https://github.com/xian-Prototype/DSH-Go https://raw.githubusercontent.com/xian-Prototype/DSH-Go/main/README.md
+sale		1890	2070	1940	2058	换成京东，助手也点不了	sale	14313	https://finance.sina.com.cn/wm/2026-09-16/doc-inirzfsu6694436.shtml
+refusal		2070	2250				refusal	14493	-
+shutdown		2250	2430				shutdown	14673	-
+gate	12981	2430	2610	2480	2598	公司内部的研究模型不受这项限制	limits	14853	https://www.anthropic.com/news/expanding-safeguards-ai-research
+renew	13161	2610	2760				boycott	15033	-
+desktop	13341	2760	2940	2810	2928	公司说，正在删除收集的数据	desktop	15183	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+invite	13521	2940	3120				ada	15363	-
+vase	13701	3120	3300	3170	3288	这回扶正了，换只瓶子呢？	ada	15543	https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf#page=2 https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization https://openai.com/index/voyager/
+wait	13881	3300	3450				wait	15723	-
+teach	14061	3450	3600				teach	15873	-
+agents	14241	3600	3780				agents	16023	-
+split		3780	3960	3830	3948	几个助手一度在修同一个错误	agents c-224	16203	https://www.anthropic.com/research/building-c-compiler
+xqc		3960	4140	4010	4128	他想让 Codex 像 Claude 一样叫帮手	xqc	16383	https://x.com/alexmichael/status/2131635631868825607
+lauren		4140	4320	4190	4308	说不清画风，还能让 AI 教你术语	tips	16563	https://x.com/alexmichael/status/2132289701050532012
+credits		4320	4500				credits credits-report	16743	-
+meme-token	14421	4500	4680				meme-token	16923	-
+github	14601	4680	4860	4730	4848	提了修改，最后能用上多少？	github	17103	https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+outage	14781	4860	5040				outage	17283	-
+legacy	14961	5040	5220	5090	5208	换成 Java，旧规矩能留全吗？	legacy	17463	https://global.fujitsu/ja-jp/pr/news/2026/06/17-01
+draft	15141	5220	5400	5270	5388	软件圈出疑点，建筑师还得复核	draft	17643	https://news.fzu.edu.cn/info/1014/127047.htm
+jobs	15501	5400	5580	5450	5568	前端做页面，后端处理传来的数据	backend	17823	https://linux.do/t/topic/3277282 https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction
+resume	15681	5580	5760				front	18003	-
+editing	15861	5760	5940				editing	18183	-
+pencil	16041	5940	6120				written c-231 · 大纲参考书为苏小红等《C 语言程序设计》	18363	https://www.ahjzu.edu.cn/_upload/article/files/6f/84/3e9dfa6d499a97167aaece606f6b/cf2e1b8f-26d3-45d9-9296-e6356d16bf62.pdf#page=15
+offline	16221	6120	6300	6170	6288	写完以后，能给同学讲明白吗？	offline	18543	https://news.ruc.edu.cn/2125395952995086337.html
+carriage		6300	6480				c-055 r-051 · 12 月 25 日 21 财经转载《中国青年报》，文中引都市快报核实。27 日封面新闻另报。广州高三作文题意转述，报道日，原卷未核		https://m.21jingji.com/article/20261225/herald/682e1458f22b05aaa01e1ae9d37d0fb9.html https://www.thecover.cn/news/7JSswaZz4cOH90qSdq8Jkw==
+course	16581	6480	6660				course c-330 · 复旦课程列谭浩强的书为参考，未指明版次。另存 c-232 书目，谭浩强《C程序设计》第六版配有 AI 助教	18903	https://admis.fudan.edu.cn/sgzhou/0e/9a/c33974a790170/page.htm https://www.tup.tsinghua.edu.cn/bookscenter/book_11268503.html
+exam	16761	6660	6840	6710	6828	有了答案，手写推导还能练什么？	exam · 负责人转述视频说明，片中设问	19083	https://www.bilibili.com/video/BV1MbUWzHEzZ/
+marks	16941	6840	7020				exam	19263	-
+pancake1	17121	7020	7140				joke	19443	-
+pancake2	17241	7140	7260				joke	19563	-
+pancake3	17361	7260	7380				joke	19683	-
+lyrics	17481	7380	7560				writer	19803	-
+zibo		7560	7740	7610	7728	这首歌由刘震和淄博文旅共同首发	zibo	19983	https://kandian.sina.cn/article_1893761531_70e081fb02003coqe.html
+suno	17841	7740	7920	7790	7908	点数用完了，还想接着试呢？	suno	20163	https://help.suno.com/en/articles/9601601
+flash	18021	7920	8100	7970	8088	换到本地，自己的显卡带得动吗？	ace-gpu	20343	https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/INSTALL.md
+magi	18201	8100	8280				magi-price	20523	-
+license	18201	8280	8460				magi magi-code	20703	-
+crossing	18381	8460	8640				bridge	20883	-
+camera	18561	8640	8820	8690	8808	摄影师想让照片里的人跳完一支舞	camera	21063	https://www.nbd.com.cn/articles/2026-11-26/4659994.html
+ride	18921	8820	9000				ride	21243	-
+tint	18921	9000	9180	9050	9168	后来改图，她说有时几个词就够了	ride	21423	https://www.huxiu.com/article/4841234.html
+clinic		9180	9360				clinic	21603	-
+correct		9360	9540				clinic	21783	-
+speech		9540	9720	9590	9708	李朋程自己就是听障人士	speech	21963	https://finance.sina.com.cn/wm/2026-06-05/doc-iniamamy2374174.shtml
+student		9720	9900	9770	9888	这款像素游戏叫《土豆史诗》	student	22143	https://www.jfdaily.com/journal/getMobileArticle.htm?id=550677
+releaseFace	19101	9900	10080	9950	10068	他说，合作方会拿剧中人脸跟图库比对	face	22323	https://finance.sina.com.cn/wm/2026-09-01/doc-iniqitrp7966976.shtml
+dispute	19461	10080	10260	10130	10248	另一位博主白菜，在开庭前和解了	drama	22503	https://www.jiemian.com/article/15183853.html https://m.bjnews.com.cn/detail/1775178114168286.html
+reel	19641	10260	10440				food	22683	-
+flood	19821	10440	10620				flood	22863	-
+choice	20001	10620	10800				poem	23043	-
+lunch	20181	10800	10980				lunch	23223	-
+clock	20361	10980	11160				price	23403	-
+poll	20541	11160	11340				c-041 c-251	23583	https://news.qq.com/rain/a/20260724A0AB3N00
+calendar	20721	11340	11520				rest	23763	-
+bottle	20901	11520	11610				habits	23943	-
+eggs	21081	11610	11700				habits	24033	-
+sleep	21261	11700	11790				habits	24123	-
+later	21441	11790	11970	11840	11958	还记得等模型升级的「大睡派」吗？	wait jokeAI	24213	v2-human/v8/human/out/events.csv · https://www.bjnews.com.cn/detail/1798451367129967.html
+steps	21621	11970	12150				feng	24393	-
+artwork	21801	12150	12240				park	24573	-
+idea	21891	12240	12330				park	24663	-
+street	21981	12330	12420				park	24753	-
+town	22071	12420	12510				park	24843	-
+question	22161	12510	12660				park	24933	-
+walk	22341	12660	12870				park	25083	-
+view	22521	12870	13050				park	25293	-
+whale		13050	13230				park	25473	-
+leaf	22821	13230	13410				park	25653	-
+ripple	22881	13410	13530				park	25833	-
+brush	23001	13530	13770				book	25953	-

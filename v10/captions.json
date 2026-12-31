@@ -1,0 +1,23 @@
+{
+  "source": "brant/v10/subtitles/film.srt",
+  "sha": "c88e58cea9efbe6fa1d95bc58fd3b9cd0020acdf38dd052a5cb95b4b444091c0",
+  "cues": 74,
+  "added": [
+    [
+      24586,
+      24662
+    ],
+    [
+      24673,
+      24742
+    ],
+    [
+      24770,
+      24871
+    ],
+    [
+      25080,
+      25161
+    ]
+  ]
+}

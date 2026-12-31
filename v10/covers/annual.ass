@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Year,Noto Sans CJK SC,438,&H00D6F4FF,&H00D6F4FF,&H0023160C,&H600F0906,0,0,0,0,105,100,0,0,1,15,9,5,0,0,0,1
+Style: Review,Noto Sans CJK SC,438,&H004EC6FF,&H004EC6FF,&H0023160C,&H600F0906,0,0,0,0,105,100,0,0,1,15,9,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.93,0:00:03.96,Year,,0,0,0,,{\b900\pos(276,256)\frz4}年
+Dialogue: 0,0:00:03.93,0:00:03.96,Year,,0,0,0,,{\b900\pos(299,584)\frz4}度
+Dialogue: 0,0:00:03.93,0:00:03.96,Review,,0,0,0,,{\b900\pos(1642,274)\frz-4}总
+Dialogue: 0,0:00:03.93,0:00:03.96,Review,,0,0,0,,{\b900\pos(1619,599)\frz-4}结

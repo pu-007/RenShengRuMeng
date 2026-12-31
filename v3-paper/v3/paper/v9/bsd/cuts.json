@@ -1,0 +1,20 @@
+{
+  "start": 7418,
+  "end": 7658,
+  "lift": 3,
+  "turn": 7644,
+  "strong": {
+    "at": 7452,
+    "title": "强 BSD",
+    "scope": "有理数域上的椭圆曲线",
+    "claim": "12.25 版宣称给出首项系数公式",
+    "status": "尚待核验"
+  },
+  "anonymous": {
+    "at": 7548,
+    "title": "匿名新库宣称证明朗兰兹互反",
+    "scope": "数域上的 GLₙ",
+    "status": "结论待核验",
+    "authorship": "作者身份、AI 是否参与，均待核"
+  }
+}

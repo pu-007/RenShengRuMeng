@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "notes": "人文组补充核对表，与 razorfish 2c8820d 的 c-105、c-108 及 c-121 至 c-124 一起查阅。",
+  "claims": [
+    {
+      "id": "human-m4-cn",
+      "claim": "MiniMax 国内站普通 MiniMax-M4 每百万 tokens，未缓存输入 5 元、输出 20 元。",
+      "value": [5, 20],
+      "unit": "元/百万 tokens，输入与输出",
+      "as_of": "2026-12-30",
+      "source_url": "https://platform.minimax.cn/docs/pricing/overview",
+      "source_type": "official",
+      "verified_by": "astra",
+      "confidence": "high",
+      "card": 1,
+      "notes": "语言模型中的官方模型表，取 MiniMax-M4 行前两列。缓存读取另列 0.30 元，Highspeed 另表计价。"
+    },
+    {
+      "id": "human-magi-repeat",
+      "claim": "Sand AI 国内平台允许个人充值。MAGI-2 实时 API 输出 4 秒 1080p 视频约 2 元，若再生成同样时长且两次都计费，合计 4 元。",
+      "value": [0.5, 4, 2, 4],
+      "unit": "元/输出秒、秒、一次金额与两次金额（元）",
+      "as_of": "2026-12-30",
+      "source_url": "https://platform.sandai.cn/docs/faq/",
+      "source_type": "official",
+      "verified_by": "astra",
+      "confidence": "high",
+      "card": 3,
+      "notes": "实时报价及一次金额见 FAQ，按两次成功生成复算 0.50 × 4 × 2。文生视频成本示意。"
+    }
+  ]
+}

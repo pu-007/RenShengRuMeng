@@ -1,0 +1,367 @@
+{
+  "claims": [
+    {
+      "id": "paper-01",
+      "claim": "OpenAI 官网 GPT-6 Astra 文章 publicationDateText 标注 9 月 3 日，首批向部分组织开放。",
+      "value": "2026-09-03",
+      "unit": "官网公告日",
+      "as_of": "2026-09-03",
+      "source_url": "https://openai.com/index/gpt-6-astra/",
+      "source_type": "official",
+      "confidence": "high",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-02",
+      "claim": "据新华网采访，8 月 1 日筹备，8 月 21 日首季上线。总策划张汉生、导演何秀山、总编李朝华，六位主创线上协作。",
+      "value": [
+        6,
+        "2026-08-21"
+      ],
+      "unit": "主创人数、首季上线日",
+      "as_of": "2026-11-11",
+      "source_url": "https://www.news.cn/ent/20261111/44f56a0c5c8a4079973989a9eadc891e/c.html",
+      "source_type": "media",
+      "confidence": "high",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-03",
+      "claim": "新榜 10 月 28 日报道转述发布账号老十一剧场，10 月 8 日《持械入宋》全网累计播放量已超 40 亿。",
+      "value": 40,
+      "unit": "亿次，超此数",
+      "as_of": "2026-10-08",
+      "source_url": "https://news.sina.cn/ai/2026-10-28/detail-iniwukpu6622051.d.html?vt=4",
+      "source_type": "media",
+      "confidence": "medium",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-04",
+      "claim": "新榜报道，发稿前十季《持械入宋》在红果收获 1098 万收藏。",
+      "value": 1098,
+      "unit": "万收藏，站内",
+      "as_of": "2026-10-28",
+      "source_url": "https://news.sina.cn/ai/2026-10-28/detail-iniwukpu6622051.d.html?vt=4",
+      "source_type": "media",
+      "confidence": "medium",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-05",
+      "claim": "据中国经营报专访，首十季约一千集，单集不足两分钟。",
+      "value": [
+        10,
+        1000,
+        2
+      ],
+      "unit": "季、约合集数、单集时长上界（分钟）",
+      "as_of": "2026-11-08",
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-11-08/doc-inixyrxk4277138.shtml",
+      "source_type": "media",
+      "confidence": "high",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-06",
+      "claim": "剧中现代五人小队携装备来到北宋。",
+      "value": 5,
+      "unit": "人",
+      "as_of": "2026-10-28",
+      "source_url": "https://news.sina.cn/ai/2026-10-28/detail-iniwukpu6622051.d.html?vt=4",
+      "source_type": "media",
+      "confidence": "high",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-07",
+      "claim": "新华网采访记载，有观众为该剧做宋史讲解网站。",
+      "value": "宋史讲解网站",
+      "unit": "观众反应",
+      "as_of": "2026-11-11",
+      "source_url": "https://www.news.cn/ent/20261111/44f56a0c5c8a4079973989a9eadc891e/c.html",
+      "source_type": "media",
+      "confidence": "high",
+      "verified_by": "astra",
+      "card": 3
+    },
+    {
+      "id": "paper-08",
+      "claim": "9 月 10 日 12 时生效的 V4.1 Flash 人民币价表。工作日北京时间 9–12、14–18 时为高峰，其余为闲时。",
+      "value": [
+        8,
+        4
+      ],
+      "unit": "元 / 百万输出 token，高峰、闲时",
+      "as_of": "2026-09-10",
+      "source_url": "https://api-docs.deepseek.com/zh-cn/img/v4.1_260910_price_cn.jpeg",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1
+    },
+    {
+      "id": "paper-09",
+      "claim": "8 月 17 日零时 V4 峰谷价生效，原表列北京时间 9–12、14–18 时为高峰，其余闲时。",
+      "value": [
+        9,
+        4.5
+      ],
+      "unit": "元 / 百万输出 token，V4 Flash 高峰、闲时",
+      "as_of": "2026-08-17",
+      "source_url": "https://api-docs.deepseek.com/zh-cn/news/news260813/",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1,
+      "figure": "https://api-docs.deepseek.com/zh-cn/img/v4_260813_price_cn.png"
+    },
+    {
+      "id": "paper-10",
+      "claim": "有网友担心工作时间变成白天休息、晚上上班。",
+      "value": "第 3 楼",
+      "unit": "个人疑问，匿名转述",
+      "as_of": "2026-08-17",
+      "source_url": "https://linux.do/t/topic/2763957/3",
+      "source_type": "personal",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1
+    },
+    {
+      "id": "paper-11",
+      "claim": "同一讨论中有网友按高峰和闲时打趣梁文峰、梁文谷。",
+      "value": "第 7 楼",
+      "unit": "玩笑，非当事人发言",
+      "as_of": "2026-08-17",
+      "source_url": "https://linux.do/t/topic/2763957/7",
+      "source_type": "personal",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1
+    },
+    {
+      "id": "paper-12",
+      "claim": "月之暗面技术博客发布 Kimi K2.5，可按任务组织多个子代理。",
+      "value": "2026-01-27",
+      "unit": "官网文章 datePublished",
+      "as_of": "2026-01-27",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k2-5",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-13",
+      "claim": "月之暗面技术博客发布 Kimi K2.6，开放权重，支持长程编程。",
+      "value": "2026-04-20",
+      "unit": "官网文章 datePublished",
+      "as_of": "2026-04-20",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k2-6",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-14",
+      "claim": "月之暗面技术博客发布 Kimi K3，原生视觉，百万 token 上下文。",
+      "value": "2026-07-16",
+      "unit": "官网文章 datePublished",
+      "as_of": "2026-07-16",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k3",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-15",
+      "claim": "月之暗面技术博客发布 Kimi K3.1 Pro，在 K3 上做后训练，发布时提供 API。",
+      "value": "2026-10-24",
+      "unit": "官网文章 datePublished",
+      "as_of": "2026-10-24",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-16",
+      "claim": "Anthropic 发布 Claude Opus 4.8，claude.ai 可以调节思考力度。",
+      "value": "2026-05-28",
+      "unit": "发布日",
+      "as_of": "2026-05-28",
+      "source_url": "https://www.anthropic.com/news/claude-opus-4-8",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-17",
+      "claim": "MiniMax 发布 M3，支持多模态对话和工具调用。",
+      "value": "2026-06-01",
+      "unit": "发布日",
+      "as_of": "2026-06-01",
+      "source_url": "https://platform.minimax.io/docs/release-notes/models",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-18",
+      "claim": "智谱发布 GLM-5.2，支持百万 token 上下文。",
+      "value": "2026-06-16",
+      "unit": "发布日",
+      "as_of": "2026-06-16",
+      "source_url": "https://docs.z.ai/release-notes/new-released",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-19",
+      "claim": "OpenRouter 列 Ox Alpha 于 8 月 20 日匿名预览，后披露开发和运营方为 ZAI，指向 GLM-5.3-Flash。",
+      "value": "stealth/ox-alpha",
+      "unit": "模型路径，预览阶段匿名",
+      "as_of": "2026-08-20",
+      "source_url": "https://openrouter.ai/stealth/ox-alpha",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-20",
+      "claim": "Z.AI 发布记录于 8 月 26 日列 GLM-5.3-Flash。",
+      "value": "GLM-5.3-Flash",
+      "unit": "正式型号",
+      "as_of": "2026-08-26",
+      "source_url": "https://docs.z.ai/release-notes/new-released",
+      "source_type": "official",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 3
+    },
+    {
+      "id": "paper-21",
+      "claim": "Artificial Analysis 2 月 19 日文章第一图，图注 2 月 18 日，预发布实测。v4.0 十项，Gemini 和 Kimi 未在该图单列力度。",
+      "value": [
+        [
+          "Gemini 3.1 Pro Preview",
+          57
+        ],
+        [
+          "Claude Opus 4.6 · Max",
+          53
+        ],
+        [
+          "GLM-5",
+          50
+        ],
+        [
+          "Kimi K2.5",
+          47
+        ]
+      ],
+      "unit": "Intelligence Index v4.0 分，原图整数",
+      "as_of": "2026-02-18",
+      "source_url": "https://artificialanalysis.ai/articles/gemini-3-1-pro-preview-new-leader-in-ai",
+      "source_type": "third-party",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1,
+      "figure": "https://cdn.sanity.io/images/6vfeftx9/articles/63b706a496116eaa5307b1c11e539ff950e6c3cc-5868x1616.png",
+      "settings": "Opus 4.6 Adaptive Max，其他三行按图名，不推断默认力度。"
+    },
+    {
+      "id": "paper-22",
+      "claim": "Artificial Analysis 年末公开榜 v5.1.1 九项，initialModels 的 score，均为 Max，Claude 采用 Default Fallback。",
+      "value": [
+        [
+          "Claude Opus 5.6",
+          65.2297308162856
+        ],
+        [
+          "GPT-6.3 Astra",
+          61.4582919833131
+        ],
+        [
+          "Kimi K3.1 Pro",
+          43.1575362954712
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214",
+          39.5650351114304
+        ]
+      ],
+      "unit": "Intelligence Index v5.1.1 分，画面四舍五入",
+      "as_of": "2026-12-29",
+      "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+      "source_type": "third-party",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1
+    },
+    {
+      "id": "paper-23",
+      "claim": "Artificial Analysis Progress Index v1 同尺度回估，按 AA 模型日，各型号榜上得分最高的推理档。采用项目反应理论估计，含已退役评测。",
+      "value": [
+        [
+          "Claude Opus 4.6 (Max)",
+          "2026-02-05",
+          295.072106990998
+        ],
+        [
+          "Claude Opus 5.6 (Max, Default Fallback)",
+          "2026-12-21",
+          369.896037741172
+        ],
+        [
+          "GLM-5 (Reasoning)",
+          "2026-02-11",
+          279.98252063515
+        ],
+        [
+          "GLM-5.4 (Max)",
+          "2026-12-02",
+          328.874496586715
+        ]
+      ],
+      "unit": "模型名、模型日、Progress Index v1 分，画面四舍五入",
+      "as_of": "2026-12-29",
+      "source_url": "https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index",
+      "source_type": "third-party",
+      "verified_by": "astra",
+      "accessed": "2026-12-29",
+      "confidence": "high",
+      "card": 1
+    }
+  ]
+}

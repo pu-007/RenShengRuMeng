@@ -1,0 +1,227 @@
+{
+  "source": "https://github.com/shuaizenge/ai-girls",
+  "palette": {
+    "claude": [
+      "#B65B3D",
+      "#F6E6DF",
+      "#2A1D1B",
+      "#E99863"
+    ],
+    "gpt": [
+      "#E8E1E9",
+      "#BCAFC7",
+      "#6A6270",
+      "#FFFBF5"
+    ],
+    "deepseek": [
+      "#6372A5",
+      "#E8DEE6",
+      "#2B294B",
+      "#9CADD7"
+    ],
+    "kimi": [
+      "#233F69",
+      "#F8F4E7",
+      "#172A47",
+      "#567BAC"
+    ],
+    "minimax": [
+      "#DF7980",
+      "#F5AA67",
+      "#633746",
+      "#FFD0AF"
+    ],
+    "gemini": [
+      "#8263B0",
+      "#6E9DDC",
+      "#372950",
+      "#D8C4FD"
+    ],
+    "glm": [
+      "#383339",
+      "#FFFBF2",
+      "#241E29",
+      "#847F87"
+    ],
+    "qwen": [
+      "#5457AC",
+      "#BDABF3",
+      "#2C295E",
+      "#838DDC"
+    ],
+    "seedance": [
+      "#535EBA",
+      "#6BD7DB",
+      "#343066",
+      "#B69EE3"
+    ],
+    "grok": [
+      "#342B34",
+      "#BC4539",
+      "#211B21",
+      "#7F6670"
+    ]
+  },
+  "cues": [
+    {
+      "model": "qwen",
+      "topic": "千问购物",
+      "in": 113,
+      "out": 211,
+      "pose": "bust",
+      "x": 1083,
+      "y": 886,
+      "scale": 0.72
+    },
+    {
+      "model": "kimi",
+      "topic": "Kimi K2.5",
+      "in": 375,
+      "out": 449,
+      "pose": "bust",
+      "x": 1640,
+      "y": 384,
+      "scale": 0.62
+    },
+    {
+      "model": "seedance",
+      "topic": "Seedance 2.0",
+      "in": 816,
+      "out": 926,
+      "pose": "jump",
+      "x": 1782,
+      "y": 516,
+      "scale": 0.61
+    },
+    {
+      "model": "gemini",
+      "topic": "Gemini 3.1 Pro Preview",
+      "in": 1387,
+      "out": 1485,
+      "pose": "jump",
+      "x": 1073,
+      "y": 882,
+      "scale": 0.73
+    },
+    {
+      "model": "claude",
+      "topic": "Claude 第三方计费",
+      "in": 2112,
+      "out": 2214,
+      "pose": "bust",
+      "x": 174,
+      "y": 912,
+      "scale": 0.91
+    },
+    {
+      "model": "claude",
+      "topic": "Opus 4.8",
+      "in": 2916,
+      "out": 3012,
+      "pose": "jump",
+      "x": 1690,
+      "y": 539,
+      "scale": 0.83
+    },
+    {
+      "model": "minimax",
+      "topic": "MiniMax M3",
+      "in": 3076,
+      "out": 3136,
+      "pose": "bust",
+      "x": 1770,
+      "y": 408,
+      "scale": 0.63
+    },
+    {
+      "model": "glm",
+      "topic": "GLM-5.2",
+      "in": 3151,
+      "out": 3222,
+      "pose": "bust",
+      "x": 1770,
+      "y": 408,
+      "scale": 0.63
+    },
+    {
+      "model": "kimi",
+      "topic": "Kimi K3",
+      "in": 3978,
+      "out": 4060,
+      "pose": "jump",
+      "x": 1450,
+      "y": 930,
+      "scale": 0.53
+    },
+    {
+      "model": "minimax",
+      "topic": "MiniMax H3",
+      "in": 4122,
+      "out": 4222,
+      "pose": "jump",
+      "x": 818,
+      "y": 900,
+      "scale": 0.56
+    },
+    {
+      "model": "glm",
+      "topic": "Ox Alpha 揭名智谱后",
+      "in": 4540,
+      "out": 4607,
+      "pose": "jump",
+      "x": 1615,
+      "y": 420,
+      "scale": 0.61
+    },
+    {
+      "model": "gpt",
+      "topic": "GPT-6 Astra",
+      "in": 4842,
+      "out": 4968,
+      "pose": "bust",
+      "x": 1743,
+      "y": 415,
+      "scale": 0.68
+    },
+    {
+      "model": "deepseek",
+      "topic": "DeepSeek V4.1 Flash",
+      "in": 5256,
+      "out": 5388,
+      "pose": "bust",
+      "x": 1762,
+      "y": 909,
+      "scale": 0.83
+    },
+    {
+      "model": "grok",
+      "topic": "Grok 4.7",
+      "in": 5705,
+      "out": 5770,
+      "pose": "jump",
+      "x": 1641,
+      "y": 418,
+      "scale": 0.62
+    },
+    {
+      "model": "deepseek",
+      "topic": "DeepSeek Harness Team",
+      "in": 6282,
+      "out": 6408,
+      "pose": "jump",
+      "x": 1822,
+      "y": 828,
+      "scale": 0.62
+    },
+    {
+      "model": "gpt",
+      "topic": "GPT-6 Astra + Codex",
+      "in": 6678,
+      "out": 6780,
+      "pose": "jump",
+      "x": 1727,
+      "y": 711,
+      "scale": 0.64
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+shot	v6_frame	in	out_exclusive	start	stop	text	basis	v7_frame	source
+shopping	1899	0	270	120	243	别家有券，它会替我去那儿买吗？	c-062 bc-005	2079	https://www.bilibili.com/video/BV1gokjBqEEM/
+coverage	2147	270	480	292	368	留言人不看好这项考核	bc-018 c-302	2327	https://www.bilibili.com/video/BV14rzQB9EJj/
+tea	2379	480	720	587	704	一句话点的奶茶，得有人一杯杯做	c-040	2559	https://www.mrjjxw.com/articles/2026-02-06/4253082.html
+novel	2844	720	1008	868	987	有观众想把画面拆成几层来改	bc-041	3024	https://www.bilibili.com/video/BV1m4FXzyECF/
+arc	3216	1008	1200	1094	1192	年底再看这套图形题	c-001	3396	https://arcprize.org/leaderboard
+line	3831	1200	1400	1264	1386	有人还带着孩子一起来了	深圳	4011	https://www.sznews.com/news/content/2026-03/06/content_31966952.htm
+march	3561	1400	1740	1586	1716	微信指数看热度，装了几台得另算	c-028	3741	https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml
+bill	3981	1740	1940				计费 设置 paper-13	4161	-
+sora	4251	1940	2280	2160	2260	这个接口，留到了九月	c-069	4431	https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq
+hermes	4521	2280	2600	2468	2580	要是排到一半，想改主意呢？	c-089	4701	https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7
+effort	4787	2600	2760	2645	2748	查个错字，要想多久？	paper-16	4967	https://www.anthropic.com/news/claude-opus-4-8
+glm	5036	2760	2930				paper-17 paper-18	5216	-
+lab	5143	2930	3240	2988	3112	实验做什么，先由化学家来选	c-027	5323	https://openai.com/index/ai-chemist-improves-reaction/ · https://molecule.one/posts/how-does-it-feel-to-run-a-laboratory-used-mainly-by-an-ai
+kimi3	5865	3240	3360				paper-14	6045	-
+survey	5391	3360	3660	3522	3644	觉得省时的人里，有多少也焦虑？	c-041 c-042 c-063	5571	https://news.qq.com/rain/a/20260724A0AB3N00
+protocol	5763	3660	3810	3700	3798	软件和工具，先约好怎么传话	c-077	5943	https://blog.modelcontextprotocol.io/posts/2026-07-28
+h3	5991	3810	3990	3824	3924	H3 首批没开放完整的 2K 流程	H3	6171	https://www.minimax.io/news/minimax-h3-open-source
+song	6146	3990	4140	4025	4134	主创身在各地，共用一套场景图	paper-05	6326	https://finance.sina.com.cn/jjxw/2026-11-08/doc-inixyrxk4277138.shtml
+glm53	6425	4140	4280				paper-19 paper-20	6605	-
+adjust	6529	4280	4500	4351	4479	标题多一行，版面还够吗？	c-090	6709	https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31
+astra	6711	4500	4650				paper-01 c-004 c-078	6891	-
+flow	6891	4650	4820	4688	4810	这里说的爆破，指解失去光滑性	c-022	7071	https://openai.com/index/navier-stokes-solution/
+price	7131	4820	5030	4870	4983	中午 12 点到 2 点也算闲时	paper-08	7311	https://api-docs.deepseek.com/zh-cn/img/v4.1_260910_price_cn.jpeg
+shift	7302	5030	5180				paper-09 paper-10	7482	-
+grok	7586	5180	5260				c-066	7766	-
+api	7476	5260	5406	5305	5392	其他软件也调不了 Sora 了	c-069	7656	https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq
+argon	7669	5406	5588				c-201 c-202 c-203	7849	-
+helium	7851	5588	5698				c-301	8031	-
+stars	7961	5698	5808				太阳 月亮 群星	8141	-
+poetry	8071	5808	5908				俳句 十四行诗 作品	8251	-
+map	8171	5908	6068				原图	8351	-
+prototype	8331	6068	6248	6110	6238	在飞书里派活，报告能发回原对话	c-088	8511	https://github.com/deepseek-ai/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4
+history	8511	6248	6425	6290	6417	八月开播，前十季每集不到两分钟	paper-05 paper-07	8691	https://www.news.cn/ent/20261111/44f56a0c5c8a4079973989a9eadc891e/c.html https://finance.sina.com.cn/jjxw/2026-11-08/doc-inixyrxk4277138.shtml
+physics	8688	6425	6578	6471	6570	这 50 道题当时还没发表	c-023 v2	8868	https://arxiv.org/abs/2610.16733 https://arxiv.org/abs/2610.16733v2
+jobs	8841	6578	6728	6624	6719	公司还打算缩小团队规模	c-084	9021	https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/
+aa	8991	6728	6869				paper-21	9171	-
+aa2	9132	6869	7010				paper-22	9312	-
+progress	9273	7010	7162	7050	7153	退下来的旧题也算在内	paper-23	9453	https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index
+arc2	9425	7162	7298				c-001 c-004 c-002	9605	-
+bsd	9561	7298	7384				提案 c-061	9741	-
+clay	9647	7384	7452				c-061	9827	-
+strong	9715	7452	7505				c-064 强BSD	9895	-
+anonymous	9768	7505	7658				新库 快照	9948	-
+ashes	9921	7658	7898	7733	7858	刚学会怎么问，又得学怎么分工了	随笔	10101	v3-paper/v3/paper/year/ashes.mjs

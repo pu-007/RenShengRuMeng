@@ -1,0 +1,2119 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "notes": "按编号保留资料口径和核验记录。入片取舍及逐镜出处见 v10/sources。",
+  "references": [
+    {
+      "id": "r-001",
+      "title": "ARC Prize — Leaderboard（ARC-AGI-1/2/3）",
+      "url": "https://arcprize.org/leaderboard",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "ARC Prize"
+    },
+    {
+      "id": "r-002",
+      "title": "GPT-6.3 Astra - ARC-AGI Results",
+      "url": "https://arcprize.org/results/openai-gpt-6-3-astra",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "ARC Prize"
+    },
+    {
+      "id": "r-003",
+      "title": "GPT-6 Astra - ARC-AGI Results",
+      "url": "https://arcprize.org/results/openai-gpt-6-astra",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "ARC Prize"
+    },
+    {
+      "id": "r-004",
+      "title": "Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-005",
+      "title": "Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-006",
+      "title": "DeepSeek V4.1 Flash",
+      "url": "https://www.deepseek.com/news/deepseek-v4-1-flash",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "DeepSeek"
+    },
+    {
+      "id": "r-007",
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://blog.google/intl/en-in/products/introducing-gemini-4-neon",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-008",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "The Decoder"
+    },
+    {
+      "id": "r-009",
+      "title": "Artificial Analysis Intelligence Index v5.1 Explained (December 2026)",
+      "url": "https://aitoolsreview.co.uk/insights/artificial-analysis-intelligence-index-v5-1",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "AIToolsReview"
+    },
+    {
+      "id": "r-010",
+      "title": "Task-Completion Time Horizons of Frontier AI Models (METR)",
+      "url": "https://metr.org/time-horizons/",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "METR"
+    },
+    {
+      "id": "r-011",
+      "title": "Terminal-Bench Leaderboard 2026: Version 4.0 Scores Explained",
+      "url": "https://presenc.ai/research/terminal-bench-leaderboard-2026",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "Presenc AI"
+    },
+    {
+      "id": "r-013",
+      "title": "Anthropic prices initial public offering",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-014",
+      "title": "Anthropic announces closing of initial public offering",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-015",
+      "title": "OpenClaw“养虾”微信指数 0→253万→1.656亿（经济参考报）",
+      "url": "https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "经济参考报 / 中国经济网"
+    },
+    {
+      "id": "r-016",
+      "title": "OpenClaw 250k Stars Milestone",
+      "url": "https://openclaws.io/zh/blog/openclaw-250k-stars-milestone",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "openclaws.io"
+    },
+    {
+      "id": "r-018",
+      "title": "腾讯 QClaw 将于 2026-12-24 停运（澎湃新闻）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34789086",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "澎湃新闻"
+    },
+    {
+      "id": "r-019",
+      "title": "“黎曼猜想已被证明？”中国科学报报道",
+      "url": "https://news.sciencenet.cn/htmlnews/2026/11/575216.shtm",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "中国科学报 / 科学网"
+    },
+    {
+      "id": "r-020",
+      "title": "Riemann Hypothesis formalization — Lean FRO & Mathlib Initiative statement",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Lean FRO / Mathlib Initiative"
+    },
+    {
+      "id": "r-022",
+      "title": "Science’s 2026 Breakthrough of the Year: Math’s metamorphosis",
+      "url": "https://www.science.org/content/article/breakthrough-2026",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "Science / AAAS"
+    },
+    {
+      "id": "r-024",
+      "title": "TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving (arXiv:2610.16733)",
+      "url": "https://arxiv.org/abs/2610.16733",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "arXiv"
+    },
+    {
+      "id": "r-025",
+      "title": "Ultimate-L conjecture — nLab",
+      "url": "https://ncatlab.org/nlab/show/ultimate-L+conjecture",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "nLab"
+    },
+    {
+      "id": "r-031",
+      "title": "GPT-6.3 Astra 24小时复原圆明园（B站）",
+      "url": "https://www.bilibili.com/video/BV1hbCQz4EHK/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "数字生命卡兹克 / Bilibili"
+    },
+    {
+      "id": "r-032",
+      "title": "GPT-6.3 Astra 24小时重现《清明上河图》（B站）",
+      "url": "https://www.bilibili.com/video/BV1wmCQz5Etm/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "数字生命卡兹克 / Bilibili"
+    },
+    {
+      "id": "r-033",
+      "title": "GPT-6.3 Astra 24小时复刻《流浪地球2》（B站）",
+      "url": "https://www.bilibili.com/video/BV1MvCQzpEVR/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "数字生命卡兹克 / Bilibili"
+    },
+    {
+      "id": "r-034",
+      "title": "GPT-6.3 Astra 刷屏72小时：大模型竞争的三重考量（澎湃号·湃客）",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34732664",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "澎湃新闻"
+    },
+    {
+      "id": "r-035",
+      "title": "AI短剧1—6月抖音新增22.19万部（央视财经）",
+      "url": "https://business.cctv.com/2026/09/03/ARTIbX22PgUBhIqBfhemz7KS260903.shtml",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "央视财经"
+    },
+    {
+      "id": "r-036",
+      "title": "9小时破1000万单！千问也想复刻微信红包的“神话”（每日经济新闻）",
+      "url": "https://www.mrjjxw.com/articles/2026-02-06/4253082.html",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "每日经济新闻"
+    },
+    {
+      "id": "r-037",
+      "title": "1008个年轻人的AI生存实录（后浪研究所，腾讯新闻转载）",
+      "url": "https://news.qq.com/rain/a/20260724A0AB3N00",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "后浪OhYouth / 腾讯新闻"
+    },
+    {
+      "id": "r-038",
+      "title": "以毫秒计的一年：2026 年 Radar 年度回顾（Cloudflare）",
+      "url": "https://blog.cloudflare.com/zh-cn/radar-2026-year-in-review",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Cloudflare"
+    },
+    {
+      "id": "r-039",
+      "title": "【转载】奥特曼体验GPT-5！被吓到眩晕瘫坐，那一刻就像看到原子弹爆炸（LINUX DO，2025-07-26）",
+      "url": "https://linux.do/t/topic/817992",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "LINUX DO 论坛"
+    },
+    {
+      "id": "r-041",
+      "title": "AI博主们，又震惊瘫坐了（吴怼怼，2026-12-22）",
+      "url": "https://c.m.163.com/news/a/LEOHRE010514ACH8.html",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "网易号 / 吴怼怼"
+    },
+    {
+      "id": "r-042",
+      "title": "OpenAI官宣攻克千禧年七大难题的NS方程问题（B站，分析学爱好者）",
+      "url": "https://www.bilibili.com/video/BV1SdYn6cEoq/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "分析学爱好者 / Bilibili"
+    },
+    {
+      "id": "r-043",
+      "title": "AI对黎曼猜想的证明，正式通过形式化验证！（B站，分析学爱好者）",
+      "url": "https://www.bilibili.com/video/BV1DjybzFEed/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "分析学爱好者 / Bilibili"
+    },
+    {
+      "id": "r-044",
+      "title": "人工队证伪终极L猜想，AI数学已经颓势尽显？（B站，分析学爱好者）",
+      "url": "https://www.bilibili.com/video/BV1bNSJzLEQt/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "分析学爱好者 / Bilibili"
+    },
+    {
+      "id": "r-051",
+      "title": "“这道题会不会太尖锐了……”广州一道高三作文题引发热议（封面新闻）",
+      "url": "https://www.thecover.cn/news/7JSswaZz4cOH90qSdq8Jkw==",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "封面新闻"
+    },
+    {
+      "id": "r-052",
+      "title": "评论丨“大睡理论”治不了AI焦虑，别把情绪按摩当成时代解药（四川网络广播电视台/红星新闻）",
+      "url": "https://www.sctv.com/news/2135651712662556673",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "红星新闻 / 四川网络广播电视台"
+    },
+    {
+      "id": "r-054",
+      "title": "AI强到令人惊叹，普通人如何跟上技术的脚步？｜媒体札记（中国青年报，腾讯新闻转载）",
+      "url": "https://news.qq.com/rain/a/20261219A0GGWQ00",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "中国青年报 / 腾讯新闻"
+    },
+    {
+      "id": "r-057",
+      "title": "Artificial Analysis Intelligence Index v5.1 发布说明",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Artificial Analysis"
+    },
+    {
+      "id": "r-058",
+      "title": "Artificial Analysis Intelligence Index v5.1.1",
+      "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Artificial Analysis"
+    },
+    {
+      "id": "r-059",
+      "title": "METR Q4 2026 capability update：TH2 能力估计图源数据",
+      "url": "https://metr.org/assets/images/q4-2026-capability-update/d2b42cbdda48af8d.json",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "METR"
+    },
+    {
+      "id": "r-060",
+      "title": "Terminal-Bench 4.0 发布说明",
+      "url": "https://www.tbench.ai/news/terminal-bench-4-0",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Terminal-Bench"
+    },
+    {
+      "id": "r-061",
+      "title": "Levent Alpöge 研究说明",
+      "url": "https://alpo.ge/remark.pdf",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "Levent Alpöge"
+    },
+    {
+      "id": "r-062",
+      "title": "Clay：Riemann Hypothesis 问题状态",
+      "url": "https://www.claymath.org/millennium/riemann-hypothesis/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Clay Mathematics Institute"
+    },
+    {
+      "id": "r-063",
+      "title": "Clay：Millennium Prize Problems Update，12 月 23 日",
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Clay Mathematics Institute"
+    },
+    {
+      "id": "r-064",
+      "title": "OpenAI：On the Navier–Stokes Millennium Prize Problem",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-065",
+      "title": "Clay：Navier-Stokes Announcement",
+      "url": "https://www.claymath.org/news/navier-stokes-announcement/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Clay Mathematics Institute"
+    },
+    {
+      "id": "r-066",
+      "title": "Alejandro Poveda：The failure of the Ultimate-L conjecture",
+      "url": "https://arxiv.org/abs/2612.36019",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "Alejandro Poveda"
+    },
+    {
+      "id": "r-067",
+      "title": "OpenAI：A near-autonomous AI chemist improves a challenging reaction",
+      "url": "https://openai.com/index/ai-chemist-improves-reaction/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-068",
+      "title": "Molecule.one 实验室合作方复盘",
+      "url": "https://molecule.one/posts/how-does-it-feel-to-run-a-laboratory-used-mainly-by-an-ai",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Molecule.one"
+    },
+    {
+      "id": "r-069",
+      "title": "OpenAI：与 Hugging Face 合作处理模型评估期间的安全事件",
+      "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-070",
+      "title": "OpenAI：The Hugging Face incident and the road ahead",
+      "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-071",
+      "title": "Hugging Face：Security incident disclosure — July 2026",
+      "url": "https://huggingface.co/blog/security-incident-july-2026",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Hugging Face"
+    },
+    {
+      "id": "r-072",
+      "title": "四家机器人企业登上 2026 春晚，央视网转载《联合早报》",
+      "url": "https://news.cctv.com/2026/02/20/ARTIfi9C9UNqqZpguSVX8hyw260220.shtml",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "央视网转载《联合早报》"
+    },
+    {
+      "id": "r-073",
+      "title": "中央广播电视总台《春晚·机器·人》节目回顾",
+      "url": "https://news.cctv.com/2026/02/18/ARTIWJJpFDYVz2rBzPLqWENm260218.shtml",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "中央广播电视总台"
+    },
+    {
+      "id": "r-074",
+      "title": "后浪研究所青年 AI 调查全文，新浪财经转载",
+      "url": "https://finance.sina.com.cn/tech/csj/2026-07-27/doc-inikevrt0765977.shtml",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "后浪研究所，新浪财经转载"
+    },
+    {
+      "id": "r-075",
+      "title": "新智元官方账号《奥特曼首次体验 GPT-5》",
+      "url": "https://news.qq.com/rain/a/20250724A04U1P00",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "新智元"
+    },
+    {
+      "id": "r-076",
+      "title": "Sam Altman | This Past Weekend w/ Theo Von #599",
+      "url": "https://www.youtube.com/watch?v=aYn8VKW6vXA",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "Theo Von"
+    },
+    {
+      "id": "r-077",
+      "title": "数字生命卡兹克 X 实测长文公开全文镜像",
+      "url": "https://xtracticle.com/Khazix0918/status/2131543712190837060",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "数字生命卡兹克，Xtracticle 镜像"
+    },
+    {
+      "id": "r-078",
+      "title": "《国家报》报道 Science 年度科学突破",
+      "url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "EL PAÍS"
+    },
+    {
+      "id": "r-079",
+      "title": "Science Media Centre España 发布学者回应",
+      "url": "https://sciencemediacentre.es/en/science-has-chosen-impact-artificial-intelligence-mathematics-scientific-breakthrough-year",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "Science Media Centre España"
+    },
+    {
+      "id": "r-080",
+      "title": "新华社《我国日均词元调用量超 1200 万亿》，中国证券报转载",
+      "url": "https://www.cs.com.cn/xwzx/01/2026/12/26/detail_2026122610062223.html",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "新华社，中国证券报转载"
+    },
+    {
+      "id": "r-081",
+      "title": "国家网信办等五部门公布拟人化互动服务管理暂行办法",
+      "url": "https://www.cac.gov.cn/2026-04/10/c_1777558395023172.htm",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "国家网信办"
+    },
+    {
+      "id": "r-082",
+      "title": "苏星河牛通《阿里千问有多狠》原视频",
+      "url": "https://www.bilibili.com/video/BV1gokjBqEEM/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "苏星河牛通"
+    },
+    {
+      "id": "r-083",
+      "title": "分析学爱好者《人工队刚证伪终极L猜想，AI队就击破了上位成果》",
+      "url": "https://www.bilibili.com/video/BV1wK2Lz7EPH/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "分析学爱好者"
+    },
+    {
+      "id": "r-084",
+      "title": "分析学爱好者《AI又发明新数学理论，并借此击破强BSD猜想》",
+      "url": "https://www.bilibili.com/video/BV14F27zFEJt/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "分析学爱好者"
+    },
+    {
+      "id": "r-085",
+      "title": "The Integers We Thought We Knew，综述预印本",
+      "url": "https://arxiv.org/html/2612.39031v1",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "预印本作者"
+    },
+    {
+      "id": "r-086",
+      "title": "新浪科技转载 AI 圈「大睡理论」传播报道",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkewuyu3016509.shtml",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "新浪科技转载"
+    },
+    {
+      "id": "r-087",
+      "title": "国家数据局全国数据工作会议通稿",
+      "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "国家数据局"
+    },
+    {
+      "id": "r-088",
+      "title": "分析学爱好者《Claude声称证明黎曼猜想，我准备女装cos元辅了》",
+      "url": "https://www.bilibili.com/video/BV1BeyszwEty/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "分析学爱好者"
+    },
+    {
+      "id": "r-089",
+      "title": "AIHOT：卡兹克关于大睡理论的公开报道索引",
+      "url": "https://aihot.news/story/07d7c4e9-af7a-4a26-aade-d6d05e67f5ec",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "AIHOT"
+    },
+    {
+      "id": "r-090",
+      "title": "新华网：2026 春晚机器人合作企业前瞻",
+      "url": "https://www.news.cn/ent/20260210/cf0ec6b672ca4916a3cc8cef7c5da79f/c.html",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "新华网"
+    },
+    {
+      "id": "r-091",
+      "title": "Google：Gemini 3.1 Pro 发布说明",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-092",
+      "title": "METR 对 OpenAI / Hugging Face 安全事件的独立调查",
+      "url": "https://metr.org/zh-Hans/blog/2026-08-26-openai-hugging-face-incident-investigation",
+      "accessed": "2026-12-27",
+      "source_type": "third-party",
+      "publisher": "METR"
+    },
+    {
+      "id": "r-093",
+      "title": "卡兹克先期清明上河图试作，Xtracticle 可读 X 页面镜像",
+      "url": "https://xtracticle.com/Khazix0918/status/2131535183144996911",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "数字生命卡兹克，Xtracticle 镜像"
+    },
+    {
+      "id": "r-094",
+      "title": "21财经报道：广州零模作文题",
+      "url": "https://m.21jingji.com/article/20261225/herald/682e1458f22b05aaa01e1ae9d37d0fb9.html",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "21世纪经济报道"
+    },
+    {
+      "id": "r-095",
+      "title": "搜狐号《面对AI，「大睡觉理论」是对的》",
+      "url": "https://www.sohu.com/a/1116121442_121124363",
+      "accessed": "2026-12-27",
+      "source_type": "media",
+      "publisher": "搜狐号"
+    },
+    {
+      "id": "r-096",
+      "title": "OpenAI 数学仓库，12 月 25 日强 BSD 手稿说明",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-097",
+      "title": "OpenAI 数学仓库，12 月 19 日 BSD 秩猜想手稿说明",
+      "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+      "accessed": "2026-12-27",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-098",
+      "title": "HOD-supercompactness and the optimality of Woodin’s HOD dichotomy",
+      "url": "https://arxiv.org/abs/2611.37205",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "Hannes Jakob、Eyal Kaplan、Alejandro Poveda"
+    },
+    {
+      "id": "r-099",
+      "title": "CS50x 2026 · Week 2 课程笔记",
+      "url": "https://cs50.harvard.edu/x/2026/notes/2/",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Harvard CS50"
+    },
+    {
+      "id": "r-100",
+      "title": "Grok 4.6 发布公告及 API 起价",
+      "url": "https://x.ai/news/grok-4-6",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "SpaceX Super Intelligence（x.ai 跳转至 spacexsi.com）"
+    },
+    {
+      "id": "r-101",
+      "title": "Grok 4.7 发布公告及 API 起价",
+      "url": "https://x.ai/news/grok-4-7",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "SpaceX Super Intelligence（x.ai 跳转至 spacexsi.com）"
+    },
+    {
+      "id": "r-102",
+      "title": "DeepSeek · V4.1 Flash API 降价公告",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news260910",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "DeepSeek"
+    },
+    {
+      "id": "r-103",
+      "title": "OpenAI · Skydive 发布与 Windows 更新",
+      "url": "https://openai.com/index/meet-skydive",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-104",
+      "title": "OpenAI 帮助中心 · Sora 停服与数据导出说明",
+      "url": "https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-105",
+      "title": "Seed 团队 · Seedance 2.0 发布公告",
+      "url": "https://seed.bytedance.com/blog/seedance-2-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "字节跳动 Seed 团队"
+    },
+    {
+      "id": "r-106",
+      "title": "Hugging Face · Qwen4 权重发布介绍",
+      "url": "https://huggingface.co/blog/qwen4",
+      "accessed": "2026-12-28",
+      "source_type": "third-party",
+      "publisher": "Hugging Face"
+    },
+    {
+      "id": "r-107",
+      "title": "Strata v0.2.26 发布记录",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.26",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Strata 项目"
+    },
+    {
+      "id": "r-108",
+      "title": "人形机器人“春节档”吸睛 技术进化折射产业新机",
+      "url": "https://www.news.cn/tech/20260225/4a5f60c6f016484098c0f3eee3d864d2/c.html",
+      "accessed": "2026-12-28",
+      "source_type": "media",
+      "publisher": "经济参考报（新华网转载）"
+    },
+    {
+      "id": "r-109",
+      "title": "NVIDIA Form 10-Q（报告期截至 10 月 25 日，含 11 月更新）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "NVIDIA，经 SEC EDGAR 披露"
+    },
+    {
+      "id": "r-110",
+      "title": "无锡首个昇腾950DT智能算力集群上线",
+      "url": "https://js.news.cn/20261222/59112766195c43a690850991f0eac341/c.html",
+      "accessed": "2026-12-28",
+      "source_type": "media",
+      "publisher": "无锡日报（新华网江苏频道转载）"
+    },
+    {
+      "id": "r-111",
+      "title": "Anthropic · 扩展 AI 研究使用限制的公告",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-112",
+      "title": "Newsweek · DeClaude 抵制呼吁报道",
+      "url": "https://www.newsweek.com/declaude-boycott-explained-as-anthropic-launches-new-models-12852121",
+      "accessed": "2026-12-28",
+      "source_type": "media",
+      "publisher": "Newsweek"
+    },
+    {
+      "id": "r-113",
+      "title": "MCP 社区 · 7 月 28 日规范更新公告",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Model Context Protocol"
+    },
+    {
+      "id": "r-114",
+      "title": "TypeSafe · Jev 早期访问公告",
+      "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "TypeSafe"
+    },
+    {
+      "id": "r-115",
+      "title": "MiniMax · H3 等模型发布记录",
+      "url": "https://platform.minimax.io/docs/release-notes/models",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-116",
+      "title": "OpenAI math 仓库历史 · December 25, 2026（固定提交）",
+      "url": "https://github.com/openai/math/blob/5fb5af031f96140e0879663415a68e2969072960/history.md#december-25-2026",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-117",
+      "title": "OpenAI math · 12 月 27 日提交 5fb5af0",
+      "url": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-118",
+      "title": "CS50x 2026 学术诚信政策 · Reasonable",
+      "url": "https://cs50.harvard.edu/x/2026/honesty/",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Harvard CS50"
+    },
+    {
+      "id": "r-119",
+      "title": "DeepSeek-V4.1-Flash API 人民币价格表（9 月 10 日公告附图）",
+      "url": "https://api-docs.deepseek.com/zh-cn/img/v4.1_260910_price_cn.jpeg",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "DeepSeek"
+    },
+    {
+      "id": "r-120",
+      "title": "OpenAI math · 5fb5af0 提交元数据（UTC）",
+      "url": "https://api.github.com/repos/openai/math/commits/5fb5af031f96140e0879663415a68e2969072960",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenAI math / GitHub"
+    },
+    {
+      "id": "r-121",
+      "title": "Clay 数学研究所新闻存档",
+      "url": "https://www.claymath.org/news/",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Clay Mathematics Institute"
+    },
+    {
+      "id": "r-122",
+      "title": "Orca 官方文档 · ADE 与 Git worktree",
+      "url": "https://orca.dev/docs/llms.txt",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Orca / Stably AI"
+    },
+    {
+      "id": "r-123",
+      "title": "Orca 官方文档 · Bot 协调项目与 worker",
+      "url": "https://orca.dev/docs/bots/use-cases#coordinate-a-feature-across-one-or-more-repos",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Orca / Stably AI"
+    },
+    {
+      "id": "r-124",
+      "title": "Mira 官方更新记录 · Mirasim becomes Mira",
+      "url": "https://mira.pro/changelog#mira",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Mirasim, Inc."
+    },
+    {
+      "id": "r-125",
+      "title": "Mira Bot and assistants · 派发和返回工作项",
+      "url": "https://mira.pro/docs/bots",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Mirasim, Inc."
+    },
+    {
+      "id": "r-126",
+      "title": "Mira 官方文档 · 并行会话的 Git worktree",
+      "url": "https://mira.pro/docs/branches",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Mirasim, Inc."
+    },
+    {
+      "id": "r-127",
+      "title": "Alex 在 X 分享 xQc 向 Codex 解释 swarm 的直播片段",
+      "url": "https://x.com/alexmichael/status/2131635631868825607",
+      "accessed": "2026-12-28",
+      "source_type": "personal",
+      "publisher": "Alex (@alexmichael)，原声为 xQc"
+    },
+    {
+      "id": "r-128",
+      "title": "xQc 12 月 11 日 Kick 回放镜像 · 06:46:50",
+      "url": "https://www.youtube.com/watch?v=yLdvRbVcCLs&t=24410s",
+      "accessed": "2026-12-28",
+      "source_type": "personal",
+      "publisher": "xQc Vods & Games，回放镜像"
+    },
+    {
+      "id": "r-129",
+      "title": "JetBrains at 26: Our Priorities",
+      "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "JetBrains / Kirill Skrygan"
+    },
+    {
+      "id": "r-130",
+      "title": "Stack Overflow Developer Survey 2026 · Dev IDEs",
+      "url": "https://survey.stackoverflow.co/2026/technology/data/dev-ide",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Stack Overflow"
+    },
+    {
+      "id": "r-131",
+      "title": "OpenCode 文档 · TUI",
+      "url": "https://opencode.ai/docs/cli/tui/",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenCode"
+    },
+    {
+      "id": "r-132",
+      "title": "OpenAI · Harness engineering: leveraging Codex in an agent-first world",
+      "url": "https://openai.com/index/harness-engineering/",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-133",
+      "title": "DeepSeek Harness Team · dsh-superagent 研究原型首次提交",
+      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "DeepSeek Harness Team"
+    },
+    {
+      "id": "r-134",
+      "title": "Hermes Agent v0.13.0 · Tenacity Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Nous Research"
+    },
+    {
+      "id": "r-135",
+      "title": "Hermes Agent v0.21.0 · Pantheon Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
+      "accessed": "2026-12-28",
+      "source_type": "official",
+      "publisher": "Nous Research"
+    },
+    {
+      "id": "r-136",
+      "title": "Andrew V. Sutherland · constantterm/gln 独立检查与行数统计",
+      "url": "https://math.mit.edu/~drew/gln/",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "Andrew V. Sutherland / MIT"
+    },
+    {
+      "id": "r-137",
+      "title": "constantterm/gln · README（固定提交）",
+      "url": "https://raw.githubusercontent.com/constantterm/gln/9924a353b78b2920c20fdf585ae0e302d6206451/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "constantterm/gln"
+    },
+    {
+      "id": "r-138",
+      "title": "constantterm/gln · main 提交记录 Atom",
+      "url": "https://github.com/constantterm/gln/commits/main.atom",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "GitHub / constantterm"
+    },
+    {
+      "id": "r-139",
+      "title": "Andrew V. Sutherland · Alpöge GRH Lean 库独立统计",
+      "url": "https://math.mit.edu/~drew/grh/",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "Andrew V. Sutherland / MIT"
+    },
+    {
+      "id": "r-140",
+      "title": "Introducing Gemini 4 Carbon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-141",
+      "title": "Gemini 4 Carbon is now available",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-142",
+      "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-143",
+      "title": "Introducing Gemini 4 Neon · 发布与更新分列",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-144",
+      "title": "GPT-6 Astra · September 22 update",
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-145",
+      "title": "Introducing GPT-6 Sol and Luna",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-146",
+      "title": "Introducing Claude Haiku 5.5",
+      "url": "https://www.anthropic.com/claude-haiku-5-5",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-147",
+      "title": "MAGI-2 · Research",
+      "url": "https://sand.ai/blog/magi-2",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-148",
+      "title": "MAGI Model Community License Agreement v1.0",
+      "url": "https://huggingface.co/sand-ai/MAGI-2/raw/main/LICENSE",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-149",
+      "title": "MAGI-2 · 推理仓库与设备要求",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-150",
+      "title": "国内平台 · 模型与价格",
+      "url": "https://platform.sandai.cn/docs/model-pricing/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-151",
+      "title": "MiniMax H3 · 开放内容与托管组件",
+      "url": "https://www.minimax.io/news/minimax-h3-open-source",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-152",
+      "title": "MiniMax H3 Community License Agreement",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/raw/main/LICENSE",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-153",
+      "title": "国内平台 · H3 系列旗舰模型计费表",
+      "url": "https://platform.minimaxi.com/docs/pricing/overview",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-154",
+      "title": "Suno v5.5: More Expressive. More You.",
+      "url": "https://suno.com/blog/v5-5",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Suno"
+    },
+    {
+      "id": "r-155",
+      "title": "What rights do I have with the free plan?",
+      "url": "https://help.suno.com/en/articles/9601601",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Suno"
+    },
+    {
+      "id": "r-156",
+      "title": "ACE Music V1 Flash · v0.1.0 发布元数据",
+      "url": "https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/releases/tags/v0.1.0",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-157",
+      "title": "ACE Music V1 Flash · README",
+      "url": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-158",
+      "title": "ACE Music v1 Flash Community License Agreement",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/raw/main/LICENSE",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "TimeDomain, Inc."
+    },
+    {
+      "id": "r-159",
+      "title": "Flash · Installation: Machine / Backend / Memory",
+      "url": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/INSTALL.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-160",
+      "title": "ACE Music Pricing · Free 例外条款",
+      "url": "https://acemusic.ai/pricing/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-161",
+      "title": "ACE-Step 1.5 · XL 发布记录",
+      "url": "https://raw.githubusercontent.com/ACE-Music/ACE-Step-1.5/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-162",
+      "title": "Qwen3.5 · 小模型开放记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen3.5/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Qwen Team"
+    },
+    {
+      "id": "r-163",
+      "title": "Qwen3.5-0.8B · 模型卡及许可",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/raw/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Qwen Team"
+    },
+    {
+      "id": "r-164",
+      "title": "Qwen3.5-0.8B-Q4_K_M.gguf · 文件摘要",
+      "url": "https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/blob/main/Qwen3.5-0.8B-Q4_K_M.gguf",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "Unsloth"
+    },
+    {
+      "id": "r-165",
+      "title": "MiniMax M4 · 技术说明与权重计划",
+      "url": "https://www.minimax.io/blog/m4",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-166",
+      "title": "MiniMax-M4 · README 权重状态",
+      "url": "https://raw.githubusercontent.com/MiniMax-AI/MiniMax-M4/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-167",
+      "title": "MiniMax-M4 · 模型调用与上下文",
+      "url": "https://platform.minimax.io/docs/guides/text-generation",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-168",
+      "title": "Qwen4-35B-A3B · 权重发布记录",
+      "url": "https://raw.githubusercontent.com/QwenLM/Qwen4/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Qwen Team"
+    },
+    {
+      "id": "r-169",
+      "title": "Qwen4-35B-A3B · 模型卡与 MTP 更新",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/raw/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Qwen Team"
+    },
+    {
+      "id": "r-170",
+      "title": "Change Log · DeepSeek-V4.1-Flash-1214 Update",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "DeepSeek"
+    },
+    {
+      "id": "r-171",
+      "title": "DeepSeek-V4.1-Flash-1214 · 权重许可",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "DeepSeek"
+    },
+    {
+      "id": "r-172",
+      "title": "Huawei Connect 2025 · Ascend 950DT 路线图",
+      "url": "https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Huawei"
+    },
+    {
+      "id": "r-173",
+      "title": "May 18, 2026 · B300 SXM6-AC GPU SKU 支持表",
+      "url": "https://docs.nvidia.com/nim/bionemo/boltz2/1.7.0/release-notes/2026/5/18",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "NVIDIA"
+    },
+    {
+      "id": "r-174",
+      "title": "November 2026 · Rmax (PFlop/s)",
+      "url": "https://top500.org/lists/top500/list/2026/11/",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "TOP500"
+    },
+    {
+      "id": "r-175",
+      "title": "High-Performance Linpack · double precision",
+      "url": "https://netlib.org/benchmark/hpl/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Netlib / HPL"
+    },
+    {
+      "id": "r-176",
+      "title": "GPT-6.3 Astra · API model specification",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-177",
+      "title": "Model & Pricing · international API",
+      "url": "https://platform.sand.ai/docs/model-pricing/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-178",
+      "title": "Pricing · international H3 / M4 API",
+      "url": "https://platform.minimax.io/docs/pricing/overview",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "MiniMax"
+    },
+    {
+      "id": "r-201",
+      "title": "Gemini 4 Safety Report · Executive Summary，PDF 第 6 页",
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=6",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google DeepMind"
+    },
+    {
+      "id": "r-202",
+      "title": "Introducing Gemini 4 Argon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-203",
+      "title": "Gemini 4 Argon is now available for developers",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-204",
+      "title": "一名盲人和他“听”见的城",
+      "url": "https://www.xinhuanet.com/20261203/384d568ec16c4ce3bc4c5dc75ec407f7/c.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "新华社"
+    },
+    {
+      "id": "r-205",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-206",
+      "title": "Anthropic Removes Device Fingerprinting Code From Claude Apps Following Public Backlash",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "Engadget"
+    },
+    {
+      "id": "r-207",
+      "title": "量子位关于 Claude 客户端的争议标题（仅作标题核对）",
+      "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkftyrq9911696.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "量子位（新浪转载）"
+    },
+    {
+      "id": "r-208",
+      "title": "Grok Bot · Overview",
+      "url": "https://docs.grok.com/grok-bot/overview",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "SpaceXSI"
+    },
+    {
+      "id": "r-209",
+      "title": "Introducing Grok Bot",
+      "url": "https://grok.com/news/introducing-grok-bot",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Grok"
+    },
+    {
+      "id": "r-210",
+      "title": "Introducing Grok Bot 1.0",
+      "url": "https://grok.com/news/grok-bot-1-0",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Grok"
+    },
+    {
+      "id": "r-211",
+      "title": "Meet the winners of our Built with Opus 4.6 Claude Code hackathon",
+      "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-212",
+      "title": "Anthropic says Claude Code subscribers will need to pay extra for OpenClaw usage",
+      "url": "https://techcrunch.com/2026/04/04/anthropic-says-claude-code-subscribers-will-need-to-pay-extra-for-openclaw-support/",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "TechCrunch"
+    },
+    {
+      "id": "r-213",
+      "title": "Anthropic temporarily banned OpenClaw’s creator from accessing Claude",
+      "url": "https://techcrunch.com/2026/04/10/anthropic-temporarily-banned-openclaws-creator-from-accessing-claude/",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "TechCrunch"
+    },
+    {
+      "id": "r-216",
+      "title": "当AI成为你的“同事” 连云港开发区“AI+办公”平台赋能政务一线",
+      "url": "https://js.news.cn/20260911/fc5580a795c94a53b7c5652ded6d8311/c.html",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "连云港经济技术开发区（新华网江苏频道刊载）"
+    },
+    {
+      "id": "r-217",
+      "title": "某县干部用AI写材料，四个案例中两个张冠李戴，两个凭空捏造",
+      "url": "https://www.jfdaily.com/wx/detail.do?id=1172872",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "四川日报（上观新闻转载）"
+    },
+    {
+      "id": "r-218",
+      "title": "第221回国会 参議院 総務委員会 第10号 · 地方政府传真问答",
+      "url": "https://kokkai.ndl.go.jp/simple/detail?minId=122114601X01020260609&spkNum=163",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "日本国会会议录"
+    },
+    {
+      "id": "r-219",
+      "title": "富士通と日本IBM、企業のデジタル変革を支えるモダナイゼーションで協業",
+      "url": "https://global.fujitsu/ja-jp/pr/news/2026/06/17-01",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "富士通"
+    },
+    {
+      "id": "r-220",
+      "title": "老土木，新玩法",
+      "url": "https://news.fzu.edu.cn/info/1014/127047.htm",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "福建日报（福州大学转载）"
+    },
+    {
+      "id": "r-221",
+      "title": "算法入局：AI一体化律所的“天用”样本",
+      "url": "https://www.legalweekly.cn/rwjs/2026-11/26/content_9497891.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "法治周末"
+    },
+    {
+      "id": "r-222",
+      "title": "深圳法院启用人工智能辅助审判系统",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/436981.html",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "最高人民法院网站"
+    },
+    {
+      "id": "r-223",
+      "title": "法官主导、技术辅助、提质增效",
+      "url": "https://ipc.court.gov.cn/zh-cn/news/view-6322.html",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "人民法院新闻传媒总社（最高法知识产权法庭刊载）"
+    },
+    {
+      "id": "r-224",
+      "title": "Building a C compiler with parallel Claudes",
+      "url": "https://www.anthropic.com/research/building-c-compiler",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Anthropic"
+    },
+    {
+      "id": "r-225",
+      "title": "Auf Wiedersehen, GitHub ♥️",
+      "url": "https://blog.github.com/news-insights/company-news/goodbye-github/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "GitHub"
+    },
+    {
+      "id": "r-226",
+      "title": "Building Git infrastructure for agent-scale development",
+      "url": "https://blog.github.com/engineering/building-git-infrastructure-for-agent-scale-development/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "GitHub"
+    },
+    {
+      "id": "r-227",
+      "title": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
+      "url": "https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "GitHub"
+    },
+    {
+      "id": "r-228",
+      "title": "The August 17 outage, and the work ahead",
+      "url": "https://blog.github.com/news-insights/company-news/the-august-17-outage-and-the-work-ahead/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "GitHub"
+    },
+    {
+      "id": "r-229",
+      "title": "复旦这门课，教你跟AI“聊”出一个软件",
+      "url": "https://newsroom.fudan.edu.cn/_s3/2026/0604/c31a149451/page.psp",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "复旦大学"
+    },
+    {
+      "id": "r-230",
+      "title": "顶尖AI学院，用“古法教学”",
+      "url": "https://news.ruc.edu.cn/2125395952995086337.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "中国青年报（中国人民大学转载）"
+    },
+    {
+      "id": "r-231",
+      "title": "安徽建筑大学2026年专升本专业课大纲 · C语言程序设计",
+      "url": "https://www.ahjzu.edu.cn/_upload/article/files/6f/84/3e9dfa6d499a97167aaece606f6b/cf2e1b8f-26d3-45d9-9296-e6356d16bf62.pdf#page=15",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "安徽建筑大学"
+    },
+    {
+      "id": "r-232",
+      "title": "谭浩强《C程序设计（第六版）》",
+      "url": "https://www.tup.tsinghua.edu.cn/bookscenter/book_11268503.html",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "清华大学出版社"
+    },
+    {
+      "id": "r-233",
+      "title": "《程序设计》（Sept.2026 - Jan.2027）",
+      "url": "https://admis.fudan.edu.cn/sgzhou/0e/9a/c33974a790170/page.htm",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "复旦大学课程页"
+    },
+    {
+      "id": "r-234",
+      "title": "潮声丨神笔马良不再是传说！这支画笔让你秒变“国画大师”",
+      "url": "https://zjnews.zjol.com.cn/202601/t20260108_31443727.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "潮新闻（浙江在线刊载）"
+    },
+    {
+      "id": "r-235",
+      "title": "“一口气裁掉16个专业”，第一批被AI逼得找不到工作的人出现了？",
+      "url": "https://www.huxiu.com/article/4841234.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "Vista看天下（虎嗅转载）"
+    },
+    {
+      "id": "r-236",
+      "title": "AI冲击商业影像市场：摄影师订单承压，工具公司寻找增量",
+      "url": "https://www.nbd.com.cn/articles/2026-11-26/4659994.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "每日经济新闻"
+    },
+    {
+      "id": "r-237",
+      "title": "每天生成700万首歌，AI音乐“狂飙”，有人失业，有人无惧",
+      "url": "https://www.shobserver.com/wx/detail.do?id=1081229",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "解放日报（上观新闻刊载）"
+    },
+    {
+      "id": "r-238",
+      "title": "“OMG 你吓到我了”火遍全网，AI音乐发展得怎么样了？",
+      "url": "https://www.news.cn/ent/20260814/9ce449bc5c144daca7334dd89f14df65/c.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "新华网"
+    },
+    {
+      "id": "r-239",
+      "title": "快过年的时候，最能看清“打卡式”旅行的荒谬",
+      "url": "https://www.lifeweek.com.cn/h5/article/detail.do?artId=262319",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "三联生活周刊（中读）"
+    },
+    {
+      "id": "r-240",
+      "title": "抖快B红集体押注“AI互动内容”，创作者如何抓住新机会？",
+      "url": "https://www.huxiu.com/article/4884821.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "新榜（虎嗅转载）"
+    },
+    {
+      "id": "r-241",
+      "title": "奶蛙已经成了一种年度现象，我们必须重视它",
+      "url": "https://www.huxiu.com/article/4909439.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "跳海大院（虎嗅转载）"
+    },
+    {
+      "id": "r-242",
+      "title": "“奶龙诉奶蛙”背后：“二创”引发IP维权争议",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfkwwv6769687.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "中国经营报（新浪转载）"
+    },
+    {
+      "id": "r-243",
+      "title": "人脸授权火了，有人靠“卖脸”3天赚3500元",
+      "url": "https://finance.sina.com.cn/wm/2026-09-01/doc-iniqitrp7966976.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "21世纪经济报道（新浪转载）"
+    },
+    {
+      "id": "r-244",
+      "title": "AI短剧，正在“盗走”普通人的脸",
+      "url": "https://m.bjnews.com.cn/detail/1775178114168286.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "新京报"
+    },
+    {
+      "id": "r-245",
+      "title": "法治面｜AI短剧盗脸侵权案开庭：普通人的“面子”值多少钱？",
+      "url": "https://www.jiemian.com/article/15183853.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "界面新闻"
+    },
+    {
+      "id": "r-246",
+      "title": "Does AI actually free up workers’ time?",
+      "url": "https://vcresearch.berkeley.edu/news/does-ai-actually-free-workers-time",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "加州大学伯克利分校"
+    },
+    {
+      "id": "r-247",
+      "title": "AI迭代比人学得快，“大睡理论”到底灵不灵？",
+      "url": "https://www.bjnews.com.cn/detail/1798451367129967.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "新京报"
+    },
+    {
+      "id": "r-248",
+      "title": "冯骥谈 GPT-6.3 Astra，原帖第六条",
+      "url": "https://weibo.com/2/detail/5375328589448230",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "Yocar-冯骥"
+    },
+    {
+      "id": "r-249",
+      "title": "明明没演过短剧，网上却不断冒出“我”？博主反复遭遇AI融脸盗脸",
+      "url": "https://www.dzwww.com/news/yw/202611/t20261126_18338732.htm",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "中国之声（大众网刊载）"
+    },
+    {
+      "id": "r-250",
+      "title": "日食记团队公开原片，姜老刀回应视频生成质疑",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34748888",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "红星新闻（澎湃号刊载）"
+    },
+    {
+      "id": "r-252",
+      "title": "劲牌公司1月1日起将实行每周4.5天工作制，全员年涨薪6000元",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/12/17/cc5fe7e593ed40b0a4eb487e5f798e6c.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "广州日报"
+    },
+    {
+      "id": "r-253",
+      "title": "个人微博 · 年轻人提出的几种新理论",
+      "url": "https://weibo.com/2/detail/5353909876953804",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "微博个人用户"
+    },
+    {
+      "id": "r-254",
+      "title": "公司又又裁员了",
+      "url": "https://linux.do/t/topic/3277282",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "LINUX DO 发帖者"
+    },
+    {
+      "id": "r-255",
+      "title": "35岁老前端人被裁3个月，后续不知道做啥了",
+      "url": "https://linux.do/t/topic/3329856",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "LINUX DO 发帖者"
+    },
+    {
+      "id": "r-256",
+      "title": "年底被优化了，很迷茫~~",
+      "url": "https://linux.do/t/topic/3356649",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "LINUX DO 发帖者"
+    },
+    {
+      "id": "r-257",
+      "title": "深潮 TechFlow 小剧场 · Astra 与考研数学二（按留存题名）",
+      "url": "https://www.youtube.com/watch?v=A0RhUbEXGUM",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "深潮 TechFlow 小剧场"
+    },
+    {
+      "id": "r-258",
+      "title": "AI短剧产能爆发 文娱消费换挡提速（国际商报，央视网转载）",
+      "url": "https://business.cctv.com/2026/09/03/ARTIbX22PgUBhIqBfhemz7KS260903.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "国际商报（央视网刊载）"
+    },
+    {
+      "id": "r-259",
+      "title": "GPT-Ada 系统卡 · 第 2 页及脚注 1",
+      "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf#page=2",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-260",
+      "title": "Requesting access to Voyager for your organization",
+      "url": "https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-261",
+      "title": "Introducing OpenAI Voyager · Robotics",
+      "url": "https://openai.com/index/voyager/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenAI"
+    },
+    {
+      "id": "r-301",
+      "title": "Google 12.18 · Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Google"
+    },
+    {
+      "id": "r-302",
+      "title": "B 站旧评 bc-018 · bc-018",
+      "url": "https://www.bilibili.com/video/BV14rzQB9EJj/",
+      "accessed": "2026-12-27",
+      "source_type": "personal",
+      "publisher": "匿名留言（本地存档）"
+    },
+    {
+      "id": "r-303",
+      "title": "DSH Go 项目说明 · DSH Go",
+      "url": "https://github.com/xian-Prototype/DSH-Go",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "xian-Prototype"
+    },
+    {
+      "id": "r-304",
+      "title": "经济参考报 2025.12.03 · 2025-12-01",
+      "url": "https://finance.sina.cn/2025-12-03/detail-infzpsmw1186508.d.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "经济参考报（新浪转载）"
+    },
+    {
+      "id": "r-305",
+      "title": "财新 2025.12.04 · 2025-12-03",
+      "url": "https://companies.caixin.com/2025-12-04/102389557.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "财新"
+    },
+    {
+      "id": "r-306",
+      "title": "豆包手机助手 2025.12.05 · 2025-12-05",
+      "url": "https://finance.ifeng.com/c/8ophUwUKbY2",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "豆包手机助手（凤凰网刊载）"
+    },
+    {
+      "id": "r-307",
+      "title": "天津日报 09.16 · 2026-09-16",
+      "url": "https://finance.sina.com.cn/wm/2026-09-16/doc-inirzfsu6694436.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "天津日报（新浪转载）"
+    },
+    {
+      "id": "r-308",
+      "title": "时代财经 10.15 · 155",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34255093",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "时代财经（澎湃号刊载）"
+    },
+    {
+      "id": "r-309",
+      "title": "新京报 10.21 · 2026-10-21",
+      "url": "https://m.bjnews.com.cn/detail/1792585899129469.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "新京报贝壳财经"
+    },
+    {
+      "id": "r-310",
+      "title": "AIX 财经 12.15 · 2026-12-14 22:00",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34697350",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "AIX 财经（澎湃号刊载）"
+    },
+    {
+      "id": "r-311",
+      "title": "ISTA-DASLab 模型卡 · 15.54",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ISTA-DASLab"
+    },
+    {
+      "id": "r-312",
+      "title": "Strata 指南 §14 · 40.96 / 21.76",
+      "url": "https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Niko1221/Strata"
+    },
+    {
+      "id": "r-313",
+      "title": "Strata #12141 · bigmax113 · 8 GB VRAM / 32 GB RAM",
+      "url": "https://github.com/Niko1221/Strata/issues/12141",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "bigmax113"
+    },
+    {
+      "id": "r-314",
+      "title": "社区实测记录 12.28 · IQ3_XXS + BF16 n-gram",
+      "url": "https://github.com/bigmax113/strata-canvas-tuning/blob/de6685b9e16a818aaeeea2bb2da91a2d4cc62646/docs/bench-results/2026-12-28-community-rtx-5070-laptop-qwen4/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "bigmax113"
+    },
+    {
+      "id": "r-315",
+      "title": "Strata #9389 · 8 GiB VRAM / 2 × 16 GiB RAM",
+      "url": "https://github.com/Niko1221/Strata/issues/9389",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "Strata 社区投稿者"
+    },
+    {
+      "id": "r-316",
+      "title": "OpenBMB 模型卡 · 15B / 2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenBMB"
+    },
+    {
+      "id": "r-317",
+      "title": "bartowski 量化表 · 8.63",
+      "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF",
+      "accessed": "2026-12-30",
+      "source_type": "third-party",
+      "publisher": "bartowski"
+    },
+    {
+      "id": "r-318",
+      "title": "ggml 类型表 · IQ3_XXS / IQ4_XS",
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/ggml/include/ggml.h",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ggml-org"
+    },
+    {
+      "id": "r-319",
+      "title": "IT之家 12.23 · 2026-12-23",
+      "url": "https://www.ithome.com/1/046/442.htm",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "IT之家（据科创板日报）"
+    },
+    {
+      "id": "r-320",
+      "title": "OpenBMB 模型卡 · 35B-A3B",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "OpenBMB"
+    },
+    {
+      "id": "r-321",
+      "title": "面壁实时 API 文档 · MiniCPM-o-5.5",
+      "url": "https://platform.modelbest.cn/console/docs/api/o5_5",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "面壁智能"
+    },
+    {
+      "id": "r-322",
+      "title": "第一财经 12.30 · 2026-12-30",
+      "url": "https://www.yicai.com/news/103513706.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "第一财经"
+    },
+    {
+      "id": "r-323",
+      "title": "华为 04.24 · DeepSeek V4",
+      "url": "https://www.sina.cn/news/detail/5291256418927070.html",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "华为官方微博（新浪刊载）"
+    },
+    {
+      "id": "r-324",
+      "title": "DeepSeek 12.14 · NVIDIA + 昇腾 950DT",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "DeepSeek"
+    },
+    {
+      "id": "r-325",
+      "title": "OFweek 08.03 · 样本估算 · 93.97% / 2.02%",
+      "url": "https://ee.ofweek.com/2026-08/ART-8110-2801-30696725.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "OFweek 电子工程网"
+    },
+    {
+      "id": "r-326",
+      "title": "17173 12.24 · Lauren Tan / Thariq Shihipar",
+      "url": "https://news.17173.com/content/12242026/093215619.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "17173"
+    },
+    {
+      "id": "r-327",
+      "title": "xQc 12.24 自述 · 2,500,000 credits / USD 100,000",
+      "url": "https://x.com/xQc/status/2136037842484637821",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "xQc"
+    },
+    {
+      "id": "r-328",
+      "title": "Net Influencer 12.28 · Thibault Sottiaux",
+      "url": "https://www.netinfluencer.com/xqc-says-100000-usd-in-openai-credits-came-with-no-agreement/",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "Net Influencer"
+    },
+    {
+      "id": "r-329",
+      "title": "广西日报 04.10 · 林陆昀 / 兰锋",
+      "url": "https://hc.gxnews.com.cn/staticpages/20260410/newgx69d85e06-21929226.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "广西日报"
+    },
+    {
+      "id": "r-330",
+      "title": "复旦《程序设计》2026 秋 · 建议",
+      "url": "https://admis.fudan.edu.cn/sgzhou/0e/9a/c33974a790170/page.htm",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "复旦大学课程页"
+    },
+    {
+      "id": "r-331",
+      "title": "据负责人提供的 BV1MbUWzHEzZ · 25 秒 / 150 分（满分 150）",
+      "url": "https://www.bilibili.com/video/BV1MbUWzHEzZ/",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "视频作者（负责人转述）"
+    },
+    {
+      "id": "r-332",
+      "title": "闪电新闻 12.23 · 刘震",
+      "url": "https://kandian.sina.cn/article_1893761531_70e081fb02003coqe.html",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "闪电新闻（新浪转载）"
+    },
+    {
+      "id": "r-333",
+      "title": "Suno 免费档说明 · 50",
+      "url": "https://help.suno.com/en/articles/9601601",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Suno"
+    },
+    {
+      "id": "r-334",
+      "title": "ACE Music V1 Flash · Apache-2.0",
+      "url": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/README.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-335",
+      "title": "ACE Music 社区许可 §4 · USD 500,000 / 30 天 / 90 天",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/raw/main/LICENSE",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "TimeDomain"
+    },
+    {
+      "id": "r-336",
+      "title": "ACE 安装指南 · 8",
+      "url": "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/INSTALL.md",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-337",
+      "title": "MAGI 模型社区许可 v1.0 · MAGI Model Community License v1.0",
+      "url": "https://huggingface.co/sand-ai/MAGI-2/raw/main/LICENSE",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-338",
+      "title": "Sand AI 项目说明 · 另获书面许可",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-339",
+      "title": "Sand AI 国内 API · 0.5",
+      "url": "https://platform.sandai.cn/docs/model-pricing/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-340",
+      "title": "B 站官微 06.05 · 雀说语训",
+      "url": "https://finance.sina.com.cn/wm/2026-06-05/doc-iniamamy2374174.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "哔哩哔哩（新浪转载）"
+    },
+    {
+      "id": "r-341",
+      "title": "解放日报 12.11 · 土豆史诗",
+      "url": "https://www.jfdaily.com/journal/getMobileArticle.htm?id=550677",
+      "accessed": "2026-12-30",
+      "source_type": "media",
+      "publisher": "解放日报"
+    },
+    {
+      "id": "r-342",
+      "title": "B 站官微 06.05 · AI 语音指导",
+      "url": "https://finance.sina.com.cn/wm/2026-06-05/doc-iniamamy2374174.shtml",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "哔哩哔哩（新浪转载）"
+    },
+    {
+      "id": "r-343",
+      "title": "Strata 项目说明 · 显存 / 内存 / 固态盘",
+      "url": "https://github.com/Niko1221/Strata",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Niko1221/Strata"
+    },
+    {
+      "id": "r-344",
+      "title": "Alex 12.14 文字索引 · 参考图 / 玩法",
+      "url": "https://x.com/alexmichael/status/2132289701050532012",
+      "accessed": "2026-12-30",
+      "source_type": "personal",
+      "publisher": "Alex（@alexmichael）"
+    },
+    {
+      "id": "r-345",
+      "title": "ACE Music 12.11 · v0.1.0",
+      "url": "https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/releases/tags/v0.1.0",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "ACE Music"
+    },
+    {
+      "id": "r-346",
+      "title": "Sand AI 国内平台 FAQ · 个人用户",
+      "url": "https://platform.sandai.cn/docs/faq/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    },
+    {
+      "id": "r-347",
+      "title": "Sand AI 创建任务说明 · 输出时长",
+      "url": "https://platform.sandai.cn/docs/create-generation/",
+      "accessed": "2026-12-30",
+      "source_type": "official",
+      "publisher": "Sand AI"
+    }
+  ]
+}

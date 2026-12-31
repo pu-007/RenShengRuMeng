@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.ttf binary
+*.csv -text
+*.tsv -text
+*.srt -text
+*.ass -text
+*.patch -text

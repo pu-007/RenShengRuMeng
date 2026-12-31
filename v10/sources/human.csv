@@ -1,0 +1,107 @@
+﻿镜头,入帧,出帧不含,来源键,编号,日期,日期口径,归属,链接或路径,依据,限定
+booking,0,180,wang,c-204,2026-12-03,报道,新华社,https://www.xinhuanet.com/20261203/384d568ec16c4ce3bc4c5dc75ec407f7/c.html,天津盲人律师王慧用手机读屏点开他和朋友推动增设的地铁“爱心预约”。车站来电确认，站务员接力。读屏软件还描述了朋友照片里的黄叶、超市招牌和玻璃窗上的光。,进站服务和照片描述分开。黄叶来自照片，不能画成 AI 在地铁里全程报路。
+yellow,180,330,wang,c-204,2026-12-03,报道,新华社,https://www.xinhuanet.com/20261203/384d568ec16c4ce3bc4c5dc75ec407f7/c.html,天津盲人律师王慧用手机读屏点开他和朋友推动增设的地铁“爱心预约”。车站来电确认，站务员接力。读屏软件还描述了朋友照片里的黄叶、超市招牌和玻璃窗上的光。,进站服务和照片描述分开。黄叶来自照片，不能画成 AI 在地铁里全程报路。
+laptop,330,510,laptop,c-313,2026-12-28,社区实测帖,bigmax113,https://github.com/Niko1221/Strata/issues/12141,bigmax113 报告在 Razer Blade 16 上跑 Qwen4-35B-A3B GSQ-RCO IQ3_XXS。Ryzen AI 9 365、RTX 5070 Laptop 8 GB 显存、32 GB 内存、Windows 11、Strata 0.1.77、CUDA 13。,作者亲试 Canvas 配置，编程等基准由 Codex 在同机另跑。单机自报，不是本片实测、最低配置或只要 8 GB 内存。
+laptop,330,510,laptop-log,c-314,2026-12-28,实测记录,bigmax113,https://github.com/bigmax113/strata-canvas-tuning/blob/de6685b9e16a818aaeeea2bb2da91a2d4cc62646/docs/bench-results/2026-12-28-community-rtx-5070-laptop-qwen4/README.md,测试用 Strata 原生包，记录列出 IQ3_XXS 主干、BF16 n-gram 表及视觉投影文件。测试改变专家缓存槽数，在同机跑编程任务。,原报告未保存上游模型修订号。可核量化组合，不能宣称与某次仓库快照逐字节相同。不能把旧片摘录通知的任务算作这台电脑的测试。
+pack,510,690,qwen-quant,c-311,2026-12-30,模型卡复核,ISTA-DASLab,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,ISTA-DASLab 为 Qwen4-35B-A3B 制作 GSQ-RCO 混合精度 GGUF。IQ3_XXS 档主文件 15.54 GB，另需 n-gram 表。模型卡列出 Strata 单卡本地推理支持。,主文件不是总下载量、运行内存或显存门槛。不能把 llama.cpp 全部上卡的数值当作 Strata 的显存需求。
+pack,510,690,strata,c-312,2026-12-30,指南复核,Niko1221/Strata,https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md,GSQ 量化各张量，RCO 按体积预算分配精度。Strata 可把这组文件整理成推理包，另读 n-gram 表，BF16 表为 40.96 GB，Q8_0 表为 21.76 GB。,GGUF 是文件格式，Strata 是推理引擎。两档表择一，不是同时装两份；不同后端支持有差异。
+engine,690,870,laptop-log,c-314,2026-12-28,实测记录,bigmax113,https://github.com/bigmax113/strata-canvas-tuning/blob/de6685b9e16a818aaeeea2bb2da91a2d4cc62646/docs/bench-results/2026-12-28-community-rtx-5070-laptop-qwen4/README.md,测试用 Strata 原生包，记录列出 IQ3_XXS 主干、BF16 n-gram 表及视觉投影文件。测试改变专家缓存槽数，在同机跑编程任务。,原报告未保存上游模型修订号。可核量化组合，不能宣称与某次仓库快照逐字节相同。不能把旧片摘录通知的任务算作这台电脑的测试。
+engine,690,870,laptop,c-313,2026-12-28,社区实测帖,bigmax113,https://github.com/Niko1221/Strata/issues/12141,bigmax113 报告在 Razer Blade 16 上跑 Qwen4-35B-A3B GSQ-RCO IQ3_XXS。Ryzen AI 9 365、RTX 5070 Laptop 8 GB 显存、32 GB 内存、Windows 11、Strata 0.1.77、CUDA 13。,作者亲试 Canvas 配置，编程等基准由 Codex 在同机另跑。单机自报，不是本片实测、最低配置或只要 8 GB 内存。
+engine,690,870,strata,c-312,2026-12-30,指南复核,Niko1221/Strata,https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md,GSQ 量化各张量，RCO 按体积预算分配精度。Strata 可把这组文件整理成推理包，另读 n-gram 表，BF16 表为 40.96 GB，Q8_0 表为 21.76 GB。,GGUF 是文件格式，Strata 是推理引擎。两档表择一，不是同时装两份；不同后端支持有差异。
+mini,870,1050,mini,c-316,2026-12-30,模型卡复核,OpenBMB,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B,MiniCPM5-15B-A2.5B 总参数 15B，每次激活约 2.5B，面向手机和电脑等设备上的智能体。,激活量不等于只存这部分权重。非 MiniCPM-o 5.5，不能移用其全双工演示。
+mini,870,1050,mini-gguf,c-317,2026-12-30,文件表复核,bartowski,https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF,该仓库列 MiniCPM5-15B-A2.5B-IQ4_XS.gguf 为 8.63 GB。,仅此作者版本的文件大小，另有缓存和运行开销。不能由此宣称 8 GB 显存整包直装或在前一台电脑实测。
+mini,870,1050,iq,c-318,2026-12-30,类型表复核,ggml-org,https://raw.githubusercontent.com/ggml-org/llama.cpp/master/ggml/include/ggml.h,ggml 类型表列 IQ3_XXS 与 IQ4_XS。,未在该表找到 IXQ；本案用具体文件标签，不擅自解释 IXQ 是什么。
+omni,1050,1200,techday,c-319,2026-12-23,报道,IT之家（据科创板日报）,https://www.ithome.com/1/046/442.htm,面壁智能在 TechDay 发布 MiniCPM-o 5.5，称其为原生全双工全模态智能体模型。,当天发布亮相，不说当日已开放权重或 API。首个、最强等排名不采用。
+omni,1050,1200,omni,c-320,2026-12-30,模型卡复核,OpenBMB,https://huggingface.co/openbmb/MiniCPM-o-5_5,模型卡描述 MiniCPM-o 5.5 在说话和调用工具时还能持续处理声音与画面，采用 35B-A3B 混合专家架构。,这是团队描述。与 Qwen4 同样写有 35B-A3B 仍是不同模型，不能套用笔记本配置。
+stream,1200,1350,omni-api,c-321,2026-12-29,文档更新,面壁智能,https://platform.modelbest.cn/console/docs/api/o5_5,官方文档索引列出通过 WebSocket 与 MiniCPM-o 5.5 实时对话，模型 ID 为 MiniCPM-o-5.5。,日期是文档更新时间。动态页据公开索引摘要，未调用接口，不保证免费或离线。
+stream,1200,1350,omni,c-320,2026-12-30,模型卡复核,OpenBMB,https://huggingface.co/openbmb/MiniCPM-o-5_5,模型卡描述 MiniCPM-o 5.5 在说话和调用工具时还能持续处理声音与画面，采用 35B-A3B 混合专家架构。,这是团队描述。与 Qwen4 同样写有 35B-A3B 仍是不同模型，不能套用笔记本配置。
+stream,1200,1350,omni-open,c-322,2026-12-30,报道,第一财经,https://www.yicai.com/news/103513706.html,第一财经报道面壁智能当天开放 MiniCPM-o 5.5 模型。,与 12 月 23 日活动分开，不据此判断任意用途的授权。
+ascend,1350,1530,ascend,c-323,2026-04-24,公告,华为官方微博（新浪刊载）,https://www.sina.cn/news/detail/5291256418927070.html,华为宣布昇腾超节点系列支持 DeepSeek V4 系列。,推理适配不等于独立完成训练，也不等于所有国产芯片都能直接运行。
+ascend,1350,1530,hybrid,c-324,2026-12-14,更新,DeepSeek,https://api-docs.deepseek.com/updates/,DeepSeek 在 V4.1 Flash 的 1214 更新中称该模型用 NVIDIA 和昇腾 950DT 联合训练。,只指这一更新说明，不推断卡数、英伟达型号或工作量分配。与四月 V4 适配分开。
+compute,1530,1710,compute,c-325,2026-08-03,报道,OFweek 电子工程网,https://ee.ofweek.com/2026-08/ART-8110-2801-30696725.html,按文中 50 座算力中心的 H100 等效算力估算，美国 45 座合计占样本的 93.97%，中国 2 座合计占 2.02%。,媒体未给可核完整抽样方法。必须同屏保留 50 座样本、H100 等效、估算。不是全球总量、国家份额、实卡数、单卡性能或训练速度。
+dsh,1710,1890,dsh,c-303,2026-12-30,复核日,xian-Prototype,https://github.com/xian-Prototype/DSH-Go,DSH Go 是社区开发的 DeepSeek Harness 手机客户端。手机能运行 DSH 引擎，模型请求交给用户配置的服务商。,仓库路径 DSH-Go，产品名有空格。不是 DeepSeek 官方客户端，也不代表手机离线跑完整模型。
+dsh,1710,1890,dsh,,2026-12-30,项目自述,DSH Go,https://raw.githubusercontent.com/xian-Prototype/DSH-Go/main/README.md,手机可运行本地引擎，亦可遥控电脑上的 DSH。客户端支持命令和文件修改。,读文件、改代码、跑测试为本片绘制的任务示意。
+sale,1890,2070,sale,c-307,2026-09-16,报道,天津日报（新浪转载）,https://finance.sina.com.cn/wm/2026-09-16/doc-inirzfsu6694436.shtml,9 月 14 日发布的是豆包手机助手消费者版。9 月 16 日努比亚 NaviX Ultra 正式发售。记者试着点咖啡，助手当时不能操作淘宝闪购、京东。,首发体验，不能推出两款应用都已正式声明拒绝，也非手机不能安装或手动下单。
+refusal,2070,2250,refusal,c-308,2026-10-15,报道,时代财经（澎湃号刊载）,https://www.thepaper.cn/newsDetail_forward_34255093,10 月 14 日 SAEP 公示期满，拒绝屏幕自动化操作的应用清单列出微信、淘宝、美团、小红书、DeepSeek 等 155 款应用。,只计当日名单，非 155 款同时在当天开始拒绝。用户仍可手动操作。
+shutdown,2250,2430,shutdown,c-310,2026-12-15,报道,AIX 财经（澎湃号刊载）,https://www.thepaper.cn/newsDetail_forward_34697350,团队 12 月 14 日公告称，当晚 22 时下线 M153 和 NaviX Ultra 的系统级智能体服务，含 GUI Agent。豆包 App 和语音助手等仍可用。,公告称功能调整。无证据表明是十月名单直接导致，不写整机停用。
+gate,2430,2610,limits,c-075,2026-12-18,公告,Anthropic,https://www.anthropic.com/news/expanding-safeguards-ai-research,Anthropic 宣布从下一版 Opus 起默认拦截部分大语言模型预训练研究请求。,不能扩大为所有 AI 研究或日常编程。
+gate,2430,2610,limits,c-214,2026-12-18,公告说明,Anthropic,https://www.anthropic.com/news/expanding-safeguards-ai-research,Anthropic 称限制出于安全考虑，可能误拦，内部研究模型不受这些限制。用户可换较早模型继续。,是同日公告的解释，不是事后向抵制者道歉或撤回限制。接口回退需自行选择。
+renew,2610,2760,boycott,c-076,2026-12-22,报道,Newsweek,https://www.newsweek.com/declaude-boycott-explained-as-anthropic-launches-new-models-12852121,Newsweek 报道 DeClaude 抵制呼吁，有用户晒出取消订阅的截图。,无法推出实际退订人数、比例或统一动机。
+desktop,2760,2940,desktop,c-205,2026-12-30,复核日,Anthropic,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude,据 Anthropic，12 月 15 至 27 日的 Claude Desktop 反欺诈测试涉及使用该应用的个人档账户不足 10%。公司已停测，称正在删除收集的数据。,排除 Team、Enterprise、API 和终端里的 Claude Code。不等于已全部删除。
+invite,2940,3120,ada,c-259,2026-12-21,系统卡,OpenAI,https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf#page=2,GPT-Ada 首批有限预览面向通过审核的受邀企业，受地域和附加条款约束。,据人文组留存的系统卡第 2 页和脚注。不要把 Voyager 整体合作范围等同首批模型权限。
+invite,2940,3120,ada,c-260,2026-12-30,帮助页复核,OpenAI,https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization,组织可以递交 Voyager 意向表，仍需审核。,提交不等于获邀。不标个人申请成功率或支持区域清单。
+invite,2940,3120,ada,c-261,2026-12-21,公告,OpenAI,https://openai.com/index/voyager/,OpenAI 描述了 GPT-Ada 指挥机械臂从 3D 打印机取出花瓶，借另一只手腕的相机侧看，扶正倾斜的花瓶。,内部实验。其后的两种做法是本片设想，不是厂商实验结论。
+vase,3120,3300,ada,c-259,2026-12-21,系统卡,OpenAI,https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf#page=2,GPT-Ada 首批有限预览面向通过审核的受邀企业，受地域和附加条款约束。,据人文组留存的系统卡第 2 页和脚注。不要把 Voyager 整体合作范围等同首批模型权限。
+vase,3120,3300,ada,c-260,2026-12-30,帮助页复核,OpenAI,https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization,组织可以递交 Voyager 意向表，仍需审核。,提交不等于获邀。不标个人申请成功率或支持区域清单。
+vase,3120,3300,ada,c-261,2026-12-21,公告,OpenAI,https://openai.com/index/voyager/,OpenAI 描述了 GPT-Ada 指挥机械臂从 3D 打印机取出花瓶，借另一只手腕的相机侧看，扶正倾斜的花瓶。,内部实验。其后的两种做法是本片设想，不是厂商实验结论。
+wait,3300,3450,wait,c-247,2026-12-28,报道,新京报,https://www.bjnews.com.cn/detail/1798451367129967.html,新京报讨论“大睡理论”的一种说法：今天难办的事，等模型更新也许就能做。,玩笑中的假设，不承诺明天模型就能完成。
+wait,3300,3450,wait,,,,创作依据,片中戏称,本片戏称，等模型升级后试抓。,
+teach,3450,3600,teach,,,,创作依据,https://tonyzhaozh.github.io/aloha/,本片设想，示教动作参考 ALOHA 项目。,
+agents,3600,3780,agents,c-224,2026-02-05,实验报告,Anthropic,https://www.anthropic.com/research/building-c-compiler,Nicholas Carlini 让 16 个 Agent 用 Rust 写 C 编译器。编译内核时，它们一度修同一个错误又相互覆盖改动。他引入 GCC 作对照，分开查错。,单个实验。不是用 C 编写，不代表常见团队规模或可减员人数。
+split,3780,3960,agents,c-224,2026-02-05,实验报告,Anthropic,https://www.anthropic.com/research/building-c-compiler,Nicholas Carlini 让 16 个 Agent 用 Rust 写 C 编译器。编译内核时，它们一度修同一个错误又相互覆盖改动。他引入 GCC 作对照，分开查错。,单个实验。不是用 C 编写，不代表常见团队规模或可减员人数。
+xqc,3960,4140,xqc,c-083,2026-12-12,转载日,Alex（据 xQc 直播）,https://x.com/alexmichael/status/2131635631868825607,留存记录定位 12 月 11 日游戏开发直播：xQc 向 Codex 解释如何像使用 Claude 时那样叫多个子智能体一起做事。,沿用 r-127 和 r-128 的存档说明，不取音视频。不表示实际并发数量或效率。
+lauren,4140,4320,lauren,c-326,2026-12-24,报道,17173,https://news.17173.com/content/12242026/093215619.shtml,报道说 Lauren Tan（土豆姐）和 Thariq Shihipar 连麦 xQc，讨论游戏开发时怎样写提示词。,外号非职称。报道日不是连麦日期。该文的无限额度说法不采用，以 xQc 本人说明为准。
+lauren,4140,4320,tips,c-344,2026-12-14,分段帖,Alex（@alexmichael）,https://x.com/alexmichael/status/2132289701050532012,Alex 的分段说明将两条建议归给 Lauren（@poteto）：给模型参考图，让它教自己图形术语；先做游戏好玩的部分，暂时放下画面。,据公开文本镜像 00:30 和 02:33 分段，未取视频。是给主播的建议，不是操作成果，日期按帖子而非直播。
+credits,4320,4500,credits,c-327,2026-12-24,本人发帖,xQc,https://x.com/xQc/status/2136037842484637821,xQc 说 Tibo 给了他 250 万 credits，折合 10 万美元，双方没有约定。,据 Net Influencer 所引原帖。不是现金、token 数、无限额度，也没有奥特曼本人赠送的证据。
+credits,4320,4500,credits-report,c-328,2026-12-28,报道,Net Influencer,https://www.netinfluencer.com/xqc-says-100000-usd-in-openai-credits-came-with-no-agreement/,报道引述 xQc 的帖子，并将 Tibo 指为 OpenAI 的 Thibault Sottiaux。xQc 用 AI 在直播中做游戏。,报道和原帖同源，非独立账单核验。“没有约定”是主播说法，不能扩成不存在任何商业关系。
+meme-token,4500,4680,meme-token,,,用户提供,网络梗图,本地梗图,天才就是　1%的灵感　加99%的token,按原图明暗排印。百分比为笑点，原图署名 xqc，未核为本人发言。
+github,4680,4860,github,c-227,2026-10-28,报告,GitHub,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/,GitHub 统计由 Agent 起草的拉取请求占比，3 月为 17%，9 月逾 40%。,分母是当月拉取请求。不是全站流量占比、提交占比或合并率。
+outage,4860,5040,outage,c-228,2026-08-20,复盘,GitHub,https://blog.github.com/news-insights/company-news/the-august-17-outage-and-the-work-ahead/,GitHub 复盘 8 月 17 日故障，持续 7 小时 47 分。流量新高时，美国中部数据中心关键组件容量不足，波及多项服务。公司称已调配团队和资源改善可用性。,不是所有服务同时全停。公司排除代码或配置变更，未归因于单个 Agent、裁员或某次提交。
+legacy,5040,5220,legacy,c-219,2026-06-17,公告,富士通,https://global.fujitsu/ja-jp/pr/news/2026/06/17-01,富士通和日本 IBM 宣布合作，计划将主机和 UNIX 服务器上的 COBOL 程序改写为 Java，转换后再借助 IBM Bob 调整代码。,是企业迁移方案，不是全国完成改造，与传真问答无因果关系。
+draft,5220,5400,draft,c-220,2026-11-23,报道,福建日报（福州大学转载）,https://news.fzu.edu.cn/info/1014/127047.htm,建筑师徐倖当场演示 AI 校审。软件标出疏散楼梯离门窗洞口过近的位置，再由人复核。,徐倖说图纸精度会带来误判。不是自动批准工程。
+jobs,5400,5580,backend,c-254,2026-12-01,首帖,LINUX DO 发帖者,https://linux.do/t/topic/3277282,发帖的后端开发者说自己组里已没有前端，页面的活也要自己接。离开的同事入职满十年时还收到过花。,个人自述。没有公司层面人事结论。
+resume,5580,5760,front,c-256,2026-12-14,首帖,LINUX DO 发帖者,https://linux.do/t/topic/3356649,另一名前端自述在裁员名单上，谈到公司业绩和缩支，也担忧 AI 进展。,个人自述。和前两人无既定关系，不能说被 AI 取代。
+editing,5760,5940,editing,c-255,2026-12-09,首帖,LINUX DO 发帖者,https://linux.do/t/topic/3329856,一位前端自述被裁后投简历少有回音，学剪辑，接下 AI 短剧兼职。,个人自述。不能当作转行成功率。
+pencil,5940,6120,written,c-231,2026,考试年度,安徽建筑大学,https://www.ahjzu.edu.cn/_upload/article/files/6f/84/3e9dfa6d499a97167aaece606f6b/cf2e1b8f-26d3-45d9-9296-e6356d16bf62.pdf#page=15,该校专升本 C 语言程序设计大纲列闭卷笔试和编程题，参考书为苏小红等《C 语言程序设计》。,纸笔镜头仅据该项大纲，非实拍考场、人大课堂或谭浩强教材配套试卷。
+offline,6120,6300,offline,c-230,2026-11-25,报道,中国青年报（中国人民大学转载）,https://news.ruc.edu.cn/2125395952995086337.html,卫雅珂参与教授的人大大一 C 语言课每月断网小测，学生自己敲代码。另有一门 Python 课要求向助教讲思路。,这里是键盘手敲，不能画成纸笔手写 C。两种考核不能拼成同一课。
+carriage,6300,6480,c-055,c-055,2026-12-25,报道日 09:29,21 财经转载中国青年报，文中引都市快报核实,https://m.21jingji.com/article/20261225/herald/682e1458f22b05aaa01e1ae9d37d0fb9.html,报道据截图描述，马车制造专业学生正在拍毕业合影，一人听说汽车已经发明。题图据报道出自广州市高三年级调研测试语文卷。,日期取报道日，考试确日和教育部门原卷待核。题意转述，画面原创示意，片中追问由本片提出。
+carriage,6300,6480,c-055,r-051,2026-12-27,报道日 11:57,封面新闻 · 马晓玉、杨旭斌,https://www.thecover.cn/news/7JSswaZz4cOH90qSdq8Jkw==,报道依据流传的漫画截图，提到毕业合影、气泡里汽车已发明的消息及据此作文的要求。,12 月 25 日也是文中受访教师谈话日期。画中人物、场景和车辆均属题设示意。
+course,6480,6660,course,c-330,2026-09,学期起始月,复旦大学课程页,https://admis.fudan.edu.cn/sgzhou/0e/9a/c33974a790170/page.htm,第十节“如何学习”下的建议原文为“作业，先自己做，不会做再咨询AI”。谭浩强的书列作参考。,以本条替代 c-233 的“要求”。不是严禁用 AI、强制独立提交或复旦统一校规，未指定谭书版次。
+exam,6660,6840,exam,c-331,2026-12-30,负责人提供日,视频作者（负责人转述）,https://www.bilibili.com/video/BV1MbUWzHEzZ/,据负责人提供的视频说明，试题为 2027 考研数学一考生回忆版，GPT-6.3 Astra 以最高推理档闭卷断网作答。25 秒是模型自计，150/150 是视频作者复核。,未访问 B 站或独立复核。不是正式试卷、官方阅卷或外部计时。日期不是视频发布日期，不沿用数学二、旧作者或自拟换元题。
+marks,6840,7020,exam,c-331,2026-12-30,负责人提供日,视频作者（负责人转述）,https://www.bilibili.com/video/BV1MbUWzHEzZ/,据负责人提供的视频说明，试题为 2027 考研数学一考生回忆版，GPT-6.3 Astra 以最高推理档闭卷断网作答。25 秒是模型自计，150/150 是视频作者复核。,未访问 B 站或独立复核。不是正式试卷、官方阅卷或外部计时。日期不是视频发布日期，不沿用数学二、旧作者或自拟换元题。
+pancake1,7020,7140,joke,,,,创作依据,v2-human/v7/human/pages.txt,作者三拍原话，2026-12-30 经负责人转交。,
+pancake2,7140,7260,joke,,,,创作依据,v2-human/v7/human/pages.txt,作者三拍原话，2026-12-30 经负责人转交。,
+pancake3,7260,7380,joke,,,,创作依据,v2-human/v7/human/pages.txt,作者三拍原话，2026-12-30 经负责人转交。,
+lyrics,7380,7560,writer,c-238,2026-08-14,报道,新华网,https://www.news.cn/ent/20260814/9ce449bc5c144daca7334dd89f14df65/c.html,杨先生喜欢写歌词，不会编曲和演唱，用 AI 补上这两步。,未披露职业、曲名、歌词主题、平台名或所用模型。不能替他指定 Suno 或套用刘震的经历。
+zibo,7560,7740,zibo,c-332,2026-12-23,报道,闪电新闻（新浪转载）,https://kandian.sina.cn/article_1893761531_70e081fb02003coqe.html,自媒体创作者刘震航拍淄博乡村，自己写词，让 AI 编曲演唱。《淄博岁岁暖》与“淄博文旅”抖音号共创首发，后来登上淄博百姓春晚。,另一个有姓名和创作主题的例子，不是 B 站首发。只核文字，不用歌曲和影像。
+suno,7740,7920,suno,c-333,2026-12-30,规则复核,Suno,https://help.suno.com/en/articles/9601601,Suno 免费档每天刷新 50 点，此档生成歌曲限个人非商业用途，不能变现。,点数不是歌曲数，不能推定发表权、版权或付费后自动追溯商用。
+flash,7920,8100,ace,c-334,2026-12-30,项目说明复核,ACE Music,https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/README.md,ACE Music V1 Flash 可在本地推理，项目代码按 Apache-2.0 发布。,不是 ACE Studio 或 ACE-Step。代码许可不能套给模型权重，不能用本地版代指在线服务。
+flash,7920,8100,ace-license,c-335,2026-12-08,许可修订,TimeDomain,https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/raw/main/LICENSE,权重有单独的社区许可。按协议年收入首次超过 50 万美元须在 30 天内书面通知，已有使用可继续 90 天，其后须另获书面许可。,收入有合并计算规则；主要用于音乐生成的托管服务另有限制及例外，不能以未过收入线概括全部商用条件。
+flash,7920,8100,ace-gpu,c-336,2026-12-30,安装指南复核,ACE Music,https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/INSTALL.md,项目为 8 GB 显卡列出分阶段模式，一次只运行一个工作进程，数据在 RTX 3080 上模拟。,不写成原生 8 GB 卡实测、整机只需 8 GB 或这台 Strata 笔记本的测试。
+magi,8100,8280,magi-price,c-339,2026-12-30,价表复核,Sand AI,https://platform.sandai.cn/docs/model-pricing/,国内平台价表列 magi-2 的 1080p 输出每秒 0.5 元。,价格不代表权重许可。不得套用 magi-2.5 的批处理折扣。未付费调用。
+magi,8100,8280,magi-duration,c-347,2026-12-30,文档复核,Sand AI,https://platform.sandai.cn/docs/create-generation/,国内平台可按整秒指定输出时长，范围是 4 至 30 秒。以 MAGI-2 的 1080p 输出为例，按价表每秒 0.5 元算，4 秒为 2 元。,结合 c-339 试算一次输出费用，未下单。不同模型和素材模式须查各自配置。
+license,8280,8460,magi,c-337,2026-12-29,许可署日,Sand AI,https://huggingface.co/sand-ai/MAGI-2/raw/main/LICENSE,MAGI-2 非商业使用须遵守社区许可。材料或输出用于商业目的前，需另签书面商用许可并取得明确授权。,营利组织内部评估也在商用范围，不能写成开源即可随意商用。平台服务另看合同。
+license,8280,8460,magi-code,c-338,2026-12-30,项目说明复核,Sand AI,https://github.com/SandAI-org/MAGI-2,MAGI-2 的权重、推理代码和文档均按该社区许可提供。用它或输出训练其他模型须另获书面许可。,第三方组件沿用各自授权。与 ACE 的代码许可不能互换。
+crossing,8460,8640,bridge,c-036,2026-12-14,留存作品页,数字生命卡兹克,https://www.bilibili.com/video/BV1wmCQz5Etm/,作者发布《GPT-6.3 Astra 24小时重现〈清明上河图〉》，简介以汴河、市井等为漫游线索。,仅用留存元数据，不按自述推算成本，不把作品当成作者的个人答案。
+camera,8640,8820,camera,c-236,2026-11-26,报道,每日经济新闻,https://www.nbd.com.cn/articles/2026-11-26/4659994.html,摄影师法帝斯丁把旧作《青舞》做成短片。为让同一个人跳完一支舞，得先固定五官和服装，免得切镜后换了发型。,订单变化是他自己的经历。不能代表摄影行业，也不用原照或原片。
+ride,8820,9000,ride,c-235,2026-03-11,报道,Vista 看天下（虎嗅刊载）,https://www.huxiu.com/article/4841234.html,艺考生余念（化名）集训时试用 AI 改参考图。考题“温暖的回忆”，原图是一位长辈黄昏时在家门口弯腰扶孩子学骑车。她调光色四五次，仍嫌少了点情绪。后来她说有时三五个词就能改满意。,原图已有长辈和孩子，不是从文字生成家庭回忆，不是作者亲历。后来顺手是总体经验，未说是同图最终成功。画室助教钱元是另一人。
+tint,9000,9180,ride,c-235,2026-03-11,报道,Vista 看天下（虎嗅刊载）,https://www.huxiu.com/article/4841234.html,艺考生余念（化名）集训时试用 AI 改参考图。考题“温暖的回忆”，原图是一位长辈黄昏时在家门口弯腰扶孩子学骑车。她调光色四五次，仍嫌少了点情绪。后来她说有时三五个词就能改满意。,原图已有长辈和孩子，不是从文字生成家庭回忆，不是作者亲历。后来顺手是总体经验，未说是同图最终成功。画室助教钱元是另一人。
+clinic,9180,9360,clinic,c-329,2026-04-10,报道,广西日报,https://hc.gxnews.com.cn/staticpages/20260410/newgx69d85e06-21929226.shtml,广西清潭村村医林陆昀被问到医保，以前得打电话问村干部，现在用手机问村务 AI 助理。另在合寨村，书记兰锋记下村民挑的错，屏南乡每周复盘错答和漏答。,两村两人，不能拼成同一诊室。说的是医保政策咨询，不是 AI 看病或替人审批。
+correct,9360,9540,clinic,c-329,2026-04-10,报道,广西日报,https://hc.gxnews.com.cn/staticpages/20260410/newgx69d85e06-21929226.shtml,广西清潭村村医林陆昀被问到医保，以前得打电话问村干部，现在用手机问村务 AI 助理。另在合寨村，书记兰锋记下村民挑的错，屏南乡每周复盘错答和漏答。,两村两人，不能拼成同一诊室。说的是医保政策咨询，不是 AI 看病或替人审批。
+speech,9540,9720,speech,c-340,2026-06-05,平台稿,哔哩哔哩（新浪转载）,https://finance.sina.com.cn/wm/2026-06-05/doc-iniamamy2374174.shtml,听障 UP 主“手语朋友圈”的李朋程植入人工耳蜗后发现，听得到和能开口说不同。他和伙伴做了“雀说语训”，对着手机练发音，读错时有反馈。,平台介绍，非医疗效果验证。县城孩子掏出手机练习是他的设想，不是可还原的真实用户经历。
+student,9720,9900,student,c-341,2026-12-11,采访,解放日报,https://www.jfdaily.com/journal/getMobileArticle.htm?id=550677,高中生 UP 主“土豆味小哲”做像素游戏《土豆史诗》，自己梳理玩法，交给 AI 写代码，再自己测试、剪视频，按评论调整灵敏度和操作设置。,不等于零基础或全部由 AI 完成。与 Lauren Tan 的外号无关。
+releaseFace,9900,10080,face,c-243,2026-09-01,报道,21世纪经济报道（新浪转载）,https://finance.sina.com.cn/wm/2026-09-01/doc-iniqitrp7966976.shtml,新爪创始人余子林介绍人像按项目授权。其合作方腾瑞云从热门 AI 剧和广告里找画面，和人像库比对，查找疑似越权使用。,公司自述。是抽查工作，不足以确认独立新职业、收入或认定侵权。
+dispute,10080,10260,drama,c-245,2026-10-14,报道,界面新闻,https://www.jiemian.com/article/15183853.html,报道时白菜一案已在开庭前和解。七海另案于 10 月 10 日开庭，未当庭宣判。,两个原告、两案。不能说七海和解或法院已判侵权，勿外推为年底进度。
+dispute,10080,10260,drama,c-244,2026-04-03,报道,新京报,https://m.bjnews.com.cn/detail/1775178114168286.html,汉服妆造博主白菜收到朋友截图，找出 AI 短剧《桃花簪》，发现反派“刘大”很像自己以前拍的写真。,是本人质疑。不能据肖似认定取图路径或侵权，不用真人脸或原剧截图。
+reel,10260,10440,food,c-250,2026-12-20,刊载,红星新闻（澎湃号刊载）,https://www.thepaper.cn/newsDetail_forward_34748888,日食记团队 12 月 16 日公开相机原片、花絮和工程素材。姜老刀 19 日受访说团队用 AI 整理和检索素材，否认在视频内容中使用 AI 生成的镜头。,采访与刊载日期不同。只陈述团队回应，不能替团队鉴定，不能说原片已被拿去训练。
+flood,10440,10620,flood,c-258,2026-09-03,刊载,国际商报（央视网刊载）,https://business.cctv.com/2026/09/03/ARTIbX22PgUBhIqBfhemz7KS260903.shtml,央视网刊载的《国际商报》文章引行业报告，2026 年上半年抖音端新增原生 AI 短剧 22.19 万部。,原网页署国际商报，按正文首处抖音口径，不写全平台、单集数或成功率。旧 c-039 署名不采用。
+choice,10620,10800,poem,c-239,02-05,报道页月日,三联生活周刊（中读）,https://www.lifeweek.com.cn/h5/article/detail.do?artId=262319,报道记载 B 站 UP 主 @超Carry的柴西 和 @有山先生 在宁夏朗诵王维《使至塞上》，停顿、换气、再念。,页面只显月日。不是作品发布日期，未核 BV。可谈朗诵动作，不推断用过或没用过 AI。
+lunch,10800,10980,lunch,c-246,2026-02-18,研究者访谈,加州大学伯克利分校,https://vcresearch.berkeley.edu/news/does-ai-actually-free-workers-time,Xingqi Maggie Ye 与 Aruna Ranganathan 在美国一家科技公司观察八个月，发现有人在午饭时、开会前或晚上想起工作就给 AI 发指令。,仅该公司的质性研究，不能说一定更累。加州大学系统 02.26 刊载同一访谈，不是第二项研究。
+clock,10980,11160,price,c-067,2026-09-10,历史价表,DeepSeek,https://api-docs.deepseek.com/zh-cn/news/news260910,当时的 V4.1 Flash API 人民币价表对工作日午间设闲时价，按北京时间。,只指当期特定接口，不是当前通用折扣或员工加班证明。
+poll,11160,11340,poll,c-042,2026-07-24,调查发布,后浪研究所,https://news.qq.com/rain/a/20260724A0AB3N00,后浪研究所这份调查里约九成受访者认可 AI 提高效率。,只适用于该样本，不知道他们与自评焦虑者的重合比例。
+poll,11160,11340,poll,c-251,2026-07-24,调查发布,后浪研究所,https://news.qq.com/rain/a/20260724A0AB3N00,后浪研究所调查 1008 人，AI 焦虑自评满分 5 分，30.5% 的受访者选了 4 分或 5 分。,与效率是同一调查的不同题，不证明提效引发焦虑。非全体青年推断。
+calendar,11340,11520,rest,c-252,2026-12-17,报道,广州日报,https://huacheng.gz-cmc.com/pages/2026/12/17/cc5fe7e593ed40b0a4eb487e5f798e6c.html,广州日报据接近劲牌公司的人士报道，企业宣布拟从 2027 年 1 月 1 日起每周工作四天半。,是计划，不能当作已落实的休假，也不能证明 AI 直接换来假期。
+wheel,11520,11790,habits,c-253,2026-10-14,个人发帖,微博个人用户,https://weibo.com/2/detail/5353909876953804,一名网友把“大水”“大蛋”“大睡”列在同一张生活清单里，提到喝白水、吃水煮蛋、按时睡觉。,只作网络用法示例，不主张首发、营养建议或健康功效。
+later,11790,11970,jokeAI,c-247,2026-12-28,报道,新京报,https://www.bjnews.com.cn/detail/1798451367129967.html,新京报讨论“大睡理论”的一种说法：今天难办的事，等模型更新也许就能做。,玩笑中的假设，不承诺明天模型就能完成。
+steps,11970,12150,feng,c-248,2026-12-12,个人发帖,Yocar-冯骥,https://weibo.com/2/detail/5375328589448230,冯骥在原帖中提到“好好睡觉、好好吃饭、好好运动、与人为善”。,仅为个人意见，原帖节引。不要沿用 c-058 媒体转述里的增词，不挪到第六问作答。
+artwork,12150,12240,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+idea,12240,12330,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+street,12330,12420,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+town,12420,12510,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+question,12510,12660,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+walk,12660,12870,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+view,12870,13050,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+whale,13050,13230,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+leaf,13230,13410,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+ripple,13410,13530,park,,,作者供图,词潮与人文,本地角色图集,四位行人及鲸耳纸箱为作者供图，纸刻街景、鲸和漩涡由人文组绘制。,公园戏剧动作。
+brush,13530,13770,book,,,,创作依据,https://www.chinawriter.com.cn/n1/2020/0904/c404080-31849418.html,刘慈欣《三体Ⅱ·黑暗森林》节引。,

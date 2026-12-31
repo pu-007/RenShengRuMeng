@@ -1,0 +1,33 @@
+{
+  "commits": {
+    "v2-rough-cut": "75893cb01a432cbb193bd026c61e9651bb49b8a2",
+    "v3-paper": "8b53271871e377c0d9c8fa43c5badd90aba44ec8",
+    "v3-words": "9f29b4051efc7e56e6d0b5619c89869ec00df32a",
+    "v2-human": "f1b2ad5f9446c5b72cb48720bb2a585f0db23bd5",
+    "razorfish": "2c8820d2fdb76d84c2e5aa2e3523cf8061adfdbb",
+    "v3-fall": "d68c9c69ead391e7b31e3ef6ad53873c67eed56f"
+  },
+  "sha256": {
+    "v3-paper/v3/paper/out/v5/manifest.json": "abecd16c8466b238e75a0d5508ff0120efadbb79f88a3cfb4f3ed95cd378d125",
+    "v3-words/v3/words/out/words-v5.mp4": "341438d86782e99e41d3f2cc94d20f0fa88a3e9fb7f5de5420b98a655953e688",
+    "v3-words/v3/words/out/v5/cues.csv": "f41325eda03cc623adfd8c4d0b42a00ac112e5077e819c9f042d6e0ae15e5c3e",
+    "v3-words/v3/words/out/v5/poses.csv": "1e5413aa9c1fc8f1edb371788c4ebffa9584020df8b2512d2a1c8217aad31690",
+    "razorfish/research/v5/cards.md": "74802770b965e10c33db8a416c42c87dfcf2a8dcd10feed5ff67a74e901d57a4",
+    "v2-rough-cut/v4/out/rsrm-v4-master.mp4": "c97654f6092a59a57d1e84a3cfca4344be10d4257211a2f569339103e8d86240",
+    "v2-rough-cut/v4/out/rsrm-v4-master.srt": "bfc7783fff3413b192dcdfbeb380352f2aba9e0e72484dd6189c37e8dfe5222e",
+    "v2-rough-cut/v4/out/voice.csv": "b04e2b3248b1a3fb6c1ea71be57be046f7166b91a9ff14dd89017ead7014c56a",
+    "v2-rough-cut/v4/inputs.json": "8f825fbb64a9a65ab77c5dce958a23121ff4b7657d524053c1bb81cabf0a8d61",
+    "v2-human/v5/human/out/master.mp4": "cf2279352fd09e83dbc4148165521c67cd5d104909dd372e849d81cb0bd70804",
+    "v2-human/v5/human/out/chapter-music.wav": "7b661192ffaea456be3d7cb9bafa0b22a3ec9b66914f1aba6dea69d934dc7825",
+    "v2-human/v5/human/out/chapter-foley.wav": "57c877072a39f991140eee438a8762708337cb830f13f5217c8bcc830a86a2ca",
+    "v2-human/v5/human/out/human.srt": "f43780ad1d1b20344ecd851fd7cac933f9af8764fcb71d4a2fc6d2bdbbfd5b68",
+    "v2-human/v5/human/out/voice.csv": "0ac6992b391cc1fb6d87f9592a533653808d2b9aadd4424c239e1256481ddec1",
+    "v2-human/v5/human/out/beats.csv": "3930f3d69fbe7a4b431cd5f381aa48419503b494b0ae3c20b007358e49c9677a",
+    "v2-human/v5/human/out/windows.csv": "57dee30f8e7fa906f5f270d09d8819cfd2a9291891962fae71d3328b15a95e70",
+    "v2-human/v5/human/out/events.csv": "6fc225ce396dc8c84fc612d94389f36c1ff813c9298fab854ed78ef8caa28cd7",
+    "v2-human/v5/human/out/master.srt": "f43780ad1d1b20344ecd851fd7cac933f9af8764fcb71d4a2fc6d2bdbbfd5b68",
+    "v3-fall/v3/fall/v5/out/opening.mp4": "b68729bbe3f206d459ee347ddeb10703f997f552ea1e530fd0af67c078e30175",
+    "v3-fall/v3/fall/v5/out/climax.mp4": "17101fb7253d0e9c9aeec2a470bd47122141889defeab6568973360ea7c42817",
+    "v3-fall/v3/fall/v5/cue.csv": "7c3ac0b286f895dcb418ae1888435a431e7a111b4616ad4a7501a8f4f9d3d896"
+  }
+}

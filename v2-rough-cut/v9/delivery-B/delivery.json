@@ -1,0 +1,32 @@
+{
+  "master": {
+    "video_packets": 28919,
+    "video_sha256": "1a87599ce0009f7d109e8f7eab81fd348a349887013dbd1a9a85287fcb23604b",
+    "audio_sha256": "fc184f318a419663c0c57e4a75fade7837d8512b98fb24026da72fc7b02d2c0c",
+    "audio_packets": 45187,
+    "changed_packets": 235,
+    "aac_interval": [
+      40498176,
+      40738816
+    ],
+    "bytes": 1359123457,
+    "sha256": "02fba9c00e1b495f1e8d1e45b8c24b41ee37af14626eadc369705f6b91df31a6",
+    "source": "dbec6b92cc2595c2a2784f174a3ee4cec5c73cdb8b8d57ce9f666b364e75615c",
+    "srt": "411e176f35bd06dda7f5c78175600cd27c721773bc1225c0aea8514cc86c2342"
+  },
+  "review": {
+    "video_packets": 28919,
+    "video_sha256": "cad764ef797b4d43aeb91ca2096712a329c2da2bdee80162f52a2818bb903046",
+    "audio_sha256": "dce64071bd10e22da66bff8bf692a6d954b9f9046ea3714cc06e32183b083567",
+    "audio_packets": 45187,
+    "changed_packets": 235,
+    "aac_interval": [
+      40498176,
+      40738816
+    ],
+    "bytes": 49986122,
+    "sha256": "4492abaf1f83459e37befd8121036eedfc39838aa2c051386dffc665099214f6",
+    "source": "5f65aa986b357d4d097755872ada1917569fe79d7e670c6a4c9d9bf6ee06da97",
+    "srt": "411e176f35bd06dda7f5c78175600cd27c721773bc1225c0aea8514cc86c2342"
+  }
+}

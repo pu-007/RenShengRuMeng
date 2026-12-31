@@ -1,0 +1,14 @@
+shot	v6_frame	in	out_exclusive	start	stop	text	basis	v7_frame	source
+agent	10161	0	87	9	82	给个目标，它能拆成几步	Agent	10341	https://openai.com/index/harness-engineering/
+mcp	10248	87	174	91	172	换个助手，也能用同一套工具	MCP	10428	https://blog.modelcontextprotocol.io/posts/2026-07-28
+skill	10335	174	250				Skill	10515	-
+harness	10411	250	345	266	340	谁能改原稿，得先说好	c-086	10591	https://openai.com/index/harness-engineering/
+loop	10506	345	427				循环停止条件	10686	-
+rose	10588	427	603	470	581	这部片子也由几组 AI 助手分头做	本片制作 c-081	10768	v2-joins/v8/credits/out/cuts.csv · https://orca.dev/docs/llms.txt
+desktop	10764	603	687				c-205	10944	-
+ade	10848	687	801				本片制作	11028	-
+code	10962	801	942				c-086	11142	-
+codex	11103	942	1010				角色	11283	-
+bot	11171	1010	1077				c-208	11351	-
+fish	11238	1077	1201	1077	1148	大肥鱼，带你出门啦	作者昵称 c-303	11418	https://github.com/xian-Prototype/DSH-Go
+night	11362	1201	1260				夜窗接人物	11542	-

@@ -1,0 +1,71 @@
+id,chapter,shot,start,text,basis,source
+1,montage,map,"00:00:30,133",你随时可以叫停它,c-068,https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315
+2,tools,build,"00:00:34,600",这支片子，是用代码做的,build,v3-swarm/v3/swarm/v7/head.mjs · v2-joins/v8/credits/film.py · v3-paper/v3/paper/v8/players.mjs
+3,tools,ai,"00:00:37,933",写代码时，我们也用上了 AI,ai,v2-joins/v8/credits/score.tsv
+4,tools,bow,"00:00:41,400",手工取火，弓钻靠摩擦生热,drill,https://www.nps.gov/teachers/classrooms/forces-tools.htm
+5,tools,fire,"00:00:45,233",有了火种，还得把火绒引着,drill,https://www.nps.gov/teachers/classrooms/forces-tools.htm
+6,tools,steam,"00:00:48,900",工业革命时，一台蒸汽机带动成排织机,steam,https://news.lancashire.gov.uk/news/steaming-ahead-witness-burnleys-famous-peace-engine-powering-queen-street-mills-unique-weaving-shed
+7,tools,loom,"00:00:53,667",梭子自己跑，断了线还得织工接,loom,https://www.nps.gov/articles/000/weave-room-frequently-asked-questions.htm
+8,tools,chip,"00:00:57,633",用上电脑，改一笔账，合计也跟着变,calc,https://support.microsoft.com/en-us/excel/enter-a-formula
+9,tools,agent,"00:01:02,100",如今，写公式也能请 AI 帮忙,agent,https://openai.com/index/harness-engineering/
+10,tools,january,"00:01:05,700",这一年变了多少？从一月看起,jan,https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml
+11,news,shopping,"00:01:16,300",别家有券，它会替我去那儿买吗？,c-062 bc-005,https://www.bilibili.com/video/BV1gokjBqEEM/
+12,news,coverage,"00:01:22,033",留言人不看好这项考核,bc-018 c-302,https://www.bilibili.com/video/BV14rzQB9EJj/
+13,news,tea,"00:01:31,867",一句话点的奶茶，得有人一杯杯做,c-040,https://www.mrjjxw.com/articles/2026-02-06/4253082.html
+14,news,novel,"00:01:41,233",有观众想把画面拆成几层来改,bc-041,https://www.bilibili.com/video/BV1m4FXzyECF/
+15,news,arc,"00:01:48,767",年底再看这套图形题,c-001,https://arcprize.org/leaderboard
+16,news,line,"00:01:54,433",有人还带着孩子一起来了,深圳,https://www.sznews.com/news/content/2026-03/06/content_31966952.htm
+17,news,march,"00:02:05,167",微信指数看热度，装了几台得另算,c-028,https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml
+18,news,sora,"00:02:24,300",这个接口，留到了九月,c-069,https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq
+19,news,hermes,"00:02:34,567",要是排到一半，想改主意呢？,c-089,https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7
+20,news,effort,"00:02:40,467",查个错字，要想多久？,paper-16,https://www.anthropic.com/news/claude-opus-4-8
+21,news,lab,"00:02:51,900",实验做什么，先由化学家来选,c-027,https://openai.com/index/ai-chemist-improves-reaction/ · https://molecule.one/posts/how-does-it-feel-to-run-a-laboratory-used-mainly-by-an-ai
+22,news,survey,"00:03:09,700",觉得省时的人里，有多少也焦虑？,c-041 c-042 c-063,https://news.qq.com/rain/a/20260724A0AB3N00
+23,news,protocol,"00:03:15,633",软件和工具，先约好怎么传话,c-077,https://blog.modelcontextprotocol.io/posts/2026-07-28
+24,news,h3,"00:03:19,767",H3 首批没开放完整的 2K 流程,H3,https://www.minimax.io/news/minimax-h3-open-source
+25,news,song,"00:03:26,467",主创身在各地，共用一套场景图,paper-05,https://finance.sina.com.cn/jjxw/2026-11-08/doc-inixyrxk4277138.shtml
+26,news,adjust,"00:03:37,333",标题多一行，版面还够吗？,c-090,https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31
+27,news,flow,"00:03:48,567",这里说的爆破，指解失去光滑性,c-022,https://openai.com/index/navier-stokes-solution/
+28,news,price,"00:03:54,633",中午 12 点到 2 点也算闲时,paper-08,https://api-docs.deepseek.com/zh-cn/img/v4.1_260910_price_cn.jpeg
+29,news,api,"00:04:09,133",其他软件也调不了 Sora 了,c-069,https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq
+30,news,prototype,"00:04:35,967",在飞书里派活，报告能发回原对话,c-088,https://github.com/deepseek-ai/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4
+31,news,history,"00:04:41,967",八月开播，前十季每集不到两分钟,paper-05 paper-07,https://www.news.cn/ent/20261111/44f56a0c5c8a4079973989a9eadc891e/c.html https://finance.sina.com.cn/jjxw/2026-11-08/doc-inixyrxk4277138.shtml
+32,news,physics,"00:04:48,000",这 50 道题当时还没发表,c-023 v2,https://arxiv.org/abs/2610.16733 https://arxiv.org/abs/2610.16733v2
+33,news,jobs,"00:04:53,100",公司还打算缩小团队规模,c-084,https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/
+34,news,progress,"00:05:07,300",退下来的旧题也算在内,paper-23,https://artificialanalysis.ai/evaluations/artificial-analysis-progress-index
+35,news,ashes,"00:05:30,067",刚学会怎么问，又得学怎么分工了,随笔,v3-paper/v3/paper/year/ashes.mjs
+36,words,agent,"00:05:35,867",给个目标，它能拆成几步,Agent,https://openai.com/index/harness-engineering/
+37,words,mcp,"00:05:38,600",换个助手，也能用同一套工具,MCP,https://blog.modelcontextprotocol.io/posts/2026-07-28
+38,words,harness,"00:05:44,433",谁能改原稿，得先说好,c-086,https://openai.com/index/harness-engineering/
+39,words,rose,"00:05:51,233",这部片子也由几组 AI 助手分头做,本片制作 c-081,v2-joins/v8/credits/out/cuts.csv · https://orca.dev/docs/llms.txt
+40,words,fish,"00:06:11,467",大肥鱼，带你出门啦,作者昵称 c-303,https://github.com/xian-Prototype/DSH-Go
+41,human,booking,"00:06:47,367",王慧和朋友推动增设了这项预约,wang,https://www.xinhuanet.com/20261203/384d568ec16c4ce3bc4c5dc75ec407f7/c.html
+42,human,pack,"00:07:03,633",有些数存个近似值，就能省空间,qwen-quant strata,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md
+43,human,engine,"00:07:09,633",有些权重还能放进内存或固态盘,c-343,https://github.com/Niko1221/Strata
+44,human,ascend,"00:07:31,633",让模型学答题是训练，答题时用推理,ascend hybrid,https://www.sina.cn/news/detail/5291256418927070.html https://api-docs.deepseek.com/updates/
+45,human,compute,"00:07:37,633",这批样本能代表整个国家吗？,compute,https://ee.ofweek.com/2026-08/ART-8110-2801-30696725.html
+46,human,dsh,"00:07:43,633",出门在外，也能遥控电脑上的助手,dsh,https://github.com/xian-Prototype/DSH-Go https://raw.githubusercontent.com/xian-Prototype/DSH-Go/main/README.md
+47,human,sale,"00:07:49,633",换成京东，助手也点不了,sale,https://finance.sina.com.cn/wm/2026-09-16/doc-inirzfsu6694436.shtml
+48,human,gate,"00:08:07,633",公司内部的研究模型不受这项限制,limits,https://www.anthropic.com/news/expanding-safeguards-ai-research
+49,human,desktop,"00:08:18,633",公司说，正在删除收集的数据,desktop,https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+50,human,vase,"00:08:30,633",这回扶正了，换只瓶子呢？,ada,https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf#page=2 https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization https://openai.com/index/voyager/
+51,human,split,"00:08:52,633",几个助手一度在修同一个错误,agents c-224,https://www.anthropic.com/research/building-c-compiler
+52,human,xqc,"00:08:58,633",他想让 Codex 像 Claude 一样叫帮手,xqc,https://x.com/alexmichael/status/2131635631868825607
+53,human,lauren,"00:09:04,633",说不清画风，还能让 AI 教你术语,tips,https://x.com/alexmichael/status/2132289701050532012
+54,human,github,"00:09:22,633",提了修改，最后能用上多少？,github,https://blog.github.com/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+55,human,legacy,"00:09:34,633",换成 Java，旧规矩能留全吗？,legacy,https://global.fujitsu/ja-jp/pr/news/2026/06/17-01
+56,human,draft,"00:09:40,633",软件圈出疑点，建筑师还得复核,draft,https://news.fzu.edu.cn/info/1014/127047.htm
+57,human,jobs,"00:09:46,633",前端做页面，后端处理传来的数据,backend,https://linux.do/t/topic/3277282 https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction
+58,human,offline,"00:10:10,633",写完以后，能给同学讲明白吗？,offline,https://news.ruc.edu.cn/2125395952995086337.html
+59,human,exam,"00:10:28,633",有了答案，手写推导还能练什么？,exam · 负责人转述视频说明，片中设问,https://www.bilibili.com/video/BV1MbUWzHEzZ/
+60,human,zibo,"00:10:58,633",这首歌由刘震和淄博文旅共同首发,zibo,https://kandian.sina.cn/article_1893761531_70e081fb02003coqe.html
+61,human,suno,"00:11:04,633",点数用完了，还想接着试呢？,suno,https://help.suno.com/en/articles/9601601
+62,human,flash,"00:11:10,633",换到本地，自己的显卡带得动吗？,ace-gpu,https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/INSTALL.md
+63,human,camera,"00:11:34,633",摄影师想让照片里的人跳完一支舞,camera,https://www.nbd.com.cn/articles/2026-11-26/4659994.html
+64,human,tint,"00:11:46,633",后来改图，她说有时几个词就够了,ride,https://www.huxiu.com/article/4841234.html
+65,human,speech,"00:12:04,633",李朋程自己就是听障人士,speech,https://finance.sina.com.cn/wm/2026-06-05/doc-iniamamy2374174.shtml
+66,human,student,"00:12:10,633",这款像素游戏叫《土豆史诗》,student,https://www.jfdaily.com/journal/getMobileArticle.htm?id=550677
+67,human,releaseFace,"00:12:16,633",他说，合作方会拿剧中人脸跟图库比对,face,https://finance.sina.com.cn/wm/2026-09-01/doc-iniqitrp7966976.shtml
+68,human,dispute,"00:12:22,633",另一位博主白菜，在开庭前和解了,drama,https://www.jiemian.com/article/15183853.html https://m.bjnews.com.cn/detail/1775178114168286.html
+69,human,later,"00:13:19,633",还记得等模型升级的「大睡派」吗？,wait jokeAI,v2-human/v8/human/out/events.csv · https://www.bjnews.com.cn/detail/1798451367129967.html
+70,credits,build,"00:15:36,700",初版先渲出无声片，再把声音配上,初版 render --muted、FFmpeg 音画合成,justfile:37-45 · scripts/mix_audio.sh

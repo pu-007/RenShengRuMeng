@@ -1,0 +1,17 @@
+[
+  { "at": 0, "theme": 3, "cast": "claude", "grab": 290, "x": 1620, "y": 681, "size": 348 },
+  { "at": 480, "theme": 6, "cast": "gemini", "grab": 1085, "x": 1645, "y": 825, "size": 324 },
+  { "at": 1200, "theme": 5, "cast": "gemini", "grab": 1207, "x": 1620, "y": 850, "size": 318 },
+  { "at": 1740, "theme": 4, "cast": "claude", "grab": 1760, "x": 1620, "y": 707, "size": 355 },
+  { "at": 2280, "theme": 7, "cast": "claude", "grab": 2621, "x": 1615, "y": 839, "size": 350 },
+  { "at": 2760, "theme": 6, "cast": "chatgpt", "grab": 2960, "x": 1610, "y": 552, "size": 296 },
+  { "at": 3240, "theme": 3, "cast": "chatgpt", "grab": 3264, "x": 1580, "y": 845, "size": 405 },
+  { "at": 3810, "theme": 5, "cast": "grok", "grab": 3850, "x": 1630, "y": 830, "size": 347 },
+  { "at": 4500, "theme": 7, "cast": "chatgpt", "grab": 4512, "x": 1600, "y": 858, "size": 427 },
+  { "at": 4820, "theme": 7, "cast": "rice", "grab": 4940, "x": 1660, "y": 866, "size": 281 },
+  { "at": 5180, "theme": 7, "cast": "grok", "grab": 5189, "x": 1595, "y": 847, "size": 382 },
+  { "at": 5406, "theme": 7, "cast": "gemini", "grab": 5427, "x": 1638, "y": 840, "size": 294 },
+  { "at": 6068, "theme": 4, "cast": "box", "grab": 6102, "x": 1610, "y": 862, "size": 337 },
+  { "at": 6248, "theme": 6, "cast": "chatgpt", "grab": 6441, "x": 1620, "y": 795, "size": 288 },
+  { "at": 6578, "theme": 3, "cast": "claude", "grab": 6610, "x": 1610, "y": 804, "size": 257 }
+]

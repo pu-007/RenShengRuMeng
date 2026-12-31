@@ -1,0 +1,125 @@
+{
+  "master": {
+    "file": "人生如梦-V9-1080p.mp4",
+    "bytes": 1359522212,
+    "sha": "7820111010eadb690ef6173fa210a211b7a03fc16c1e756dbf6de8fed57d1aa2",
+    "video": "10960226",
+    "audio": "313749",
+    "parts": [
+      [
+        "v2-rough-cut/v9/work/master-0-2169.mp4",
+        2169,
+        "80580d1b5261a63d515a6599f1bbf320200db5631c2a555452706ff80b8fe7a9"
+      ],
+      [
+        "v3-paper/v3/paper/out/v9/news.mp4",
+        7898,
+        "ff708b1a954d8a5d4e3bd551da4c945d57722c567234dd46f8d0eeebf2497e8a"
+      ],
+      [
+        "v2-rough-cut/v9/work/master-10067-12149.mp4",
+        2082,
+        "88418b67e06535dba794669b7796ecc9caa4a0988d1b217c5a4dce37375d0c73"
+      ],
+      [
+        "v2-human/v9/human/out/human.mp4",
+        13770,
+        "cb7df79c7e98c1d1f9708a142bc30ad2a410485f8095aeacac6361f83105d4ff"
+      ],
+      [
+        "v2-joins/v9/credits/out/master.mp4",
+        3000,
+        "e0781a62aae19ce048285c80e2c2f1f9594819538c121d9d8e9e5b8d7a0fb370"
+      ]
+    ]
+  },
+  "review": {
+    "file": "人生如梦-V9.mp4",
+    "bytes": 49108414,
+    "sha": "1d3f5612a5ad69dafa3c654535c228fbf2e75decd49b5e7c25823e20e33465d0",
+    "video": "304307",
+    "audio": "94516",
+    "parts": [
+      [
+        "v2-rough-cut/v9/work/review-0-2169.mp4",
+        2169,
+        "e7b569452cf8f621ac412b1f671fdcd068dc881fee19821485082c213249c094"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-news-0-0af5b67160fb1a553d2b.mp4",
+        2700,
+        "f3176438286d78b2c944eebd51d08febd18c91ca3941ba16d34d66c35a5a6cac"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-news-2700-c3a455c6c1d36a2cd083.mp4",
+        2700,
+        "784207dbb86f780f987bcb73cf25a858ea18be1dbb47a0550e9a7f0c446340e3"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-news-5400-463b860e655135276353.mp4",
+        2498,
+        "b17a35add3d5a2f4e103dc50bac0213eabd2ab28e5cd640c35d2c6ada6bd3afa"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-10067-12149.mp4",
+        2082,
+        "a543137dbf6353b55f6d189cc45a373704e0e9031c4bbd0d8b59f7dae08d6bcb"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-0-265cba7a37b0dc6147a4.mp4",
+        1800,
+        "d5a4abeef1e56c7463d5b9a8b89bcf34561ccbe887dac23cc9a933b421d60812"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-1800-1a5d4a554a50fd53d098.mp4",
+        1800,
+        "317ca7c1972456fe3339077cd87148c80f98621adb859dc32819b83ee83a9a21"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-3600-0d411a595a572c5d0bf6.mp4",
+        2340,
+        "edf5d927ba03aad14911e28f085b48b8cc5515fa1b244e0a489e2143311431f8"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-5940-aa825a2c2503f89ff8a8.mp4",
+        1440,
+        "375c96553dc95e802ad307067df91183adbe5275996d0694940cf8ed9d638499"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-7380-73ae9b618c7bf432ee25.mp4",
+        1800,
+        "e8ca18c3dcfc3a2534aa425fb1403c60bde97c894412ce477b253f5cd5582f41"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-9180-62f925934d3a43094972.mp4",
+        1620,
+        "bc0833546deb940105b3d84ccb318fe3f8997f2ae2beede86de45f4dcd3388ba"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-10800-ee79d61b04324f90be7f.mp4",
+        1350,
+        "ce8eb0ada352414ea3ec9fd633cf7a8d922dc8d3220e756b00ce7a8d0d8f9a21"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-human-12150-6818d3d9896bdeb652c9.mp4",
+        1620,
+        "beed40724d2aa28de956df3b08a8faef0da5f214e5661e232f89b059c184137d"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-credits-0-5f126af2e669eb0c3ae0.mp4",
+        870,
+        "69844bcba28f5d8fec7c927361c8c444aa1be5f383a9ba97c3ac7871b9b622f9"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-credits-870-d725efe5862e41b82852.mp4",
+        1440,
+        "12bac5895d9bec695971f607c7bec86e5eb4ed186dfd094dab5711b74c4252fd"
+      ],
+      [
+        "v2-rough-cut/v9/work/review-credits-2310-11a5c7723b95a0ac55b5.mp4",
+        690,
+        "e2c271fa535cc88f44c3757c81ec290d5b4916ab5dc8da0b0b0bea94ac36fd10"
+      ]
+    ]
+  }
+}

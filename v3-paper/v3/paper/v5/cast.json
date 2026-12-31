@@ -1,0 +1,10 @@
+[
+  { "in": 1387, "actor": "gemini", "x": 1080, "y": 898, "height": 255 },
+  { "in": 2112, "actor": "claude", "x": 295, "y": 914, "height": 311 },
+  { "in": 2916, "actor": "claude", "x": 1708, "y": 552, "height": 239 },
+  { "in": 4842, "actor": "chatgpt", "x": 1721, "y": 493, "height": 284 },
+  { "in": 5256, "actor": "rice", "x": 1741, "y": 921, "height": 258 },
+  { "in": 5705, "actor": "grok", "x": 1754, "y": 941, "height": 171 },
+  { "in": 6282, "actor": "box", "x": 1819, "y": 878, "height": 174 },
+  { "in": 6678, "actor": "chatgpt", "x": 1744, "y": 724, "height": 229 }
+]

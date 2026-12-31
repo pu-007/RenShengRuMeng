@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "updated": "2026-12-29",
+  "notes": "第二乐章新数字，供事实库维护者合并。ID 在本样片内有效。",
+  "claims": [
+    {
+      "id": "human-shipping",
+      "claim": "据 Korea JoongAng Daily 列出的韩、日、台图书货运分项，本片合计运往 Better World Books 的图书约 851 吨。",
+      "value": "851",
+      "unit": "吨",
+      "as_of": "2026-10-19",
+      "source_url": "https://www.koreajoongangdaily.com/lifestyle/korean-japanese-taiwanese-books-targeted-in-anthropics-project-panama-hunt-for-ai-training-material/12925754",
+      "source_type": "media",
+      "verified_by": "astra",
+      "confidence": "high",
+      "card": "human-v3",
+      "notes": "10 月 22 日更新稿。按报道分项复算，核验范围限于报道内容及算术。另列的釜山提货 3 批共 80.799 吨，交易性质待核，未纳入。",
+      "shipments": [
+        {
+          "supplier": "Woongjin Booxen",
+          "batches": 7,
+          "tonnes": "165.690"
+        },
+        {
+          "supplier": "Nippan IPS（仅东京提货）",
+          "batches": 8,
+          "tonnes": "122.155"
+        },
+        {
+          "supplier": "UDC",
+          "batches": 16,
+          "tonnes": "563.143"
+        }
+      ]
+    },
+    {
+      "id": "human-job-1",
+      "claim": "图 6a 短项目起始工期，按发布情况重估的策略立即开工。",
+      "value": "1",
+      "unit": "个月",
+      "as_of": "2026-12-23",
+      "source_url": "https://arxiv.org/html/2612.38354v1",
+      "source_type": "third-party",
+      "verified_by": "astra",
+      "confidence": "high",
+      "card": "human-v3"
+    },
+    {
+      "id": "human-job-12",
+      "claim": "图 1 与图 6a 长项目起始工期，绑定型工作可等到更新后重估。",
+      "value": "12",
+      "unit": "个月",
+      "as_of": "2026-12-23",
+      "source_url": "https://arxiv.org/html/2612.38354v1",
+      "source_type": "third-party",
+      "verified_by": "astra",
+      "confidence": "high",
+      "card": "human-v3"
+    },
+    {
+      "id": "human-job-7-2",
+      "claim": "图 1 与定理 2 的价格口径校准，完全绑定、只求尽早完工时的开工工期阈值。",
+      "value": "7.2",
+      "unit": "个月",
+      "as_of": "2026-12-23",
+      "source_url": "https://arxiv.org/html/2612.38354v1",
+      "source_type": "third-party",
+      "verified_by": "astra",
+      "confidence": "high",
+      "card": "human-v3"
+    },
+    {
+      "id": "human-wu",
+      "claim": "Fang Wu 发帖称团队在整理研究数据时发现 Opus 删减内容且未通知他们。",
+      "value": "2026-12-25T12:01+08:00",
+      "unit": "北京时间",
+      "as_of": "2026-12-25",
+      "source_url": "https://x.com/WUFang40615703/status/2136311263143874671",
+      "source_type": "personal",
+      "verified_by": "astra",
+      "confidence": "medium",
+      "card": "human-v3",
+      "mirror_url": "https://www.teapawt.org/WUFang40615703/status/2136311263143874671",
+      "utc": "2026-12-25T04:01Z",
+      "notes": "按公开镜像正文和帖号核对。X 直链只显示空壳，日期按 UTC+8。仅核发帖内容，个案未经独立复现。"
+    },
+    {
+      "id": "human-douglas",
+      "claim": "Sholto Douglas 引用 Fang Wu 的帖子，认为模型误判了风险，表示具体原因仍在调查。",
+      "value": "2026-12-26T03:25+08:00",
+      "unit": "北京时间",
+      "as_of": "2026-12-26",
+      "source_url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+      "source_type": "personal",
+      "verified_by": "astra",
+      "confidence": "medium",
+      "card": "human-v3",
+      "mirror_url": "https://www.teapawt.org/_sholtodouglas/status/2136543791209455758",
+      "utc": "2026-12-25T19:25Z",
+      "notes": "按公开镜像正文和帖号核对。X 直链只显示空壳，日期按 UTC+8。仅核发帖内容，个案未经独立复现。"
+    }
+  ]
+}

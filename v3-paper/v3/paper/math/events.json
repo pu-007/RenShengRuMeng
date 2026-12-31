@@ -1,0 +1,133 @@
+{
+  "cutoff": "2026-12-30",
+  "comparison": [
+    [
+      0,
+      "2 月实测　AA 智力指数 v4.0"
+    ],
+    [
+      141,
+      "年末 v5.1.1 换题，分数分开读"
+    ],
+    [
+      282,
+      "同尺度回估　AA 进步指数 v1"
+    ],
+    [
+      434,
+      "ARC-AGI-2　同组图形题"
+    ]
+  ],
+  "events": [
+    {
+      "at": 570,
+      "date": "11.20",
+      "by": "Levent Alpöge",
+      "edition": "署名旧库",
+      "title": "宣称与 Claude 找到黎曼猜想证明",
+      "detail": "约 1700 万行 Lean 代码",
+      "status": "11.21　Lean 社区称旧库通过形式化检查，学界尚在核验中",
+      "strip": "黎曼猜想　旧库通过形式化检查",
+      "srt": [
+        "11/20 Alpöge 称与 Claude 证明黎曼猜想",
+        "11/21 社区确认旧库通过形式化检查"
+      ],
+      "claims": [
+        "c-018",
+        "c-019",
+        "c-095"
+      ],
+      "sources": [
+        "https://alpo.ge/remark.pdf",
+        "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      ]
+    },
+    {
+      "at": 656,
+      "date": "12.19",
+      "by": "OpenAI",
+      "edition": "秩猜想",
+      "title": "BSD 猜想有了解法提案",
+      "detail": "12.23　克雷数学研究所回应",
+      "status": "读懂这份提案，还要走很长的路",
+      "strip": "BSD 秩猜想　解法提案",
+      "srt": [
+        "12/19 OpenAI 提出 BSD 解法",
+        "12/23 克雷研究所称仍需深入理解"
+      ],
+      "claims": [
+        "c-061"
+      ],
+      "sources": [
+        "https://github.com/openai/math/tree/da599f2cecbc41da346df8a6f7af76ef37f27771/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026",
+        "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+      ]
+    },
+    {
+      "at": 724,
+      "date": "12.27",
+      "by": "OpenAI",
+      "edition": "仓库更新",
+      "title": "强 BSD 手稿入库",
+      "detail": "12.25 版宣称给出首项系数公式",
+      "status": "有理数域上的椭圆曲线　·　尚在核验中",
+      "strip": "强 BSD　12.25 版手稿待核",
+      "srt": [
+        "12/27 OpenAI 提交强 BSD 新稿",
+        "25 日版宣称给出公式，待核"
+      ],
+      "claims": [
+        "c-064"
+      ],
+      "sources": [
+        "https://github.com/openai/math/blob/5fb5af031f96140e0879663415a68e2969072960/history.md#december-25-2026",
+        "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960"
+      ]
+    },
+    {
+      "at": 777,
+      "date": "12.29",
+      "by": "anonymous",
+      "edition": "制作中追加",
+      "title": "匿名新库宣称证明朗兰兹互反",
+      "detail": "数域上的 GLₙ　·　数学结论尚在核验中",
+      "status": "作者是否为 Levent、AI 是否参与，均待核",
+      "srt": [
+        "12/29 匿名库宣称证明数域上 GLₙ 的朗兰兹互反",
+        "机检未定数学结论，Levent 与 AI 参与待核"
+      ],
+      "claims": [
+        "math-gln",
+        "c-091",
+        "c-092",
+        "c-093",
+        "c-094"
+      ],
+      "sources": [
+        "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/README.md",
+        "https://github.com/constantterm/gln/commits/main/",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    }
+  ],
+  "snapshot": {
+    "id": "math-gln",
+    "claim": "Sutherland 记录 constantterm/gln 指定提交的 Lean 文件及行数，核对的是库对作者所列陈述的证明。",
+    "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "value": {
+      "files": 129496,
+      "lines": 18164373,
+      "passed": 5,
+      "running": 1,
+      "capacity_no_verdict": 2
+    },
+    "unit": "Lean 文件、行、检查项",
+    "as_of": "2026-12-29T23:31:00+08:00",
+    "source_url": "https://math.mit.edu/~drew/gln/",
+    "source_type": "third-party",
+    "verified_by": "astra",
+    "confidence": "high",
+    "card": 2
+  },
+  "registry": "razorfish@db78423"
+}

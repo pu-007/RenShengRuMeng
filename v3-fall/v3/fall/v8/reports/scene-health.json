@@ -1,0 +1,19 @@
+{
+  "blender_version": "5.3.1",
+  "blend_file_mb": 7.04,
+  "render_engine": "BLENDER_EEVEE",
+  "resolution": "1920x1080",
+  "collections": 16,
+  "objects": 3865,
+  "meshes": 541,
+  "polygons": 50872,
+  "materials": 91,
+  "images": 0,
+  "max_texture_px": 0,
+  "missing_external_images": 0,
+  "objects_with_modifiers": 684,
+  "simulation_modifiers": 0,
+  "shared_mesh_datablocks": 139,
+  "unused_mesh_datablocks": 0,
+  "unused_material_datablocks": 0
+}

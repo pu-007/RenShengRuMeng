@@ -1,0 +1,484 @@
+{
+  "方大同-总结": {
+    "source": {
+      "path": "../local/assets/audio/方大同-总结.mp3",
+      "bytes": 6110189,
+      "sha256": "e5d2b78a921cb6d748681dfbb9a1d428df927b0fdc951c36ca18859a58a669a3",
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.023021",
+          "duration": "249.941000",
+          "bit_rate": "195535"
+        }
+      ],
+      "LUFS": -15.131,
+      "dBTP": 0.0087,
+      "LRA": 5.74,
+      "max_short_LUFS": -10.98,
+      "side_to_mid_dB": -7.339
+    },
+    "samples": 11997168,
+    "seconds": 249.941,
+    "mid_side_trim_dB": [
+      14.75,
+      9.3
+    ],
+    "gain_dB": -2.072,
+    "checks": {
+      "active_seconds": 227,
+      "lag_median_samples": 0.0,
+      "lag_zero_seconds": 227,
+      "voice_to_bed_dB": [
+        -2.0526,
+        -15.1817
+      ],
+      "voice_change_dB": -13.1291,
+      "low": {
+        "mix_change_pre_gain_dB": -0.0072,
+        "estimated_voice_change_dB": -13.9567
+      },
+      "presence": {
+        "mix_change_pre_gain_dB": -4.829,
+        "estimated_voice_change_dB": -14.75
+      },
+      "sibilance": {
+        "mix_change_pre_gain_dB": -4.8882,
+        "estimated_voice_change_dB": -14.75
+      }
+    },
+    "lossless": {
+      "path": "v2-rough-cut/v8/out/方大同-总结-V8-R3.flac",
+      "bytes": 47741463,
+      "sha256": "5fe08f9e5af9f593c15983e56344fddf330eb7c25cd2ba3c61620fc7966ad21d",
+      "streams": [
+        {
+          "codec_name": "flac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "249.941000",
+          "bits_per_raw_sample": "24"
+        }
+      ],
+      "LUFS": -20.0,
+      "dBTP": -1.8518,
+      "LRA": 4.94,
+      "max_short_LUFS": -17.494,
+      "side_to_mid_dB": -7.8075,
+      "lag_samples": [
+        0,
+        0,
+        0
+      ],
+      "peak_quantization_error": 5.960464477539063e-08
+    },
+    "portable": {
+      "path": "v2-rough-cut/v8/out/方大同-总结-V8-R3.mp3",
+      "bytes": 10000422,
+      "sha256": "d16f8d6533201d02912a1e0fc9d7e729236b31affb25f11e1108facceebfab66",
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.023021",
+          "duration": "249.941000",
+          "bit_rate": "320000"
+        }
+      ],
+      "LUFS": -20.0,
+      "dBTP": -1.8733,
+      "LRA": 4.94,
+      "max_short_LUFS": -17.492,
+      "side_to_mid_dB": -7.8062,
+      "lag_samples": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ab": {
+      "path": "v2-rough-cut/v8/out/方大同-总结-V8-R3-AB.mp4",
+      "bytes": 39886394,
+      "sha256": "ee328a56bd070fbca50bf281ea942386d2988a55c11748952ec692d63458638c",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "48.000000",
+          "bit_rate": "6319930",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "1440"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "48.000000",
+          "bit_rate": "319785",
+          "nb_frames": "2251"
+        }
+      ],
+      "v7_in_frame": 5323,
+      "v7_out_frame": 6043,
+      "v7_srt": "adaf79e1d8a04119bf2dca09f34a829f11de63debafe62cff8dc13980f4606ea",
+      "song_in": 177.8,
+      "song_out": 201.8,
+      "levels": [
+        {
+          "LUFS": -20.021,
+          "dBTP": -5.3521,
+          "LRA": 1.14,
+          "max_short_LUFS": -19.181,
+          "side_to_mid_dB": -6.1563
+        },
+        {
+          "LUFS": -20.015,
+          "dBTP": -4.2792,
+          "LRA": 1.31,
+          "max_short_LUFS": -18.951,
+          "side_to_mid_dB": -8.1429
+        }
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "estimated_voice_to_bed_dB": [
+        -6.2434,
+        -12.0822
+      ]
+    },
+    "comparison": {
+      "voice_to_bed_dB": [
+        -2.0526,
+        -9.1341,
+        -15.1817
+      ],
+      "previous_dB": -6.0476,
+      "mid_change_dB": -6.4888,
+      "side_change_dB": -5.3936,
+      "active_ratios_dB": [
+        -1.9411,
+        -9.0175,
+        -15.0638
+      ],
+      "active_change_dB": -6.046,
+      "original": {
+        "mono_fold_dB": -0.7355,
+        "side_dBFS": -25.2307,
+        "35-110Hz_dBFS": -21.8586,
+        "kick_p95_dBFS": -8.8912,
+        "bass_p50_dBFS": -25.412,
+        "110-400Hz_dBFS": -22.314,
+        "400-2000Hz_dBFS": -25.0777,
+        "2000-5000Hz_dBFS": -32.6261,
+        "5500-10000Hz_dBFS": -36.6102
+      },
+      "residual": {
+        "mono_fold_dB": -0.5932,
+        "side_dBFS": -28.3404,
+        "35-110Hz_dBFS": -21.8687,
+        "kick_p95_dBFS": -8.8804,
+        "bass_p50_dBFS": -25.4333,
+        "110-400Hz_dBFS": -25.6908,
+        "400-2000Hz_dBFS": -33.1154,
+        "2000-5000Hz_dBFS": -37.293,
+        "5500-10000Hz_dBFS": -42.0443
+      },
+      "R2": {
+        "mono_fold_dB": -0.7726,
+        "side_dBFS": -26.6797,
+        "35-110Hz_dBFS": -21.8665,
+        "kick_p95_dBFS": -8.8786,
+        "bass_p50_dBFS": -25.4256,
+        "110-400Hz_dBFS": -24.9152,
+        "400-2000Hz_dBFS": -30.4614,
+        "2000-5000Hz_dBFS": -36.0682,
+        "5500-10000Hz_dBFS": -40.4211
+      },
+      "R3": {
+        "mono_fold_dB": -0.6658,
+        "side_dBFS": -27.6885,
+        "35-110Hz_dBFS": -21.8672,
+        "kick_p95_dBFS": -8.8753,
+        "bass_p50_dBFS": -25.4281,
+        "110-400Hz_dBFS": -25.4708,
+        "400-2000Hz_dBFS": -32.3063,
+        "2000-5000Hz_dBFS": -36.9264,
+        "5500-10000Hz_dBFS": -41.4984
+      },
+      "strong_bass_peaks_abs_delta_p95_dB": 0.03387397450214803,
+      "decoded_AB_mid_vs_bed_gain_dB": [
+        -8.2557,
+        -14.7548
+      ]
+    },
+    "extra": {
+      "decoded_video_frames": 1440,
+      "checked_hops": 84,
+      "max_removed_step_at_hops": -18.8975,
+      "max_removed_step_all": -5.2816,
+      "vocal_below_minus60_seconds": 17.9,
+      "rms_change_quiet_voice_pre_gain_dBFS": -69.6444,
+      "removed_per_channel_dBFS": [
+        -23.7309,
+        -23.2731
+      ]
+    }
+  },
+  "张震岳-很难": {
+    "source": {
+      "path": "../local/assets/audio/张震岳-很难.mp3",
+      "bytes": 6050357,
+      "sha256": "b6fce8bea740c5e9456c0dec0f78cbba0c4a9f34d0f436912e4e04c68e5df7f2",
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.023021",
+          "duration": "254.186333",
+          "bit_rate": "190385"
+        }
+      ],
+      "LUFS": -16.943,
+      "dBTP": -3.9445,
+      "LRA": 3.96,
+      "max_short_LUFS": -14.398,
+      "side_to_mid_dB": -8.0265
+    },
+    "samples": 12200944,
+    "seconds": 254.18633333333332,
+    "mid_side_trim_dB": [
+      11.25,
+      6.65
+    ],
+    "gain_dB": -1.802,
+    "checks": {
+      "active_seconds": 157,
+      "lag_median_samples": 0.0,
+      "lag_zero_seconds": 157,
+      "voice_to_bed_dB": [
+        -6.5983,
+        -15.6351
+      ],
+      "voice_change_dB": -9.0367,
+      "low": {
+        "mix_change_pre_gain_dB": -0.0064,
+        "estimated_voice_change_dB": -10.7359
+      },
+      "presence": {
+        "mix_change_pre_gain_dB": -2.1462,
+        "estimated_voice_change_dB": -11.25
+      },
+      "sibilance": {
+        "mix_change_pre_gain_dB": -4.3685,
+        "estimated_voice_change_dB": -11.25
+      }
+    },
+    "lossless": {
+      "path": "v2-rough-cut/v8/out/张震岳-很难-V8-R3.flac",
+      "bytes": 45479088,
+      "sha256": "6618d3c397fe133ea0f3f9d69591660b6c84334dd0892bb85de439a1ec6660ee",
+      "streams": [
+        {
+          "codec_name": "flac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "254.186333",
+          "bits_per_raw_sample": "24"
+        }
+      ],
+      "LUFS": -20.0,
+      "dBTP": -6.7637,
+      "LRA": 3.28,
+      "max_short_LUFS": -17.874,
+      "side_to_mid_dB": -9.5673,
+      "lag_samples": [
+        0,
+        0,
+        0
+      ],
+      "peak_quantization_error": 5.960464477539063e-08
+    },
+    "portable": {
+      "path": "v2-rough-cut/v8/out/张震岳-很难-V8-R3.mp3",
+      "bytes": 10170342,
+      "sha256": "c256387187235db7a14d5424aca88ee9bd7234e210aa6e1a7bd25790898daf4f",
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.023021",
+          "duration": "254.186333",
+          "bit_rate": "320000"
+        }
+      ],
+      "LUFS": -19.999,
+      "dBTP": -6.7448,
+      "LRA": 3.28,
+      "max_short_LUFS": -17.875,
+      "side_to_mid_dB": -9.5665,
+      "lag_samples": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ab": {
+      "path": "v2-rough-cut/v8/out/张震岳-很难-V8-R3-AB.mp4",
+      "bytes": 18889038,
+      "sha256": "a3f56a7122acc9a7d400b2e44e3d3fe89ec0023ae359a17c3a6810cac9aaaa8c",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "30/1",
+          "start_time": "0.000000",
+          "duration": "48.000000",
+          "bit_rate": "2819652",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "1440"
+        },
+        {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "48.000000",
+          "bit_rate": "320070",
+          "nb_frames": "2251"
+        }
+      ],
+      "v7_in_frame": 23223,
+      "v7_out_frame": 23943,
+      "v7_srt": "adaf79e1d8a04119bf2dca09f34a829f11de63debafe62cff8dc13980f4606ea",
+      "song_in": 102.2,
+      "song_out": 126.2,
+      "levels": [
+        {
+          "LUFS": -20.016,
+          "dBTP": -7.0719,
+          "LRA": 2.85,
+          "max_short_LUFS": -18.067,
+          "side_to_mid_dB": -9.4467
+        },
+        {
+          "LUFS": -20.012,
+          "dBTP": -6.878,
+          "LRA": 2.8,
+          "max_short_LUFS": -18.06,
+          "side_to_mid_dB": -9.9124
+        }
+      ],
+      "offsets": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "estimated_voice_to_bed_dB": [
+        -13.5221,
+        -16.4809
+      ]
+    },
+    "comparison": {
+      "voice_to_bed_dB": [
+        -6.5983,
+        -12.6757,
+        -15.6351
+      ],
+      "previous_dB": -2.9594,
+      "mid_change_dB": -3.5343,
+      "side_change_dB": -2.545,
+      "active_ratios_dB": [
+        -5.1036,
+        -11.1751,
+        -14.1341
+      ],
+      "active_change_dB": -2.959,
+      "original": {
+        "mono_fold_dB": -0.6353,
+        "side_dBFS": -27.5011,
+        "35-110Hz_dBFS": -22.0024,
+        "kick_p95_dBFS": -7.9918,
+        "bass_p50_dBFS": -26.013,
+        "110-400Hz_dBFS": -24.7725,
+        "400-2000Hz_dBFS": -28.9335,
+        "2000-5000Hz_dBFS": -35.7238,
+        "5500-10000Hz_dBFS": -36.757
+      },
+      "residual": {
+        "mono_fold_dB": -0.3636,
+        "side_dBFS": -30.7922,
+        "35-110Hz_dBFS": -22.0115,
+        "kick_p95_dBFS": -8.0273,
+        "bass_p50_dBFS": -26.0337,
+        "110-400Hz_dBFS": -25.9773,
+        "400-2000Hz_dBFS": -32.2132,
+        "2000-5000Hz_dBFS": -38.0498,
+        "5500-10000Hz_dBFS": -41.9219
+      },
+      "R2": {
+        "mono_fold_dB": -0.5105,
+        "side_dBFS": -29.082,
+        "35-110Hz_dBFS": -22.009,
+        "kick_p95_dBFS": -8.0031,
+        "bass_p50_dBFS": -26.0311,
+        "110-400Hz_dBFS": -25.6849,
+        "400-2000Hz_dBFS": -31.3376,
+        "2000-5000Hz_dBFS": -37.4478,
+        "5500-10000Hz_dBFS": -40.3854
+      },
+      "R3": {
+        "mono_fold_dB": -0.4551,
+        "side_dBFS": -29.687,
+        "35-110Hz_dBFS": -22.0096,
+        "kick_p95_dBFS": -8.0142,
+        "bass_p50_dBFS": -26.0315,
+        "110-400Hz_dBFS": -25.8205,
+        "400-2000Hz_dBFS": -31.7573,
+        "2000-5000Hz_dBFS": -37.73,
+        "5500-10000Hz_dBFS": -41.1256
+      },
+      "strong_bass_peaks_abs_delta_p95_dB": 0.015458261370647229,
+      "decoded_AB_mid_vs_bed_gain_dB": [
+        -7.7258,
+        -11.26
+      ]
+    },
+    "extra": {
+      "decoded_video_frames": 1440,
+      "checked_hops": 85,
+      "max_removed_step_at_hops": -22.4255,
+      "max_removed_step_all": -10.0012,
+      "vocal_below_minus60_seconds": 64.2,
+      "rms_change_quiet_voice_pre_gain_dBFS": -75.2253,
+      "removed_per_channel_dBFS": [
+        -30.2352,
+        -29.743
+      ]
+    }
+  }
+}

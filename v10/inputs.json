@@ -1,0 +1,383 @@
+{
+  "tools": {
+    "source": "v3-swarm/v3/swarm/v10/out/head.mp4",
+    "sha": "442b549bf547b7b1ad2a4c8a54e81a7c9dba5b0b3d23670d9ea036d45ec5e228",
+    "hd": "v2-rough-cut/v10/work/442b549bf547b7b1ad-709.mp4",
+    "hd_sha": "d9e066eef41f9b08fd6abf4e3de1fedd62f58cece460436634ad60bbd2548fae",
+    "frames": [
+      1029,
+      1269
+    ],
+    "changes": [
+      [
+        1029,
+        1269
+      ]
+    ],
+    "review": [
+      {
+        "a": 1029,
+        "b": 1269,
+        "path": "v2-rough-cut/v10/work/review-1029-1269-435-118583ac2a0373.mp4",
+        "budget": 402420,
+        "rate": 435,
+        "used": 445442,
+        "sha": "9c578a46b0d598d556711096422d2d532785ef72e577e363e736dad3476a7d47"
+      }
+    ]
+  },
+  "news": {
+    "source": "v3-paper/v3/paper/out/v10/news.mp4",
+    "sha": "fe273c6bb58eea719e8064823ca90b97bb08bc7ce68a8935d4ba23b0e2cfce88",
+    "hd": "v3-paper/v3/paper/out/v10/news.mp4",
+    "hd_sha": "fe273c6bb58eea719e8064823ca90b97bb08bc7ce68a8935d4ba23b0e2cfce88",
+    "frames": [
+      2169,
+      10067
+    ],
+    "changes": [
+      [
+        2529,
+        2769
+      ],
+      [
+        2889,
+        3729
+      ],
+      [
+        3849,
+        4029
+      ],
+      [
+        4109,
+        4589
+      ],
+      [
+        4829,
+        5049
+      ],
+      [
+        5289,
+        5529
+      ],
+      [
+        5889,
+        6099
+      ],
+      [
+        6579,
+        6789
+      ],
+      [
+        7349,
+        7695
+      ],
+      [
+        7935,
+        8117
+      ],
+      [
+        8222,
+        8582
+      ],
+      [
+        8702,
+        8867
+      ]
+    ],
+    "review": [
+      {
+        "a": 2529,
+        "b": 2769,
+        "path": "v2-rough-cut/v10/work/review-2529-2769-273-4ce9a5c8d2cece.mp4",
+        "budget": 287320,
+        "rate": 273,
+        "used": 270641,
+        "sha": "a232e7a9f1c43dcc86eac5addc7b612ee12ceff5740ce01e9db67fc0a0c47b27"
+      },
+      {
+        "a": 2889,
+        "b": 3729,
+        "path": "v2-rough-cut/v10/work/review-2889-3729-329-5cf7568f3beceb.mp4",
+        "budget": 1212914,
+        "rate": 329,
+        "used": 1156878,
+        "sha": "b508f8773a60d4b7643a3387413733ee955d32cddcff69827276d26e3382154c"
+      },
+      {
+        "a": 3849,
+        "b": 4449,
+        "path": "v2-rough-cut/v10/work/review-3849-4449-327-c8de135b0e4996.mp4",
+        "budget": 861791,
+        "rate": 327,
+        "used": 819085,
+        "sha": "8edade8301405a869335882923ad0580b723986236c1f381ca8fa79ad0744068"
+      },
+      {
+        "a": 4449,
+        "b": 4689,
+        "path": "v2-rough-cut/v10/work/review-4449-4689-278-574d937298ee65.mp4",
+        "budget": 292759,
+        "rate": 278,
+        "used": 261111,
+        "sha": "2108b9d95d3fecc1558f55a7d3db5e946d8972d136c38a76072b70cf93fd31c7"
+      },
+      {
+        "a": 4809,
+        "b": 5099,
+        "path": "v2-rough-cut/v10/work/review-4809-5099-286-72236649765ddf.mp4",
+        "budget": 363639,
+        "rate": 286,
+        "used": 345320,
+        "sha": "0b714400f343a01a673d9e8e7bde252e59c2a5de170782a22a57d54fa12ce8be"
+      },
+      {
+        "a": 5219,
+        "b": 5579,
+        "path": "v2-rough-cut/v10/work/review-5219-5579-378-86365a9761085e.mp4",
+        "budget": 596522,
+        "rate": 378,
+        "used": 567985,
+        "sha": "5707bf5609168fd2dff338361392902e19749fd6f6b5384941b7b0fcbd8c0953"
+      },
+      {
+        "a": 5819,
+        "b": 6179,
+        "path": "v2-rough-cut/v10/work/review-5819-6179-285-d90d4d9eab2384.mp4",
+        "budget": 450122,
+        "rate": 285,
+        "used": 433276,
+        "sha": "ca585930ce44094488382af684e02154bbacabb3e7a299efe34178cf9ebc8bc7"
+      },
+      {
+        "a": 6539,
+        "b": 6659,
+        "path": "v2-rough-cut/v10/work/review-6539-6659-244-1847de68a96362.mp4",
+        "budget": 128573,
+        "rate": 244,
+        "used": 116775,
+        "sha": "ea4224e79c021b71b9a8f8d2d8564285c14bf7d8f17b1bf044c3efabd62dfe0b"
+      },
+      {
+        "a": 6659,
+        "b": 6899,
+        "path": "v2-rough-cut/v10/work/review-6659-6899-408-93768cb65995c3.mp4",
+        "budget": 428976,
+        "rate": 408,
+        "used": 397724,
+        "sha": "3ba4aa3495cfc231d09e02e620f2ccb813628667e135d5c84a69be19d6f2d213"
+      },
+      {
+        "a": 7349,
+        "b": 7809,
+        "path": "v2-rough-cut/v10/work/review-7349-7809-301-5f7ccb08d14afa.mp4",
+        "budget": 607772,
+        "rate": 301,
+        "used": 567964,
+        "sha": "378fa32f3b9cc6e491d0cded380d9a19acbcbca1bb71d5193ffc0dbaf6691722"
+      },
+      {
+        "a": 7929,
+        "b": 8235,
+        "path": "v2-rough-cut/v10/work/review-7929-8235-347-62ece4ca473319.mp4",
+        "budget": 465538,
+        "rate": 347,
+        "used": 430391,
+        "sha": "d6de3f247cd6a387ec00c56f92979a7196807857b80548a20346636550906f2e"
+      },
+      {
+        "a": 8235,
+        "b": 8954,
+        "path": "v2-rough-cut/v10/work/review-8235-8954-214-368cb04d8f9cb0.mp4",
+        "budget": 674781,
+        "rate": 214,
+        "used": 654653,
+        "sha": "127151977bfca9e1de20d0272bb02142b0614d1af56c912c5957408b54728db6"
+      }
+    ]
+  },
+  "words": {
+    "source": "v3-words/v3/words/out/v10/words.mp4",
+    "sha": "bfe8c6632d791a7a4f0b18f16234f7aa99892d0fb3014d73f814ee2825102e88",
+    "hd": "v3-words/v3/words/out/v10/words.mp4",
+    "hd_sha": "bfe8c6632d791a7a4f0b18f16234f7aa99892d0fb3014d73f814ee2825102e88",
+    "frames": [
+      10067,
+      11327
+    ],
+    "changes": [
+      [
+        10067,
+        10399
+      ],
+      [
+        10401,
+        10402
+      ],
+      [
+        10405,
+        11327
+      ]
+    ],
+    "review": [
+      {
+        "a": 10067,
+        "b": 11271,
+        "path": "v2-rough-cut/v10/work/review-10067-11271-756-ad0562020e9d58.mp4",
+        "budget": 3994071,
+        "rate": 756,
+        "used": 3952165,
+        "sha": "426b5015aadb94bd4d0ea68f25cf8752ffc46523d6416e1a3142a1ba9a60769c"
+      },
+      {
+        "a": 11271,
+        "b": 11327,
+        "path": "v2-rough-cut/v10/work/review-11271-11327-1280-8b1ee683203111.mp4",
+        "budget": 397953,
+        "rate": 1280,
+        "used": 395908,
+        "sha": "ee0495f9500e1b1dd91c3200359c88e9193e58ddd8cf8ff8f9ecadc707d5f4b2"
+      }
+    ]
+  },
+  "questions": {
+    "source": "v3-words/v3/words/out/v10/questions.mp4",
+    "sha": "17c646de6ed3dcb23d774cc15b1a7c479b23a653910b55c4b5ce671360ca3593",
+    "hd": "v3-words/v3/words/out/v10/questions.mp4",
+    "hd_sha": "17c646de6ed3dcb23d774cc15b1a7c479b23a653910b55c4b5ce671360ca3593",
+    "frames": [
+      11609,
+      12149
+    ],
+    "changes": [
+      [
+        11609,
+        12149
+      ]
+    ],
+    "review": [
+      {
+        "a": 11609,
+        "b": 12032,
+        "path": "v2-rough-cut/v10/work/review-11609-12032-465-b2901ec3d613e5.mp4",
+        "budget": 862351,
+        "rate": 465,
+        "used": 856002,
+        "sha": "0d149907f7a0183122e11207fd43ddaec84b349e41f9c893a067e5812d00d5fc"
+      },
+      {
+        "a": 12032,
+        "b": 12149,
+        "path": "v2-rough-cut/v10/work/review-12032-12149-425-6ad6d7dcf08480.mp4",
+        "budget": 233907,
+        "rate": 425,
+        "used": 234252,
+        "sha": "1edac122dc48c1b8962e2278fb0681ec52af47ca7c503bb4422a21556ed9ba83"
+      }
+    ]
+  },
+  "human": {
+    "source": "v2-human/v10/human/out/human.mp4",
+    "sha": "6dc5686fc3d6f84b00c3accc7880584f4a4b84b49dc6156ae553c15b73a322dd",
+    "hd": "v2-human/v10/human/out/human.mp4",
+    "hd_sha": "6dc5686fc3d6f84b00c3accc7880584f4a4b84b49dc6156ae553c15b73a322dd",
+    "frames": [
+      12149,
+      25919
+    ],
+    "changes": [
+      [
+        15869,
+        16109
+      ],
+      [
+        16649,
+        16769
+      ],
+      [
+        23669,
+        24029
+      ]
+    ],
+    "review": [
+      {
+        "a": 15869,
+        "b": 16109,
+        "path": "v2-rough-cut/v10/work/review-15869-16109-164-d4c4894e0dbeeb.mp4",
+        "budget": 173092,
+        "rate": 164,
+        "used": 167387,
+        "sha": "17f0befc2ed4999328c10c4791e8421f873d7e9cf942fb566226cae83924bb75"
+      },
+      {
+        "a": 16649,
+        "b": 16769,
+        "path": "v2-rough-cut/v10/work/review-16649-16769-522-f56139bd467d12.mp4",
+        "budget": 274888,
+        "rate": 522,
+        "used": 272479,
+        "sha": "fc1bfa875b04e69dc998b067e309684e5631a04ae4312e543b8f64e177db9ddd"
+      },
+      {
+        "a": 23669,
+        "b": 24029,
+        "path": "v2-rough-cut/v10/work/review-23669-24029-255-f1d2e2bfd3196f.mp4",
+        "budget": 258827,
+        "rate": 255,
+        "used": 363520,
+        "sha": "a968029099f31afda11c8981b8bbeb79392c57c87db15c2f6ee224c45ee16de4"
+      }
+    ]
+  },
+  "stems": {
+    "v3-paper/v3/paper/out/v10/foley.wav": "97dcc8932800fa04817d5f1f5fbff75a83fdd746a71e52110f94624477a98baa",
+    "v3-words/v3/words/out/v10/words-foley.wav": "47b853bd66fd9b26f9a93c7fdaca27779a53b64f7fede41e3e97bfd140a9c070",
+    "v3-words/v3/words/out/v10/questions-foley.wav": "693860bacdd3bdbf6cd8372e0590d643a9571da71ed4c827c24e3dc0b79d627b",
+    "v2-human/v10/human/out/chapter-foley.wav": "0b30737af15db61e2c00850c7d28fa831804b7159abedbfdca8f8e90ac672b48",
+    "v3-paper/v3/paper/out/v10/typewriter.wav": "983c2116d2767fc2555aade3fcd22e357e75492a9539135f60e5b3a7e86226f4"
+  },
+  "aac_replaced": [
+    [
+      5282816,
+      5448704
+    ],
+    [
+      12102656,
+      18288640
+    ],
+    [
+      19532800,
+      36695040
+    ],
+    [
+      36716544,
+      40489984
+    ]
+  ],
+  "base": {
+    "master": "02fba9c00e1b495f1e8d1e45b8c24b41ee37af14626eadc369705f6b91df31a6",
+    "review": "4492abaf1f83459e37befd8121036eedfc39838aa2c051386dffc665099214f6"
+  },
+  "water": {
+    "v2-rough-cut/v9/delivery/鲸落-A静场-B轻水声.mp4": "a23bbd1b48e23df2452da190157ed1c105902154f34787dda5c2ca5538ae8d76",
+    "v2-finale/blender/finale/v6/delivery/water.wav": "35ced1b16dd4c77218d364c00553179cb6ce32c8516b165a1a85a53161c4016d"
+  },
+  "pcm_replaced_frames": [
+    [
+      3303,
+      3405
+    ],
+    [
+      7565,
+      11430
+    ],
+    [
+      12209,
+      22934
+    ],
+    [
+      22949,
+      25306
+    ]
+  ]
+}

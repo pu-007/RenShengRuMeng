@@ -1,0 +1,15 @@
+in	out_exclusive	scene	画面和读字重点	依据
+0	480	river	涟漪接人文　江声	dd16c52
+480	720	poem	人生如梦　一尊还酹江月	苏轼　念奴娇　赤壁怀古
+720	870	slate	一秒黑场　随后本片全部由我和我的 AI 团队制作	11474c8
+870	1140	orca	Orca　我想让工具史直接翻到一月新闻　工具组和新闻组各用一份 Git worktree　试片里的报头跳了一下　退回去改　两版放在一起　我来选	本人三栏截图　V6 工作现场　原图遮罩
+1140	1320	wheel	四份报告都写到了养虾　DeepSeek 热词　Gemini 年表　元宝 引文　Grok 职业变化	research/reports 四份调查及 cross-check.md
+1320	1470	fact	OpenClaw 微信指数　一月三十日 253 万　经济参考报	c-028 r-015
+1470	1650	match	工具史里的飞轮　Claude Opus 5.6 参与的初版　对轴叠化到蒸汽机	819e789 f690　4ab9fd6 f510
+1650	1830	jump	工具史翻到一月　报头跳了一下　两帧对照	工具史试片 f1139　新闻 f0
+1830	1980	change	把报纸两边各收进 80 像素　源码差异	c6d6f44 film.mjs　4ab9fd6 end.mjs
+1980	2160	result	重画最后 150 帧　再比两帧的亮度差	4ab9fd6 build.sh align　validation.json
+2160	2310	build	just build　初版配方　检查　渲染　混音合成	justfile 第 42 至 45 行
+2310	2505	music	五首配乐与版本	本地五份原曲　总剪 V8 配乐
+2505	2700	credits	团队分工　素材致谢　STMC 3–7　SAM TOKI STUDIO　CC BY-NC-SA 3.0	11474c8 致谢及人文组指针来源
+2700	3000	author	Zion Pu（ZP）　无指针　最后四秒江声	Profile hero.svg

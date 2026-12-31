@@ -1,0 +1,15 @@
+[
+  {"frame":195, "date":"2026-01-30", "shot":"lobster", "event":"OpenClaw 微信指数快照", "source":"c-028"},
+  {"frame":220, "date":"2026-02-06", "shot":"cup", "event":"千问春节免单上线", "source":"c-040"},
+  {"frame":253, "date":"2026-02-12", "shot":"seedance", "event":"Seedance 2.0 发布", "source":"c-070"},
+  {"frame":282, "date":"2026-02-16", "shot":"robots", "event":"春晚《武BOT》演出", "source":"c-034"},
+  {"frame":333, "date":"2026-09-03", "shot":"astra", "event":"GPT-6 Astra 官宣", "source":"paper-01"},
+  {"frame":362, "date":"2026-09-10", "shot":"rates", "event":"V4.1 Flash 人民币价表生效", "source":"c-067"},
+  {"frame":395, "date":"2026-10-08", "shot":"shortDrama", "event":"《持械入宋》播放量披露", "source":"paper-03"},
+  {"frame":455, "date":"2026-11-19", "shot":"ipo", "event":"Anthropic 纳斯达克上市", "source":"r-014"},
+  {"frame":482, "date":"2026-11-20", "shot":"theorem", "event":"Alpöge 公布 Lean 代码并宣称找到证明", "source":"c-018"},
+  {"frame":519, "date":"2026-12-10", "shot":"silicon", "event":"英伟达季报披露 H200 对华出货情况", "source":"c-073", "timestamp":"2026-12-09T16:41:29-05:00"},
+  {"frame":552, "date":"2026-12-14", "shot":"bridge", "event":"数字生命卡兹克《清明上河图》案例", "source":"c-036"},
+  {"frame":588, "date":"2026-12-14", "shot":"garden", "event":"数字生命卡兹克圆明园案例", "source":"c-035"},
+  {"frame":634, "date":"2026-12-15", "shot":"skydive", "event":"Skydive 官方社区首帖", "source":"c-068", "timestamp":"2026-12-14T19:35:44.280Z"}
+]

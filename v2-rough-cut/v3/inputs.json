@@ -1,0 +1,39 @@
+{
+  "commits": {
+    "v3-fall": "9d5892d0afaa2ff75c56bc769aafcef7467e5df2",
+    "v3-swarm": "c6d6f44b7bc8fc841477128b9954534803625267",
+    "v3-paper": "edb13ce9848763e4095cd0157ad9f6d1a3f501a7",
+    "v3-words": "9e3d385f9df0794573a2e8eaf1962b6341cb0d44",
+    "v2-human": "7a05d6e37a6316462e5736e7f73cb705e690a3c4",
+    "v2-joins": "70478fd12645751d51ed828dcbdcf2555b2bbcf7"
+  },
+  "paper_verification": "2870d216c9ebe6569a71339bd30e379514bdd721",
+  "sha256": {
+    "v3-fall/v3/fall/out/chronology/opening.mp4": "c004e02a3a3127699ad8dd58d342797915737149d7bd92007ed7a817f9da3716",
+    "v3-fall/v3/fall/out/chronology/mix.wav": "2ced6f463a7292c3fa628116eca67e5475307aa58791ff0602fbf6a26ea7f672",
+    "v3-swarm/v3/swarm/out/phrased/master.mp4": "b498ef381c57215ef16f22c260358dedab63905fb758f978852569f2c9a5c6c9",
+    "v3-swarm/v3/swarm/out/phrased/mix44.wav": "fdc28ce01cb448217d88f757701e2ff4e09833748754e0b3fa3c766b1c68e352",
+    "v3-paper/v3/paper/out/year/paper-1080p.mp4": "caf481a851353e52de609cfea0f60f2687d4e2ec377c7bc5f867c16a5a4d63d3",
+    "v3-paper/v3/paper/out/year/year.wav": "b964c4b57439ad5f8c3785d50114378f175ae2ecb7115356fdd533aa6925c724",
+    "v3-paper/v3/paper/out/year/foley.wav": "387fa07661c441a41460cf66cc2b752df6c5bfd200c03c8ebda5be80c0758cb3",
+    "v3-words/v3/words/out/words-1080p.mp4": "0bb7db2696a9799bea35f20935c6d43e2775f7025f718df720d272d867a64b86",
+    "v3-words/v3/words/out/mix.wav": "4cff96ed4248f826c0e049e62302bd61140031c6353a28f7d8f06e3a1e0767eb",
+    "v2-human/v3/human/coffee/out/master.mp4": "2a060b6c4f6f59970f1598f2e980adcb2afe66995b3e654614733e8381560828",
+    "v2-human/v3/human/coffee/out/chapter-music.wav": "fb2c1c200f94ae2ca70ec9e263f30e0399507e89096848c62cc1e5e8f9304799",
+    "v2-human/v3/human/coffee/out/chapter-foley.wav": "53184125769418f6bfdd4c092301cecb43c62c733dfe253c768654c99a23038c",
+    "v2-joins/v3/credits/out/full.mp4": "b64b1487f6db60edb68b3fd0cb70ef9f908bcd01d24437760fbce513385bc202",
+    "v2-joins/v3/credits/out/full-music.wav": "b24f68b34b7943ab0f50bb952e77f05eb8d9cc903dd1c8d7120d6def2f381844",
+    "v2-joins/v3/credits/out/full-foley.wav": "388fe08fb03dbc543bd6ccccafecba3252ed1ef2ee06892c7ae2ae44ceb2c297",
+    "v2-human/v3/human/coffee/out/voice.csv": "5890ee05c3b8d21bdf2e8182b0d8b734de4cc61fdf77463b01f7e7d7d4508438",
+    "v2-human/v3/human/coffee/out/human.srt": "5686cc79d7e31698bb612bc3e122cdc36b15bd5b7b353c5d9921d818af0c8c35",
+    "v2-human/v3/human/coffee/out/beats.csv": "1661913e61eb5735cea8c3ead3eb5265ed64354fa2e866d444af11986e14f368",
+    "v2-joins/v3/credits/out/full-vo.csv": "f0d2ca44e63451205be0e5c08471bb173dcc09639fe6480374e87c43e9ed9912",
+    "v2-joins/v3/credits/out/full.srt": "ac8a5bfe6640afc78c83d68c4c7e22df242f97450a279b915f46b69ca58ed382",
+    "v2-joins/v3/credits/out/full.csv": "94df447bd88bb8917a36846fe481a229018798fabfbb6af9ad46eb3cc216b738",
+    "v2-joins/v3/credits/out/reference/ending-music.wav": "2e2c53fbf59db544a95d671f14290459b2824c2359c2c2719af4468277c87b1a",
+    "../local/assets/audio/times-they-are-a-changin-bob-dylan.mp3": "87c4471af443c8d024fac734bc721ba713e25106528e97e612cad7a0464acfe6",
+    "../local/assets/audio/我要的幸福-孙燕姿-伴奏.mp3": "2e7f7791c7be7cbb47f44a71e8f322e2ab077ddafb4cd8b3c89aec0b01921b20",
+    "../local/assets/audio/纯筝版-在水一方-玉面小嫣然.mp3": "b57845ec5b425b0787e3aba206ebb0961786d2de9fdb82eea62b95c6fae66a9e",
+    "/var/tmp/rsrm-v3-fall/performance-v2.mp4": "d4d4a5082e5fe27a2db166c851e660ee7d0ab8c92e0f1a9ef11292939d90a668"
+  }
+}

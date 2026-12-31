@@ -1,0 +1,62 @@
+[
+  {
+    "title": "元素周期表",
+    "caption": "三个名字，都在元素周期表里",
+    "start": 13,
+    "stop": 98,
+    "models": [
+      [
+        "Gemini 4 Hydrogen",
+        "氢",
+        "11/12",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/"
+      ],
+      [
+        "Gemini 4 Carbon",
+        "碳",
+        "10/28",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+      ],
+      [
+        "Gemini 4 Neon",
+        "氖",
+        "11/18",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      ]
+    ]
+  },
+  {
+    "title": "日月星辰",
+    "caption": "再抬头，太阳、月亮，还有群星",
+    "start": 120,
+    "stop": 209,
+    "models": [
+      ["GPT-6 Sol", "太阳", "09/22", "https://openai.com/index/introducing-gpt-6-sol-and-luna/"],
+      ["GPT-6 Luna", "月亮", "09/22", "https://openai.com/index/introducing-gpt-6-sol-and-luna/"],
+      ["GPT-6.3 Astra", "群星", "12/11", "https://openai.com/index/introducing-gpt-6-3-astra/"]
+    ]
+  },
+  {
+    "title": "诗文",
+    "caption": "俳句、十四行诗，还有“作品”",
+    "start": 230,
+    "stop": 315,
+    "models": [
+      ["Claude Haiku 5.5", "俳句", "10/07", "https://www.anthropic.com/claude-haiku-5-5"],
+      [
+        "Claude Sonnet 5.6",
+        "十四行诗",
+        "12/21",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      ["Claude Opus 5.6", "作品", "12/21", "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"]
+    ]
+  },
+  {
+    "title": "模型天体图",
+    "caption": "网友干脆把它们画成了一个星系",
+    "start": 339,
+    "stop": 454,
+    "credit": "图源　公众号「小脑袋的说明书」"
+  }
+]

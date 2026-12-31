@@ -1,0 +1,777 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "notes": "日期可能为发布、披露、模型日期或报道日期。用途见各条摘要与关联 claim。",
+  "events": [
+    {
+      "id": "e-01",
+      "date": "2026-01-20",
+      "title": "B 站千问视频发布",
+      "summary": "苏星河牛通发布千问体验视频。",
+      "card": 4,
+      "claim_id": "c-062",
+      "source_url": "https://www.bilibili.com/video/BV1gokjBqEEM/",
+      "source_note": "r-082"
+    },
+    {
+      "id": "e-02",
+      "date": "2026-01-29",
+      "title": "OpenClaw 微信指数记录",
+      "summary": "《经济参考报》回溯，当日微信指数为 0，次日录得 253 万。",
+      "card": 3,
+      "claim_id": "c-028",
+      "source_url": "https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml",
+      "source_note": "r-015"
+    },
+    {
+      "id": "e-03",
+      "date": "2026-02-06",
+      "title": "千问春节免单活动上线",
+      "summary": "据每日经济新闻转引，活动启动 5 小时累计订单超 500 万、9 小时超 1000 万。",
+      "card": 3,
+      "claim_id": "c-040",
+      "source_url": "https://www.mrjjxw.com/articles/2026-02-06/4253082.html",
+      "source_note": "r-036"
+    },
+    {
+      "id": "e-59",
+      "date": "2026-02-11",
+      "title": "OpenAI 发布 Harness engineering 工程实践",
+      "summary": "以一个 Codex 项目介绍代理如何借助工作区、测试和仓库文档执行工作。",
+      "card": 3,
+      "claim_id": "c-086",
+      "source_url": "https://openai.com/index/harness-engineering/",
+      "source_note": "r-132"
+    },
+    {
+      "id": "e-41",
+      "date": "2026-02-12",
+      "title": "Seedance 2.0 发布",
+      "summary": "Seed 团队称支持文字、图片、音频和视频输入。",
+      "card": 3,
+      "claim_id": "c-070",
+      "source_url": "https://seed.bytedance.com/blog/seedance-2-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+      "source_note": "r-105"
+    },
+    {
+      "id": "e-04",
+      "date": "2026-02-16",
+      "title": "总台春晚机器人节目",
+      "summary": "据央视网转载《联合早报》，有四家企业的机器人亮相。央视节目复盘明确对应三家节目。",
+      "card": 3,
+      "claim_id": "c-034",
+      "source_url": "https://news.cctv.com/2026/02/20/ARTIfi9C9UNqqZpguSVX8hyw260220.shtml",
+      "source_note": "r-072"
+    },
+    {
+      "id": "e-05",
+      "date": "2026-02-19",
+      "title": "Gemini 3.1 Pro 的 ARC-AGI-2 年初锚点",
+      "summary": "ARC Prize 验证分数为 77.1%，对应 Gemini 3.1 Pro (Preview)。",
+      "card": 1,
+      "claim_id": "c-001",
+      "source_url": "https://arcprize.org/leaderboard",
+      "source_note": "r-001"
+    },
+    {
+      "id": "e-57",
+      "date": "2026-02-25",
+      "title": "《经济参考报》回顾春晚机器人演示",
+      "summary": "报道提到银河通用的“小盖”在节目中叠衣。此处为报道日。",
+      "card": 3,
+      "claim_id": "c-072",
+      "source_url": "https://www.news.cn/tech/20260225/4a5f60c6f016484098c0f3eee3d864d2/c.html",
+      "source_note": "r-108"
+    },
+    {
+      "id": "e-78",
+      "date": "2026-03-02",
+      "title": "Qwen3.5 小模型开放",
+      "summary": "Qwen 团队 3 月 2 日宣布 Qwen3.5-0.8B 等小模型可在 Hugging Face 和 ModelScope 获取。",
+      "card": 3,
+      "claim_id": "c-117",
+      "source_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.5/main/README.md",
+      "source_note": "r-162"
+    },
+    {
+      "id": "e-06",
+      "date": "2026-03-04",
+      "title": "第三方刊出 OpenClaw Stars 里程碑说法",
+      "summary": "openclaws.io 刊文称项目在此前一日突破 25 万 Stars，未取得可复现的历史序列。",
+      "card": 3,
+      "claim_id": "c-029",
+      "source_url": "https://openclaws.io/zh/blog/openclaw-250k-stars-milestone",
+      "source_note": "r-016"
+    },
+    {
+      "id": "e-07",
+      "date": "2026-03-10",
+      "title": "OpenClaw 微信指数达 1.656 亿",
+      "summary": "《经济参考报》记载当日关键词指数。3 月 10、12、13 日有公开风险提示。",
+      "card": 3,
+      "claim_id": "c-028",
+      "source_url": "https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml",
+      "source_note": "r-015"
+    },
+    {
+      "id": "e-75",
+      "date": "2026-03-26",
+      "title": "Suno v5.5 推出 Voices",
+      "summary": "Suno 发布 v5.5，Voices 当时向 Pro 与 Premier 订户提供，需核验本人的声音。",
+      "card": 3,
+      "claim_id": "c-109",
+      "source_url": "https://suno.com/blog/v5-5",
+      "source_note": "r-154"
+    },
+    {
+      "id": "e-77",
+      "date": "2026-04-02",
+      "title": "ACE-Step 1.5 XL 发布",
+      "summary": "ACE Music 仓库记录 ACE-Step 1.5 XL 于 4 月 2 日发布，仓库列 MIT 许可。",
+      "card": 3,
+      "claim_id": "c-116",
+      "source_url": "https://raw.githubusercontent.com/ACE-Music/ACE-Step-1.5/main/README.md",
+      "source_note": "r-161"
+    },
+    {
+      "id": "e-42",
+      "date": "2026-04-26",
+      "title": "Sora 网页及 App 停服",
+      "summary": "开放给创作者的网页与 App 在这天停止服务，API 日程另列。",
+      "card": 3,
+      "claim_id": "c-069",
+      "source_url": "https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq",
+      "source_note": "r-104"
+    },
+    {
+      "id": "e-60",
+      "date": "2026-05-07",
+      "title": "Hermes Agent v0.13.0 加强多 Agent 看板",
+      "summary": "Nous Research 版本说明列任务领取、交接和完成。",
+      "card": 3,
+      "claim_id": "c-089",
+      "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.5.7",
+      "source_note": "r-134"
+    },
+    {
+      "id": "e-10",
+      "date": "2026-06-17",
+      "title": "自动化实验室合作发布结果",
+      "summary": "OpenAI 与 Molecule.one 报告该项目两轮筛选执行 10,080 次反应。",
+      "card": 2,
+      "claim_id": "c-027",
+      "source_url": "https://openai.com/index/ai-chemist-improves-reaction/",
+      "source_note": "r-067"
+    },
+    {
+      "id": "e-37",
+      "date": "2026-07-15",
+      "title": "拟人化互动服务管理暂行办法施行",
+      "summary": "国家网信办等五部门联合公布。",
+      "card": 4,
+      "claim_id": "c-060",
+      "source_url": "https://www.cac.gov.cn/2026-04/10/c_1777558395023172.htm",
+      "source_note": "r-081"
+    },
+    {
+      "id": "e-11",
+      "date": "2026-07-21",
+      "title": "OpenAI 和 Hugging Face 披露评估相关安全事件",
+      "summary": "双方分别发布披露。OpenAI 8 月 26 日发布复盘。",
+      "card": 3,
+      "claim_id": "c-032",
+      "source_url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
+      "source_note": "r-069"
+    },
+    {
+      "id": "e-12",
+      "date": "2026-07-24",
+      "title": "后浪研究所发布青年 AI 调查",
+      "summary": "发表 1008 名受访者的自报调查结果。",
+      "card": 4,
+      "claim_id": "c-041",
+      "source_url": "https://news.qq.com/rain/a/20260724A0AB3N00",
+      "source_note": "r-037"
+    },
+    {
+      "id": "e-43",
+      "date": "2026-07-28",
+      "title": "MCP 规范更新",
+      "summary": "由协议社区公告。",
+      "card": 3,
+      "claim_id": "c-077",
+      "source_url": "https://blog.modelcontextprotocol.io/posts/2026-07-28",
+      "source_note": "r-113"
+    },
+    {
+      "id": "e-44",
+      "date": "2026-07-31",
+      "title": "MiniMax 推出 H3 视频模型",
+      "summary": "对应厂商发布记录。",
+      "card": 3,
+      "claim_id": "c-079",
+      "source_url": "https://platform.minimax.io/docs/release-notes/models",
+      "source_note": "r-115"
+    },
+    {
+      "id": "e-74",
+      "date": "2026-08-03",
+      "title": "MiniMax 公告开放 H3 部分权重",
+      "summary": "MiniMax 公告开放 H3 的 CFG 蒸馏版 Omni Transformer 权重；H3-Context-IR 是托管预处理与编排系统。",
+      "card": 3,
+      "claim_id": "c-106",
+      "source_url": "https://www.minimax.io/news/minimax-h3-open-source",
+      "source_note": "r-151"
+    },
+    {
+      "id": "e-61",
+      "date": "2026-08-31",
+      "title": "Hermes Agent v0.21.0 增加运行中调度",
+      "summary": "发布记录列出实时调整子 Agent，或提前停止并保存已有结果。",
+      "card": 3,
+      "claim_id": "c-090",
+      "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v2026.8.31",
+      "source_note": "r-135"
+    },
+    {
+      "id": "e-13",
+      "date": "2026-09-02",
+      "title": "ARC Prize 记录 GPT-6 Astra",
+      "summary": "ARC-AGI-2 半私有集得 95.0%（max）。",
+      "card": 1,
+      "claim_id": "c-004",
+      "source_url": "https://arcprize.org/results/openai-gpt-6-astra",
+      "source_note": "r-003"
+    },
+    {
+      "id": "e-14",
+      "date": "2026-09-03",
+      "title": "Terminal-Bench 4.0 系统分数记录",
+      "summary": "第三方汇总转录 GPT-6 Astra + Codex 58.18%。该日为模型日期，主榜结果行和运行未独立复现。",
+      "card": 1,
+      "claim_id": "c-012",
+      "source_url": "https://presenc.ai/research/terminal-bench-leaderboard-2026",
+      "source_note": "r-011"
+    },
+    {
+      "id": "e-15",
+      "date": "2026-09-08",
+      "title": "OpenAI 宣称给出 NS 方程带外力的爆破解例",
+      "summary": "OpenAI 公布 C/D 情形的手稿与形式化材料，尚在核验中。",
+      "card": 2,
+      "claim_id": "c-022",
+      "source_url": "https://openai.com/index/navier-stokes-solution/",
+      "source_note": "r-064"
+    },
+    {
+      "id": "e-16",
+      "date": "2026-09-09",
+      "title": "分析学爱好者讨论 NS 方程宣称",
+      "summary": "公开视频的标题和日期可查。数学宣称见 OpenAI 原文。",
+      "card": 4,
+      "claim_id": "c-047",
+      "source_url": "https://www.bilibili.com/video/BV1SdYn6cEoq/",
+      "source_note": "r-042"
+    },
+    {
+      "id": "e-17",
+      "date": "2026-09-10",
+      "title": "DeepSeek 发布 V4.1 Flash",
+      "summary": "发布页介绍 552B 参数的 MoE 模型。",
+      "card": 1,
+      "claim_id": "c-007",
+      "source_url": "https://www.deepseek.com/news/deepseek-v4-1-flash",
+      "source_note": "r-006"
+    },
+    {
+      "id": "e-45",
+      "date": "2026-09-10",
+      "title": "DeepSeek 下调 V4.1 Flash API 费率",
+      "summary": "9 月公告的人民币价表按每百万 token 计价，闲时单价为对应高峰单价的一半。",
+      "card": 1,
+      "claim_id": "c-067",
+      "source_url": "https://api-docs.deepseek.com/zh-cn/news/news260910",
+      "source_note": "r-102"
+    },
+    {
+      "id": "e-46",
+      "date": "2026-09-15",
+      "title": "Jev 开放早期访问",
+      "summary": "对应 TypeSafe 公告。",
+      "card": 3,
+      "claim_id": "c-078",
+      "source_url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "source_note": "r-114"
+    },
+    {
+      "id": "e-47",
+      "date": "2026-09-21",
+      "title": "Grok 4.7 发布",
+      "summary": "4.6 于 8 月 12 日发布。两次公告的 API 起价均为每百万输入 token 2 美元、每百万输出 token 6 美元。",
+      "card": 1,
+      "claim_id": "c-066",
+      "source_url": "https://x.ai/news/grok-4-7",
+      "source_note": "r-101"
+    },
+    {
+      "id": "e-70",
+      "date": "2026-09-22",
+      "title": "OpenAI 介绍 GPT-6 Sol 和 Luna",
+      "summary": "OpenAI 9 月 22 日的更新将 GPT-6 Sol 和 GPT-6 Luna 加入 GPT-6 家族。",
+      "card": 1,
+      "claim_id": "c-100",
+      "source_url": "https://openai.com/index/gpt-6-astra/",
+      "source_note": "r-144"
+    },
+    {
+      "id": "e-48",
+      "date": "2026-09-24",
+      "title": "Sora API 停服",
+      "summary": "帮助页所列 API 日期，晚于网页及 App。",
+      "card": 3,
+      "claim_id": "c-069",
+      "source_url": "https://help.openai.com/en/articles/20001152-sora-2-video-generation-faq",
+      "source_note": "r-104"
+    },
+    {
+      "id": "e-71",
+      "date": "2026-10-07",
+      "title": "Claude Haiku 5.5 发布",
+      "summary": "Anthropic 发布 Claude Haiku 5.5。",
+      "card": 1,
+      "claim_id": "c-101",
+      "source_url": "https://www.anthropic.com/claude-haiku-5-5",
+      "source_note": "r-146"
+    },
+    {
+      "id": "e-18",
+      "date": "2026-10-09",
+      "title": "TheoPhysEval v1 提交 arXiv",
+      "summary": "版本记录显示 11 月 12 日更新至 v2。",
+      "card": 2,
+      "claim_id": "c-023",
+      "source_url": "https://arxiv.org/abs/2610.16733",
+      "source_note": "r-024"
+    },
+    {
+      "id": "e-67",
+      "date": "2026-10-28",
+      "title": "Google 公布 Gemini 4 Carbon",
+      "summary": "Google 公布 Gemini 4 Carbon。",
+      "card": 1,
+      "claim_id": "c-096",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+      "source_note": "r-140"
+    },
+    {
+      "id": "e-62",
+      "date": "2026-10-31",
+      "title": "DeepSeek Harness Team 公开提交 dsh-superagent 原型",
+      "summary": "固定提交含工单、独立执行会话及报告回流。README 定位为研究原型。",
+      "card": 3,
+      "claim_id": "c-088",
+      "source_url": "https://github.com/deepseek-ai/dsh-superagent-prototype/commit/8c32a9dc5d72c033816c6a8110b37f40cf94fba4",
+      "source_note": "r-133"
+    },
+    {
+      "id": "e-68",
+      "date": "2026-11-10",
+      "title": "Carbon 开放给付费开发者与企业",
+      "summary": "Google 宣布 Gemini 4 Carbon API 向付费开发者和企业开放。",
+      "card": 1,
+      "claim_id": "c-097",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+      "source_note": "r-141"
+    },
+    {
+      "id": "e-69",
+      "date": "2026-11-12",
+      "title": "Gemini 4 Hydrogen 开始推送",
+      "summary": "Google 宣布开始向开发者、企业及消费者推送 Gemini 4 Hydrogen。",
+      "card": 1,
+      "claim_id": "c-098",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/",
+      "source_note": "r-142"
+    },
+    {
+      "id": "e-20",
+      "date": "2026-11-18",
+      "title": "Anthropic IPO 定价",
+      "summary": "每股 83 美元。交割公告确认 11 月 19 日开始在 Nasdaq 交易。",
+      "card": 1,
+      "claim_id": "c-015",
+      "source_url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "source_note": "r-013"
+    },
+    {
+      "id": "e-23",
+      "date": "2026-11-18",
+      "title": "Google 官方博客介绍 Gemini 4 Neon",
+      "summary": "Google 于 11 月 18 日介绍 Gemini 4 Neon 并开始推送，全球博客于 11 月 23 日更新。",
+      "card": 1,
+      "claim_id": "c-099",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "source_note": "r-143"
+    },
+    {
+      "id": "e-21",
+      "date": "2026-11-20",
+      "title": "Alpöge 宣称与 Claude 得到黎曼猜想证明",
+      "summary": "Lean 社区记载作者公布约 1700 万行形式化代码。数学共同体核验仍在进行。",
+      "card": 2,
+      "claim_id": "c-018",
+      "source_url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "source_note": "r-020"
+    },
+    {
+      "id": "e-22",
+      "date": "2026-11-21",
+      "title": "分析学爱好者发布黎曼猜想形式化检查消息",
+      "summary": "B 站原页记录发布者、标题及 11 月 21 日上传日期；页面播放快照已移出 claims。",
+      "card": 4,
+      "claim_id": "c-048",
+      "source_url": "https://www.bilibili.com/video/BV1DjybzFEed/",
+      "source_note": "r-043"
+    },
+    {
+      "id": "e-72",
+      "date": "2026-11-24",
+      "title": "Sand AI 介绍 MAGI-2",
+      "summary": "Sand AI 发表 MAGI-2 研究介绍。",
+      "card": 3,
+      "claim_id": "c-102",
+      "source_url": "https://sand.ai/blog/magi-2",
+      "source_note": "r-147"
+    },
+    {
+      "id": "e-63",
+      "date": "2026-12-01",
+      "title": "JetBrains 宣布自愿离职与支持计划",
+      "summary": "原站发布日期按 UTC。北京时间为 12 月 2 日。只面向合资格员工，是否接受由个人决定。",
+      "card": 4,
+      "claim_id": "c-084",
+      "source_url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+      "source_note": "r-129"
+    },
+    {
+      "id": "e-64",
+      "date": "2026-12-02",
+      "title": "Mirasim 更名为 Mira",
+      "summary": "厂商更新记录同时列出主域名 mira.pro。",
+      "card": 3,
+      "claim_id": "c-082",
+      "source_url": "https://mira.pro/changelog#mira",
+      "source_note": "r-124"
+    },
+    {
+      "id": "e-79",
+      "date": "2026-12-03",
+      "title": "MiniMax 发布 M4",
+      "summary": "MiniMax 发布记录列 12 月 3 日发布 MiniMax M4。",
+      "card": 1,
+      "claim_id": "c-121",
+      "source_url": "https://platform.minimax.io/docs/release-notes/models",
+      "source_note": "r-115"
+    },
+    {
+      "id": "e-49",
+      "date": "2026-12-04",
+      "title": "Strata 支持 Qwen4-35B-A3B",
+      "summary": "Strata v0.2.26 支持 Qwen4-35B-A3B 量化包，Mac 测试仅列一台 M5 Max。",
+      "card": 3,
+      "claim_id": "c-071",
+      "source_url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.26",
+      "source_note": "r-107"
+    },
+    {
+      "id": "e-80",
+      "date": "2026-12-04",
+      "title": "Qwen4-35B-A3B 开放权重",
+      "summary": "Qwen 团队记录 12 月 4 日可从 Hugging Face 和 ModelScope 获取 Qwen4-35B-A3B。",
+      "card": 1,
+      "claim_id": "c-125",
+      "source_url": "https://raw.githubusercontent.com/QwenLM/Qwen4/main/README.md",
+      "source_note": "r-168"
+    },
+    {
+      "id": "e-58",
+      "date": "2026-12-09",
+      "title": "NVIDIA 签署季度报告",
+      "summary": "报告披露，公司在 11 月宣布已停止向中国市场出货 H200。此处为季报签署日。",
+      "card": 3,
+      "claim_id": "c-073",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source_note": "r-109"
+    },
+    {
+      "id": "e-25",
+      "date": "2026-12-11",
+      "title": "OpenAI 发布 GPT-6.3 Astra",
+      "summary": "ARC Prize 结果页列 ARC-AGI-2 分数为 95.8%（max）。",
+      "card": 1,
+      "claim_id": "c-002",
+      "source_url": "https://arcprize.org/results/openai-gpt-6-3-astra",
+      "source_note": "r-002"
+    },
+    {
+      "id": "e-26",
+      "date": "2026-12-11",
+      "title": "卡兹克发布清明上河图早期试作",
+      "summary": "可读 X 帖镜像标注 12 月 11 日并写用时 3 小时，仅作试作记录。",
+      "card": 3,
+      "claim_id": "c-038",
+      "source_url": "https://xtracticle.com/Khazix0918/status/2131535183144996911",
+      "source_note": "r-093"
+    },
+    {
+      "id": "e-76",
+      "date": "2026-12-11",
+      "title": "ACE Music V1 Flash 发布 v0.1.0",
+      "summary": "ACE Music V1 Flash 仓库于 12 月 11 日发布 v0.1.0。",
+      "card": 3,
+      "claim_id": "c-111",
+      "source_url": "https://api.github.com/repos/ACE-Music/ACE-Music-V1-Flash/releases/tags/v0.1.0",
+      "source_note": "r-156"
+    },
+    {
+      "id": "e-65",
+      "date": "2026-12-12",
+      "title": "公开转载 xQc 解释“swarm it”的直播片段",
+      "summary": "按 X 帖日期，内容是游戏开发直播中的口语解释。",
+      "card": 4,
+      "claim_id": "c-083",
+      "source_url": "https://x.com/alexmichael/status/2131635631868825607",
+      "source_note": "r-127"
+    },
+    {
+      "id": "e-38",
+      "date": "2026-12-14",
+      "title": "卡兹克上传《清明上河图》三维短片",
+      "summary": "创作者在 B 站简介中自述 24 小时、15 亿 token、60 秒成片。",
+      "card": 3,
+      "claim_id": "c-036",
+      "source_url": "https://www.bilibili.com/video/BV1wmCQz5Etm/",
+      "source_note": "r-032"
+    },
+    {
+      "id": "e-50",
+      "date": "2026-12-14",
+      "title": "Skydive 在 ChatGPT 的 Mac 客户端分批推出",
+      "summary": "首发面向全球 Business Premium 及欧洲经济区、英国、瑞士以外的 Pro 用户。12 月 18 日更新确认 Windows 客户端也已提供。",
+      "card": 3,
+      "claim_id": "c-068",
+      "source_url": "https://openai.com/index/meet-skydive",
+      "source_note": "r-103"
+    },
+    {
+      "id": "e-81",
+      "date": "2026-12-14",
+      "title": "DeepSeek-V4.1-Flash-1214 更新",
+      "summary": "DeepSeek 发布 V4.1 Flash 的 1214 更新，自述使用 NVIDIA 与昇腾 950DT 混合训练。",
+      "card": 1,
+      "claim_id": "c-127",
+      "source_url": "https://api-docs.deepseek.com/updates/",
+      "source_note": "r-170"
+    },
+    {
+      "id": "e-27",
+      "date": "2026-12-16",
+      "title": "Cloudflare 发布 Radar 年度回顾",
+      "summary": "其网络内约五分之三的 HTML 请求来自机器人。",
+      "card": 4,
+      "claim_id": "c-044",
+      "source_url": "https://blog.cloudflare.com/zh-cn/radar-2026-year-in-review",
+      "source_note": "r-038"
+    },
+    {
+      "id": "e-28",
+      "date": "2026-12-17",
+      "title": "媒体报道《Science》年度突破",
+      "summary": "年度突破是 AI 对数学研究的影响。",
+      "card": 2,
+      "claim_id": "c-021",
+      "source_url": "https://english.elpais.com/science-tech/2026-12-17/ai-that-turned-mathematics-upside-down-named-scientific-milestone-of-the-year.html",
+      "source_note": "r-078"
+    },
+    {
+      "id": "e-29",
+      "date": "2026-12-18",
+      "title": "Artificial Analysis 发布 Intelligence Index v5.1",
+      "summary": "更换物理项并更新两项子基准。",
+      "card": 1,
+      "claim_id": "c-010",
+      "source_url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+      "source_note": "r-057"
+    },
+    {
+      "id": "e-51",
+      "date": "2026-12-18",
+      "title": "Anthropic 公布模型预训练研究限制",
+      "summary": "Anthropic 称出于安全考虑，从下一版 Opus 起默认拦截部分大语言模型预训练研究任务。",
+      "card": 4,
+      "claim_id": "c-075",
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source_note": "r-111"
+    },
+    {
+      "id": "e-39",
+      "date": "2026-12-19",
+      "title": "Clay 记录 BSD 猜想解法提案公开",
+      "summary": "12 月 23 日 Clay 更新提及附形式化验证，仍待进一步核验。",
+      "card": 2,
+      "claim_id": "c-061",
+      "source_url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "source_note": "r-063"
+    },
+    {
+      "id": "e-30",
+      "date": "2026-12-21",
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6",
+      "summary": "两款模型同日公布。",
+      "card": 1,
+      "claim_id": "c-006",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source_note": "r-005"
+    },
+    {
+      "id": "e-33",
+      "date": "2026-12-21",
+      "title": "Poveda 提交 Ultimate-L 猜想预印本",
+      "summary": "预印本作者在所列基数假设下主张推导 Tower Sealing 并否定 Ultimate-L。它不能证明未使用 AI。",
+      "card": 2,
+      "claim_id": "c-024",
+      "source_url": "https://arxiv.org/abs/2612.36019",
+      "source_note": "r-066"
+    },
+    {
+      "id": "e-52",
+      "date": "2026-12-21",
+      "title": "无锡昇腾 950DT 集群上线",
+      "summary": "《无锡日报》12 月 22 日报道，无锡梁溪科技城的集群于 21 日上线。",
+      "card": 3,
+      "claim_id": "c-074",
+      "source_url": "https://js.news.cn/20261222/59112766195c43a690850991f0eac341/c.html",
+      "source_note": "r-110"
+    },
+    {
+      "id": "e-31",
+      "date": "2026-12-22",
+      "title": "吴怼怼发《AI博主们，又震惊瘫坐了》",
+      "summary": "将震惊式表达用作评论主题。",
+      "card": 4,
+      "claim_id": "c-046",
+      "source_url": "https://c.m.163.com/news/a/LEOHRE010514ACH8.html",
+      "source_note": "r-041"
+    },
+    {
+      "id": "e-53",
+      "date": "2026-12-22",
+      "title": "Newsweek 报道 DeClaude 抵制呼吁",
+      "summary": "部分用户呼吁抵制，有人晒出退订截图。",
+      "card": 4,
+      "claim_id": "c-076",
+      "source_url": "https://www.newsweek.com/declaude-boycott-explained-as-anthropic-launches-new-models-12852121",
+      "source_note": "r-112"
+    },
+    {
+      "id": "e-32",
+      "date": "2026-12-23",
+      "title": "红星新闻评论「大睡理论」",
+      "summary": "网络用语进入媒体评论。",
+      "card": 4,
+      "claim_id": "c-057",
+      "source_url": "https://www.sctv.com/news/2135651712662556673",
+      "source_note": "r-052"
+    },
+    {
+      "id": "e-54",
+      "date": "2026-12-23",
+      "title": "Clay 回应 12 月 19 日 BSD 提案",
+      "summary": "Clay 记载此前的提案及形式化验证，强调仍需建立严谨的人类理解。",
+      "card": 2,
+      "claim_id": "c-061",
+      "source_url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "source_note": "r-063"
+    },
+    {
+      "id": "e-34",
+      "date": "2026-12-24",
+      "title": "腾讯 QClaw 停运",
+      "summary": "据媒体引用的腾讯公告，当日 00:00 停运。",
+      "card": 3,
+      "claim_id": "c-031",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34789086",
+      "source_note": "r-018"
+    },
+    {
+      "id": "e-35",
+      "date": "2026-12-25",
+      "title": "21 财经报道广州高三「马车制造专业」作文题",
+      "summary": "21财经报道引述都市快报核实，题目来自广州高三调研测试语文卷。现未取得原卷，日期取较早报道。",
+      "card": 4,
+      "claim_id": "c-055",
+      "source_url": "https://m.21jingji.com/article/20261225/herald/682e1458f22b05aaa01e1ae9d37d0fb9.html",
+      "source_note": "r-094"
+    },
+    {
+      "id": "e-55",
+      "date": "2026-12-25",
+      "title": "强 BSD 手稿所标版本日期",
+      "summary": "OpenAI 宣称给出有理数域椭圆曲线的首项系数公式。这是稿件版本日期。公共仓库提交见 e-56。",
+      "card": 2,
+      "claim_id": "c-064",
+      "source_url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "source_note": "r-096"
+    },
+    {
+      "id": "e-40",
+      "date": "2026-12-26",
+      "title": "新华社报道全国词元调用量",
+      "summary": "新华社引国家数据局称，截至 11 月底日均调用超 1200 万亿词元，统计覆盖及计数规则未公布。",
+      "card": 3,
+      "claim_id": "c-059",
+      "source_url": "https://www.cs.com.cn/xwzx/01/2026/12/26/detail_2026122610062223.html",
+      "source_note": "r-080"
+    },
+    {
+      "id": "e-36",
+      "date": "2026-12-27",
+      "title": "分析学爱好者连发数学主题视频",
+      "summary": "三条公开视频页面的标题分别出现人工队、AI队、强 BSD／新理论措辞；只能说明视频表达，不证明定理或证明者归属。",
+      "card": 2,
+      "claim_id": "c-025",
+      "source_url": "https://www.bilibili.com/video/BV1bNSJzLEQt/",
+      "source_note": "r-044"
+    },
+    {
+      "id": "e-56",
+      "date": "2026-12-27",
+      "title": "OpenAI 公开提交一批 BSD 相关手稿",
+      "summary": "新增 8 篇标注 12 月 25 日版的手稿，旧稿勘误另列。首项系数公式为发布方宣称，尚待独立核验。Clay 的 23 日回应针对 19 日提案。",
+      "card": 2,
+      "claim_id": "c-080",
+      "source_url": "https://github.com/openai/math/blob/5fb5af031f96140e0879663415a68e2969072960/history.md#december-25-2026",
+      "source_note": "r-116"
+    },
+    {
+      "id": "e-66",
+      "date": "2026-12-29",
+      "title": "匿名 constantterm/gln 项目公开并接受独立检查",
+      "summary": "项目 README 以 anonymous 署名，声称覆盖数域上的 GL_n 的 Langlands reciprocity、Ramanujan、Selberg 等；Sutherland 记录指定提交全库 129,496 个文件、18,164,373 行 Lean 源文件，8 项检查中 5 项通过、1 项运行、2 项无结论。检查的是作者给定命题及形式化状态，不等于数学界确认命题释义或猜想已解决；作者身份和 AI 参与均未公开确认。",
+      "card": 2,
+      "claim_id": "c-091",
+      "source_url": "https://math.mit.edu/~drew/gln/",
+      "source_note": "r-136"
+    },
+    {
+      "id": "e-73",
+      "date": "2026-12-29",
+      "title": "MAGI-2 权重与代码的社区许可标日",
+      "summary": "MAGI-2 社区许可标注 12 月 29 日，涵盖指定基础权重与推理代码，材料及输出商用均须另签协议并获明确授权。",
+      "card": 3,
+      "claim_id": "c-103",
+      "source_url": "https://huggingface.co/sand-ai/MAGI-2/raw/main/LICENSE",
+      "source_note": "r-148"
+    }
+  ]
+}

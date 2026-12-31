@@ -1,0 +1,11 @@
+shot	v6_frame	in	out_exclusive	start	stop	text	basis	v7_frame	source
+build	759	0	105	9	89	这支片子，是用代码做的	build	939	v3-swarm/v3/swarm/v7/head.mjs · v2-joins/v8/credits/film.py · v3-paper/v3/paper/v8/players.mjs
+ai	820	105	198	109	193	写代码时，我们也用上了 AI	ai	1044	v2-joins/v8/credits/score.tsv
+bow	957	198	318	213	318	手工取火，弓钻靠摩擦生热	drill	1137	https://www.nps.gov/teachers/classrooms/forces-tools.htm
+fire	1077	318	429	328	422	有了火种，还得把火绒引着	drill	1257	https://www.nps.gov/teachers/classrooms/forces-tools.htm
+steam	1188	429	567	438	563	工业革命时，一台蒸汽机带动成排织机	steam	1368	https://news.lancashire.gov.uk/news/steaming-ahead-witness-burnleys-famous-peace-engine-powering-queen-street-mills-unique-weaving-shed
+loom	1326	567	690	581	685	梭子自己跑，断了线还得织工接	loom	1506	https://www.nps.gov/articles/000/weave-room-frequently-asked-questions.htm
+chip	1449	690	830	700	826	用上电脑，改一笔账，合计也跟着变	calc	1629	https://support.microsoft.com/en-us/excel/enter-a-formula
+agent	1586	830	938	834	934	如今，写公式也能请 AI 帮忙	agent	1769	https://openai.com/index/harness-engineering/
+january	1697	938	1044	942	1041	这一年变了多少？从一月看起	jan	1877	https://www.ce.cn/cysc/newmain/yc/jsxw/202603/t20260317_2831939.shtml
+index	1803	1044	1140				微信指数读图	1983	-

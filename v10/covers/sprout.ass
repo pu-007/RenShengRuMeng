@@ -1,0 +1,18 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: None
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Grass,Noto Sans CJK SC,130,&H0079F2BC,&H0079F2BC,&H00221E0A,&H660A0D03,0,0,0,0,100,100,0,0,1,9,5,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.93,0:00:03.96,Grass,,0,0,0,,{\an7\pos(0,0)\1c&H60CB76&\p1}m 1009 388 b 973 313 957 336 865 281 b 916 288 950 305 979 335 b 922 239 814 284 707 220 l 696 195 b 803 243 926 210 990 316 b 967 257 948 254 915 231 l 935 202 b 973 235 1005 270 1013 325 b 1027 279 1026 234 1006 203 l 1030 195 b 1057 238 1053 277 1041 319 b 1103 245 1197 263 1248 209 l 1265 224 b 1213 277 1129 261 1058 344 b 1112 305 1171 327 1243 294 b 1196 358 1079 334 1024 390
+Dialogue: 1,0:00:03.93,0:00:03.96,Grass,,0,0,0,,{\b900\pos(633,210)\frz29\fs256\1c&H63F0A0&}AI
+Dialogue: 1,0:00:03.93,0:00:03.96,Grass,,0,0,0,,{\b900\pos(864,158)\frz13\fs275\1c&H75FDC9&}AI
+Dialogue: 1,0:00:03.93,0:00:03.96,Grass,,0,0,0,,{\b900\pos(1104,158)\frz-13\fs275\1c&H75FDC9&}AI
+Dialogue: 1,0:00:03.93,0:00:03.96,Grass,,0,0,0,,{\b900\pos(1331,211)\frz-29\fs256\1c&H63F0A0&}AI
