@@ -1,0 +1,14 @@
+{
+  "hd": {
+    "active_s": 932,
+    "lowest_mono_dB": -2.429,
+    "time": 409,
+    "median_mono_dB": -0.667
+  },
+  "small": {
+    "active_s": 932,
+    "lowest_mono_dB": -2.439,
+    "time": 409,
+    "median_mono_dB": -0.666
+  }
+}

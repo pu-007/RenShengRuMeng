@@ -100,11 +100,47 @@ def check_publication():
         require(0 <= now * FPS - frame < FPS, line)
         require(now >= previous + 5 and now * FPS < FRAMES, line)
         previous = now
-    for path in [ROOT / "README.md", HERE / "rebuild.md", HERE / "covers/README.md", publication / "description.md"]:
-        for target in re.findall(r"\]\(([^)]+)\)", path.read_text()):
-            if not target.startswith("https://"):
-                require((path.parent / target.split("#")[0]).exists(), (path, target))
     print(f"{len(chapters)} chapters, matching descriptions and sidecars")
+
+
+def check_gallery():
+    stills = HERE / "stills"
+    manifest = {}
+    for line in (stills / "SHA256SUMS").read_text().splitlines():
+        expected, name = line.split(maxsplit=1)
+        manifest[name] = expected
+    require(manifest["../out/人生如梦-V10-1080p.mp4"] == MASTER["sha256"], "gallery master")
+    for name in ("九图时码与角色.csv", "人生如梦-V10-九宫格预览.jpg"):
+        require(digest(stills / name) == manifest[name], name)
+    downloads = {}
+    for line in (stills / "release.sha256").read_text().splitlines():
+        expected, name = line.split(maxsplit=1)
+        downloads[name] = expected
+    with (stills / "九图时码与角色.csv").open(encoding="utf-8-sig", newline="") as stream:
+        frames = list(csv.reader(stream))[1:]
+    require(len(frames) == 9 and frames[4][2] == "10616", "gallery layout")
+    for i, row in enumerate(frames, 1):
+        name, frame = row[0], int(row[2])
+        asset = f"v10-{i:02}-f{frame}.png"
+        require(int(row[5]) == frame * 1000 and row[11] == "0", name)
+        require(downloads[asset] == row[8] == manifest["原图/" + name], asset)
+    require(downloads["v10-grid-4k.png"] == manifest["人生如梦-V10-九宫格.png"], "4K grid")
+    require(downloads["v10-stills.zip"] == manifest["人生如梦-V10-九张原图.zip"], "stills ZIP")
+    paths = [*ROOT.glob("*.md"), *HERE.rglob("*.md"), *(ROOT / "archive").glob("*.md"), ROOT / "archive/v10-review/README.md"]
+    prefix = "https://github.com/pu-007/RenShengRuMeng/releases/download/v10-gallery/"
+    assets = set(downloads) | {"release.sha256"}
+    require(len(assets) == 15, "release asset count")
+    for path in paths:
+        linked = set()
+        for target in re.findall(r"\]\(([^)]+)\)", path.read_text()):
+            if target.startswith(prefix):
+                linked.add(target.removeprefix(prefix))
+            elif not target.startswith("https://"):
+                require((path.parent / target.split("#")[0]).exists(), (path, target))
+        require(linked <= assets, (path, linked - assets))
+        if path == ROOT / "README.md":
+            require(linked == assets, assets - linked)
+    print(f"{len(paths)} documents, nine stills, {len(assets)} release links")
 
 
 def check_assets():
@@ -129,6 +165,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     check_tables()
     check_publication()
+    check_gallery()
     check_assets()
     if args.master:
         require(digest(args.master) == MASTER["sha256"], args.master)

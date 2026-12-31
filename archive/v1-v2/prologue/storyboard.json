@@ -1,0 +1,110 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 1890,
+  "shots": [
+    {
+      "id": "s01-card-tool",
+      "start": 0,
+      "end": 75
+    },
+    {
+      "id": "s02-fire-macro",
+      "start": 90,
+      "end": 210
+    },
+    {
+      "id": "s03-fire-wide",
+      "start": 210,
+      "end": 300
+    },
+    {
+      "id": "s04-fire-ember",
+      "start": 300,
+      "end": 360
+    },
+    {
+      "id": "s05-card-wait",
+      "start": 360,
+      "end": 450
+    },
+    {
+      "id": "s06-boiler-wide",
+      "start": 450,
+      "end": 570
+    },
+    {
+      "id": "s07-piston",
+      "start": 570,
+      "end": 660
+    },
+    {
+      "id": "s08-flywheel",
+      "start": 660,
+      "end": 750
+    },
+    {
+      "id": "s09-jenny-wide",
+      "start": 750,
+      "end": 840
+    },
+    {
+      "id": "s10-shuttle",
+      "start": 840,
+      "end": 930
+    },
+    {
+      "id": "s11-threads-wires",
+      "start": 930,
+      "end": 1020
+    },
+    {
+      "id": "s12-chip",
+      "start": 1020,
+      "end": 1140
+    },
+    {
+      "id": "s13-crt-wide",
+      "start": 1140,
+      "end": 1230
+    },
+    {
+      "id": "s14-crt-close",
+      "start": 1230,
+      "end": 1320
+    },
+    {
+      "id": "s15-typing-close",
+      "start": 1320,
+      "end": 1410
+    },
+    {
+      "id": "s16-typing-wide",
+      "start": 1410,
+      "end": 1500
+    },
+    {
+      "id": "s17-hand-leaves",
+      "start": 1500,
+      "end": 1590
+    },
+    {
+      "id": "s18-questions",
+      "start": 1590,
+      "end": 1890
+    }
+  ],
+  "text": {
+    "card1": "工具，是手的延长。",
+    "card2": "后来，工具不再等手。",
+    "questions": [
+      "技术带来平权，还是赛博朋克？",
+      "知识属于谁？",
+      "我们还要学什么？",
+      "我们为什么创造？",
+      "效率越高，为什么越累？",
+      "我要怎样的幸福？"
+    ]
+  }
+}

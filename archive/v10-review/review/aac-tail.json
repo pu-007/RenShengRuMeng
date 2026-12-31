@@ -1,0 +1,27 @@
+{
+  "small": {
+    "start": 40491008,
+    "packets": 5644,
+    "different": [],
+    "pcm_start": 40510464,
+    "restart_923_933_equal": true,
+    "pcm_mismatch_samples": 10240,
+    "pcm_range": [
+      44616704,
+      44626944
+    ],
+    "peak": 0.004818424582481384,
+    "rms": 0.0007466604001820087
+  },
+  "hd": {
+    "start": 40491008,
+    "packets": 5644,
+    "different": [],
+    "pcm_start": 40510464,
+    "restart_923_933_equal": true,
+    "pcm_mismatch_samples": 0,
+    "pcm_range": [],
+    "peak": 0.0,
+    "rms": 0.0
+  }
+}
